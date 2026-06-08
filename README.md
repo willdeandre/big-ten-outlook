@@ -2,7 +2,7 @@
 
 A roster-intelligence and scouting platform for a college basketball program, built on public data and framed from the University of Illinois' point of view. It forecasts the 2026-27 Big Ten season for all 18 programs: who returns, who arrives, who will actually contribute, and how to defend them.
 
-**Live site:** _add your Vercel link here_
+**Live site:** https://big-ten-outlook.vercel.app
 
 ---
 
