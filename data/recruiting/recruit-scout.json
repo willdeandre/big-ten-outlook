@@ -1,0 +1,106 @@
+{
+  "_README": "Scouting tips for incoming freshmen, derived by reading each recruit's 247Sports evaluation (data/recruiting/recruit-bios.json) and mapping it onto the same vocabulary the box-score scout cards use (lib/models.ts: DefenseTipKind / tone). Same tone semantics as returning players: red = a strength to respect, green = a weakness to exploit, blue = a coverage directive, yellow = situational/help. Notes are deliberately terse, like the box-score cards. Conservative on purpose — only clear signals are tagged; recruits with all-projection bios (or no bio at all) get no tips. Keyed by 247Sports player_id. Re-run the bio scrape (scrape-recruit-bios.py) freely; it won't touch this file.",
+  "tips": {
+    "46146666": { "name": "Quentin Coleman", "college": "Illinois", "tips": [
+      { "kind": "closeout", "tone": "red", "label": "CLOSE OUT", "note": "39% from 3, deep range" },
+      { "kind": "screen", "tone": "blue", "label": "GO OVER", "note": "movement shooter off screens" }
+    ]},
+    "46150527": { "name": "Lucas Morillo", "college": "Illinois", "tips": [
+      { "kind": "closeout", "tone": "green", "label": "SAG OFF", "note": "20% from 3, low volume" },
+      { "kind": "screen", "tone": "blue", "label": "GO UNDER", "note": "non-shooter" },
+      { "kind": "rim", "tone": "red", "label": "CONTAIN DRIVE", "note": "physical downhill, draws fouls" }
+    ]},
+    "46150191": { "name": "Vaughn Karvala", "college": "Indiana", "tips": [
+      { "kind": "closeout", "tone": "yellow", "label": "HELP OFF", "note": "34% from 3, streaky" },
+      { "kind": "turnover", "tone": "green", "label": "PRESSURE BALL", "note": "0.8 ast to 2.2 TO" }
+    ]},
+    "46142864": { "name": "Prince-Alexander Moody", "college": "Indiana", "tips": [
+      { "kind": "closeout", "tone": "yellow", "label": "HELP OFF", "note": "shaky 3, still improving" },
+      { "kind": "rim", "tone": "red", "label": "CONTAIN DRIVE", "note": "burst to the rim" }
+    ]},
+    "46142915": { "name": "Baba Oladotun", "college": "Maryland", "tips": [
+      { "kind": "closeout", "tone": "green", "label": "SAG OFF", "note": "28% from 3, 63% FT" },
+      { "kind": "rim", "tone": "red", "label": "CONTAIN DRIVE", "note": "elite footwork in the lane" }
+    ]},
+    "46137840": { "name": "Kaden House", "college": "Maryland", "tips": [
+      { "kind": "rim", "tone": "red", "label": "CONTAIN DRIVE", "note": "constant downhill attack" },
+      { "kind": "closeout", "tone": "green", "label": "SAG OFF", "note": "16-20% from 3" },
+      { "kind": "turnover", "tone": "green", "label": "PRESSURE BALL", "note": "wild — 3.6 TO/gm" }
+    ]},
+    "46151553": { "name": "Adama Tambedou", "college": "Maryland", "tips": [
+      { "kind": "rim", "tone": "red", "label": "INTERIOR THREAT", "note": "33 dunks in 14 games" },
+      { "kind": "boxout", "tone": "red", "label": "BOX OUT", "note": "4.5 OR/gm" },
+      { "kind": "closeout", "tone": "green", "label": "SAG OFF", "note": "30% from 3, low volume" }
+    ]},
+    "46140191": { "name": "Brandon McCoy Jr.", "college": "Michigan", "tips": [
+      { "kind": "rim", "tone": "red", "label": "CONTAIN DRIVE", "note": "violent rim attacks, 98th pct" },
+      { "kind": "boxout", "tone": "red", "label": "BOX OUT", "note": "2.8 OR/gm for a guard" },
+      { "kind": "closeout", "tone": "green", "label": "SAG OFF", "note": "30% from 3, 56% FT" }
+    ]},
+    "46152175": { "name": "Quinn Costello", "college": "Michigan", "tips": [
+      { "kind": "closeout", "tone": "red", "label": "CLOSE OUT", "note": "88% FT, 43% open 3s" }
+    ]},
+    "46135675": { "name": "Joseph Hartman", "college": "Michigan", "tips": [
+      { "kind": "closeout", "tone": "red", "label": "CLOSE OUT", "note": "44% from 3 on volume" }
+    ]},
+    "46146430": { "name": "Jasiah Jervis", "college": "Michigan St", "tips": [
+      { "kind": "closeout", "tone": "red", "label": "CLOSE OUT", "note": "compact pull-up shooter" },
+      { "kind": "screen", "tone": "blue", "label": "GO OVER", "note": "movement shooter off screens" }
+    ]},
+    "46142904": { "name": "Ethan Taylor", "college": "Michigan St", "tips": [
+      { "kind": "rim", "tone": "red", "label": "INTERIOR THREAT", "note": "7-footer, lob & dunk threat" },
+      { "kind": "closeout", "tone": "green", "label": "SAG OFF", "note": "no perimeter game" }
+    ]},
+    "46158375": { "name": "Carlos Medlock Jr.", "college": "Michigan St", "tips": [
+      { "kind": "rim", "tone": "red", "label": "CONTAIN DRIVE", "note": "elite handle, creates at will" },
+      { "kind": "closeout", "tone": "red", "label": "CLOSE OUT", "note": "39% on pull-up 3s" }
+    ]},
+    "46142934": { "name": "Julius Avent", "college": "Michigan St", "tips": [
+      { "kind": "closeout", "tone": "red", "label": "CLOSE OUT", "note": "38% open 3s, 83% FT" },
+      { "kind": "boxout", "tone": "red", "label": "BOX OUT", "note": "active offensive rebounder" }
+    ]},
+    "46158675": { "name": "Nolen Anderson", "college": "Minnesota", "tips": [
+      { "kind": "closeout", "tone": "red", "label": "CLOSE OUT", "note": "45% from 3, 90% FT" }
+    ]},
+    "46152229": { "name": "Colin Rice", "college": "Nebraska", "tips": [
+      { "kind": "closeout", "tone": "red", "label": "CLOSE OUT", "note": "floor-spacer, pull-up range" }
+    ]},
+    "46138220": { "name": "Jacob Lanier", "college": "Nebraska", "tips": [
+      { "kind": "closeout", "tone": "red", "label": "CLOSE OUT", "note": "42% C&S 3, 84% FT" }
+    ]},
+    "46137613": { "name": "Jayden Hodge", "college": "Northwestern", "tips": [
+      { "kind": "rim", "tone": "red", "label": "CONTAIN DRIVE", "note": "powerful downhill, 68% at rim" },
+      { "kind": "boxout", "tone": "red", "label": "BOX OUT", "note": "2.1 OR/gm" },
+      { "kind": "closeout", "tone": "green", "label": "SAG OFF", "note": "2-22 from 3, 33% FT" }
+    ]},
+    "46148954": { "name": "Anthony Thompson", "college": "Ohio St", "tips": [
+      { "kind": "closeout", "tone": "red", "label": "CLOSE OUT", "note": "39% from 3, 88% FT" },
+      { "kind": "rim", "tone": "red", "label": "CONTAIN DRIVE", "note": "growing rim pressure" }
+    ]},
+    "46136634": { "name": "Tajh Ariza", "college": "Oregon", "tips": [] },
+    "46143602": { "name": "Luke Ertel", "college": "Purdue", "tips": [
+      { "kind": "closeout", "tone": "red", "label": "CLOSE OUT", "note": "37% from 3, 53% open" },
+      { "kind": "playmaker", "tone": "blue", "label": "PICK UP EARLY", "note": "5.9 ast to 2.4 TO" }
+    ]},
+    "46149022": { "name": "Jacob Webber", "college": "Purdue", "tips": [
+      { "kind": "closeout", "tone": "red", "label": "CLOSE OUT", "note": "elite specialist, deep range" },
+      { "kind": "screen", "tone": "blue", "label": "GO OVER", "note": "flies off pin-downs" }
+    ]},
+    "46141226": { "name": "Sinan Huan", "college": "Purdue", "tips": [] },
+    "46150994": { "name": "Jamyn Sondrup", "college": "Purdue", "tips": [
+      { "kind": "rim", "tone": "red", "label": "INTERIOR THREAT", "note": "back-to-basket post scorer" },
+      { "kind": "closeout", "tone": "green", "label": "SAG OFF", "note": "21% from 3" }
+    ]},
+    "46143225": { "name": "Joe Philon", "college": "UCLA", "tips": [
+      { "kind": "closeout", "tone": "green", "label": "SAG OFF", "note": "23% from 3, 58% FT" },
+      { "kind": "boxout", "tone": "red", "label": "BOX OUT", "note": "constant tip-dunk threat" }
+    ]},
+    "46150727": { "name": "Adonis Ratliff", "college": "USC", "tips": [
+      { "kind": "closeout", "tone": "red", "label": "CLOSE OUT", "note": "near 7-footer who shoots it" }
+    ]},
+    "46150814": { "name": "Darius Ratliff", "college": "USC", "tips": [
+      { "kind": "rim", "tone": "red", "label": "INTERIOR THREAT", "note": "bouncy lob threat" },
+      { "kind": "closeout", "tone": "green", "label": "SAG OFF", "note": "no perimeter game yet" }
+    ]}
+  }
+}

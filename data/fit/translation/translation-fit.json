@@ -1,0 +1,26 @@
+{
+  "n_transfers": 3767,
+  "min_threshold": 15.0,
+  "adjusted": {
+    "k_pooled": -0.1396,
+    "se": 0.0071,
+    "k_offense": -0.1282,
+    "k_defense": -0.0827,
+    "development_bpm_per_yr": 0.6437,
+    "k_up": -0.1403,
+    "k_down": -0.1123
+  },
+  "predictive": {
+    "k_no_dev": -0.1083,
+    "k_with_dev": -0.0945,
+    "dev_constant": 0.6913,
+    "oos_rmse": {
+      "no translation (k=0)": 3.0497,
+      "k=0.40 (current)": 4.6023,
+      "k=0.53 (old)": 5.3445,
+      "fitted k=-0.11 (no dev)": 2.9829,
+      "fitted k=-0.09 + dev +0.69": 2.934
+    }
+  },
+  "source": "BartTorvik player seasons + team_results 2018-2026; D1\u2192D1 transfers"
+}

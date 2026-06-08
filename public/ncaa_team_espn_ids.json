@@ -1,0 +1,707 @@
+{
+  "KU": {
+    "espnId": "2305",
+    "espnAbbrev": "KU",
+    "name": "Kansas Jayhawks"
+  },
+  "MICH": {
+    "espnId": "130",
+    "espnAbbrev": "MICH",
+    "name": "Michigan Wolverines"
+  },
+  "UNC": {
+    "espnId": "153",
+    "espnAbbrev": "UNC",
+    "name": "North Carolina Tar Heels"
+  },
+  "TENN": {
+    "espnId": "2633",
+    "espnAbbrev": "TENN",
+    "name": "Tennessee Volunteers"
+  },
+  "OSU": {
+    "espnId": "194",
+    "espnAbbrev": "OSU",
+    "name": "Ohio State Buckeyes"
+  },
+  "ISU": {
+    "espnId": "66",
+    "espnAbbrev": "ISU",
+    "name": "Iowa State Cyclones"
+  },
+  "DUKE": {
+    "espnId": "150",
+    "espnAbbrev": "DUKE",
+    "name": "Duke Blue Devils"
+  },
+  "IU": {
+    "espnId": "84",
+    "espnAbbrev": "IU",
+    "name": "Indiana Hoosiers"
+  },
+  "PUR": {
+    "espnId": "2509",
+    "espnAbbrev": "PUR",
+    "name": "Purdue Boilermakers"
+  },
+  "USU": {
+    "espnId": "328",
+    "espnAbbrev": "USU",
+    "name": "Utah State Aggies"
+  },
+  "NCSU": {
+    "espnId": "152",
+    "espnAbbrev": "NCSU",
+    "name": "NC State Wolfpack"
+  },
+  "SCU": {
+    "espnId": "2541",
+    "espnAbbrev": "SCU",
+    "name": "Santa Clara Broncos"
+  },
+  "SLU": {
+    "espnId": "139",
+    "espnAbbrev": "SLU",
+    "name": "Saint Louis Billikens"
+  },
+  "USF": {
+    "espnId": "58",
+    "espnAbbrev": "USF",
+    "name": "South Florida Bulls"
+  },
+  "BC": {
+    "espnId": "103",
+    "espnAbbrev": "BC",
+    "name": "Boston College Eagles"
+  },
+  "TLSA": {
+    "espnId": "202",
+    "espnAbbrev": "TLSA",
+    "name": "Tulsa Golden Hurricane"
+  },
+  "CONN": {
+    "espnId": "41",
+    "espnAbbrev": "CONN",
+    "name": "UConn Huskies"
+  },
+  "CLEM": {
+    "espnId": "228",
+    "espnAbbrev": "CLEM",
+    "name": "Clemson Tigers"
+  },
+  "ILL": {
+    "espnId": "356",
+    "espnAbbrev": "ILL",
+    "name": "Illinois Fighting Illini"
+  },
+  "VILL": {
+    "espnId": "222",
+    "espnAbbrev": "VILL",
+    "name": "Villanova Wildcats"
+  },
+  "IOWA": {
+    "espnId": "2294",
+    "espnAbbrev": "IOWA",
+    "name": "Iowa Hawkeyes"
+  },
+  "MISS": {
+    "espnId": "145",
+    "espnAbbrev": "MISS",
+    "name": "Ole Miss Rebels"
+  },
+  "JOES": {
+    "espnId": "2603",
+    "espnAbbrev": "JOES",
+    "name": "Saint Joseph's Hawks"
+  },
+  "VAN": {
+    "espnId": "238",
+    "espnAbbrev": "VAN",
+    "name": "Vanderbilt Commodores"
+  },
+  "MSU": {
+    "espnId": "127",
+    "espnAbbrev": "MSU",
+    "name": "Michigan State Spartans"
+  },
+  "STAN": {
+    "espnId": "24",
+    "espnAbbrev": "STAN",
+    "name": "Stanford Cardinal"
+  },
+  "FSU": {
+    "espnId": "52",
+    "espnAbbrev": "FSU",
+    "name": "Florida State Seminoles"
+  },
+  "TTU": {
+    "espnId": "2641",
+    "espnAbbrev": "TTU",
+    "name": "Texas Tech Red Raiders"
+  },
+  "UNI": {
+    "espnId": "2460",
+    "espnAbbrev": "UNI",
+    "name": "Northern Iowa Panthers"
+  },
+  "WASH": {
+    "espnId": "264",
+    "espnAbbrev": "WASH",
+    "name": "Washington Huskies"
+  },
+  "WVU": {
+    "espnId": "277",
+    "espnAbbrev": "WVU",
+    "name": "West Virginia Mountaineers"
+  },
+  "ARIZ": {
+    "espnId": "12",
+    "espnAbbrev": "ARIZ",
+    "name": "Arizona Wildcats"
+  },
+  "SYR": {
+    "espnId": "183",
+    "espnAbbrev": "SYR",
+    "name": "Syracuse Orange"
+  },
+  "LUC": {
+    "espnId": "2350",
+    "espnAbbrev": "LUC",
+    "name": "Loyola Chicago Ramblers"
+  },
+  "DRKE": {
+    "espnId": "2181",
+    "espnAbbrev": "DRKE",
+    "name": "Drake Bulldogs"
+  },
+  "HALL": {
+    "espnId": "2550",
+    "espnAbbrev": "HALL",
+    "name": "Seton Hall Pirates"
+  },
+  "SBU": {
+    "espnId": "2619",
+    "espnAbbrev": "STBK",
+    "name": "Stony Brook Seawolves"
+  },
+  "BYU": {
+    "espnId": "252",
+    "espnAbbrev": "BYU",
+    "name": "BYU Cougars"
+  },
+  "VT": {
+    "espnId": "259",
+    "espnAbbrev": "VT",
+    "name": "Virginia Tech Hokies"
+  },
+  "GCU": {
+    "espnId": "2253",
+    "espnAbbrev": "GCU",
+    "name": "Grand Canyon Lopes"
+  },
+  "NEB": {
+    "espnId": "158",
+    "espnAbbrev": "NEB",
+    "name": "Nebraska Cornhuskers"
+  },
+  "GONZ": {
+    "espnId": "2250",
+    "espnAbbrev": "GONZ",
+    "name": "Gonzaga Bulldogs"
+  },
+  "UNM": {
+    "espnId": "167",
+    "espnAbbrev": "UNM",
+    "name": "New Mexico Lobos"
+  },
+  "HOU": {
+    "espnId": "248",
+    "espnAbbrev": "HOU",
+    "name": "Houston Cougars"
+  },
+  "ARK": {
+    "espnId": "8",
+    "espnAbbrev": "ARK",
+    "name": "Arkansas Razorbacks"
+  },
+  "BAY": {
+    "espnId": "239",
+    "espnAbbrev": "BAY",
+    "name": "Baylor Bears"
+  },
+  "RICH": {
+    "espnId": "257",
+    "espnAbbrev": "RICH",
+    "name": "Richmond Spiders"
+  },
+  "UAB": {
+    "espnId": "5",
+    "espnAbbrev": "UAB",
+    "name": "UAB Blazers"
+  },
+  "GMU": {
+    "espnId": "2244",
+    "espnAbbrev": "GMU",
+    "name": "George Mason Patriots"
+  },
+  "UK": {
+    "espnId": "96",
+    "espnAbbrev": "UK",
+    "name": "Kentucky Wildcats"
+  },
+  "LSU": {
+    "espnId": "99",
+    "espnAbbrev": "LSU",
+    "name": "LSU Tigers"
+  },
+  "OU": {
+    "espnId": "201",
+    "espnAbbrev": "OU",
+    "name": "Oklahoma Sooners"
+  },
+  "ILST": {
+    "espnId": "2287",
+    "espnAbbrev": "ILST",
+    "name": "Illinois State Redbirds"
+  },
+  "ALA": {
+    "espnId": "333",
+    "espnAbbrev": "ALA",
+    "name": "Alabama Crimson Tide"
+  },
+  "FLA": {
+    "espnId": "57",
+    "espnAbbrev": "FLA",
+    "name": "Florida Gators"
+  },
+  "SJU": {
+    "espnId": "2599",
+    "espnAbbrev": "SJU",
+    "name": "St. John's Red Storm"
+  },
+  "AUB": {
+    "espnId": "2",
+    "espnAbbrev": "AUB",
+    "name": "Auburn Tigers"
+  },
+  "WAKE": {
+    "espnId": "154",
+    "espnAbbrev": "WAKE",
+    "name": "Wake Forest Demon Deacons"
+  },
+  "ASU": {
+    "espnId": "9",
+    "espnAbbrev": "ASU",
+    "name": "Arizona State Sun Devils"
+  },
+  "WSU": {
+    "espnId": "265",
+    "espnAbbrev": "WSU",
+    "name": "Washington State Cougars"
+  },
+  "SDSU": {
+    "espnId": "21",
+    "espnAbbrev": "SDSU",
+    "name": "San Diego State Aztecs"
+  },
+  "BEL": {
+    "espnId": "2057",
+    "espnAbbrev": "BEL",
+    "name": "Belmont Bruins"
+  },
+  "NU": {
+    "espnId": "77",
+    "espnAbbrev": "NU",
+    "name": "Northwestern Wildcats"
+  },
+  "MIZ": {
+    "espnId": "142",
+    "espnAbbrev": "MIZ",
+    "name": "Missouri Tigers"
+  },
+  "SF": {
+    "espnId": "2539",
+    "espnAbbrev": "SF",
+    "name": "San Francisco Dons"
+  },
+  "MD": {
+    "espnId": "120",
+    "espnAbbrev": "MD",
+    "name": "Maryland Terrapins"
+  },
+  "ND": {
+    "espnId": "87",
+    "espnAbbrev": "ND",
+    "name": "Notre Dame Fighting Irish"
+  },
+  "UCF": {
+    "espnId": "2116",
+    "espnAbbrev": "UCF",
+    "name": "UCF Knights"
+  },
+  "CAL": {
+    "espnId": "25",
+    "espnAbbrev": "CAL",
+    "name": "California Golden Bears"
+  },
+  "BRAD": {
+    "espnId": "71",
+    "espnAbbrev": "BRAD",
+    "name": "Bradley Braves"
+  },
+  "UTAH": {
+    "espnId": "254",
+    "espnAbbrev": "UTAH",
+    "name": "Utah Utes"
+  },
+  "LMU": {
+    "espnId": "2351",
+    "espnAbbrev": "LMU",
+    "name": "Loyola Marymount Lions"
+  },
+  "USC": {
+    "espnId": "30",
+    "espnAbbrev": "USC",
+    "name": "USC Trojans"
+  },
+  "UIC": {
+    "espnId": "82",
+    "espnAbbrev": "UIC",
+    "name": "UIC Flames"
+  },
+  "UVA": {
+    "espnId": "258",
+    "espnAbbrev": "UVA",
+    "name": "Virginia Cavaliers"
+  },
+  "DAV": {
+    "espnId": "2166",
+    "espnAbbrev": "DAV",
+    "name": "Davidson Wildcats"
+  },
+  "TA&M": {
+    "espnId": "245",
+    "espnAbbrev": "TA&M",
+    "name": "Texas A&M Aggies"
+  },
+  "WIS": {
+    "espnId": "275",
+    "espnAbbrev": "WIS",
+    "name": "Wisconsin Badgers"
+  },
+  "TCU": {
+    "espnId": "2628",
+    "espnAbbrev": "TCU",
+    "name": "TCU Horned Frogs"
+  },
+  "SEA": {
+    "espnId": "2547",
+    "espnAbbrev": "SEA",
+    "name": "Seattle U Redhawks"
+  },
+  "UGA": {
+    "espnId": "61",
+    "espnAbbrev": "UGA",
+    "name": "Georgia Bulldogs"
+  },
+  "PAC": {
+    "espnId": "279",
+    "espnAbbrev": "PAC",
+    "name": "Pacific Tigers"
+  },
+  "CIN": {
+    "espnId": "2132",
+    "espnAbbrev": "CIN",
+    "name": "Cincinnati Bearcats"
+  },
+  "LOU": {
+    "espnId": "97",
+    "espnAbbrev": "LOU",
+    "name": "Louisville Cardinals"
+  },
+  "OKST": {
+    "espnId": "197",
+    "espnAbbrev": "OKST",
+    "name": "Oklahoma State Cowboys"
+  },
+  "SMC": {
+    "espnId": "2608",
+    "espnAbbrev": "SMC",
+    "name": "Saint Mary's Gaels"
+  },
+  "CREI": {
+    "espnId": "156",
+    "espnAbbrev": "CREI",
+    "name": "Creighton Bluejays"
+  },
+  "UNT": {
+    "espnId": "249",
+    "espnAbbrev": "UNT",
+    "name": "North Texas Mean Green"
+  },
+  "MIA": {
+    "espnId": "2390",
+    "espnAbbrev": "MIA",
+    "name": "Miami Hurricanes"
+  },
+  "BOIS": {
+    "espnId": "68",
+    "espnAbbrev": "BOIS",
+    "name": "Boise State Broncos"
+  },
+  "XAV": {
+    "espnId": "2752",
+    "espnAbbrev": "XAV",
+    "name": "Xavier Musketeers"
+  },
+  "UCLA": {
+    "espnId": "26",
+    "espnAbbrev": "UCLA",
+    "name": "UCLA Bruins"
+  },
+  "MINN": {
+    "espnId": "135",
+    "espnAbbrev": "MINN",
+    "name": "Minnesota Golden Gophers"
+  },
+  "NEV": {
+    "espnId": "2440",
+    "espnAbbrev": "NEV",
+    "name": "Nevada Wolf Pack"
+  },
+  "VCU": {
+    "espnId": "2670",
+    "espnAbbrev": "VCU",
+    "name": "VCU Rams"
+  },
+  "ORE": {
+    "espnId": "2483",
+    "espnAbbrev": "ORE",
+    "name": "Oregon Ducks"
+  },
+  "DUQ": {
+    "espnId": "2184",
+    "espnAbbrev": "DUQ",
+    "name": "Duquesne Dukes"
+  },
+  "PORT": {
+    "espnId": "2501",
+    "espnAbbrev": "PORT",
+    "name": "Portland Pilots"
+  },
+  "SIU": {
+    "espnId": "79",
+    "espnAbbrev": "SIU",
+    "name": "Southern Illinois Salukis"
+  },
+  "SMU": {
+    "espnId": "2567",
+    "espnAbbrev": "SMU",
+    "name": "SMU Mustangs"
+  },
+  "PROV": {
+    "espnId": "2507",
+    "espnAbbrev": "PROV",
+    "name": "Providence Friars"
+  },
+  "GTWN": {
+    "espnId": "46",
+    "espnAbbrev": "GTWN",
+    "name": "Georgetown Hoyas"
+  },
+  "BUT": {
+    "espnId": "2086",
+    "espnAbbrev": "BUT",
+    "name": "Butler Bulldogs"
+  },
+  "MEM": {
+    "espnId": "235",
+    "espnAbbrev": "MEM",
+    "name": "Memphis Tigers"
+  },
+  "CSU": {
+    "espnId": "36",
+    "espnAbbrev": "CSU",
+    "name": "Colorado State Rams"
+  },
+  "DAY": {
+    "espnId": "2168",
+    "espnAbbrev": "DAY",
+    "name": "Dayton Flyers"
+  },
+  "RUTG": {
+    "espnId": "164",
+    "espnAbbrev": "RUTG",
+    "name": "Rutgers Scarlet Knights"
+  },
+  "TEX": {
+    "espnId": "251",
+    "espnAbbrev": "TEX",
+    "name": "Texas Longhorns"
+  },
+  "WICH": {
+    "espnId": "2724",
+    "espnAbbrev": "WICH",
+    "name": "Wichita State Shockers"
+  },
+  "ECU": {
+    "espnId": "151",
+    "espnAbbrev": "ECU",
+    "name": "East Carolina Pirates"
+  },
+  "GW": {
+    "espnId": "45",
+    "espnAbbrev": "GW",
+    "name": "George Washington Revolutionaries"
+  },
+  "USD": {
+    "espnId": "301",
+    "espnAbbrev": "USD",
+    "name": "San Diego Toreros"
+  },
+  "MARQ": {
+    "espnId": "269",
+    "espnAbbrev": "MARQ",
+    "name": "Marquette Golden Eagles"
+  },
+  "VAL": {
+    "espnId": "2674",
+    "espnAbbrev": "VAL",
+    "name": "Valparaiso Beacons"
+  },
+  "KSU": {
+    "espnId": "2306",
+    "espnAbbrev": "KSU",
+    "name": "Kansas State Wildcats"
+  },
+  "ORST": {
+    "espnId": "204",
+    "espnAbbrev": "ORST",
+    "name": "Oregon State Beavers"
+  },
+  "DEP": {
+    "espnId": "305",
+    "espnAbbrev": "DEP",
+    "name": "DePaul Blue Demons"
+  },
+  "INST": {
+    "espnId": "282",
+    "espnAbbrev": "INST",
+    "name": "Indiana State Sycamores"
+  },
+  "SC": {
+    "espnId": "2579",
+    "espnAbbrev": "SC",
+    "name": "South Carolina Gamecocks"
+  },
+  "PSU": {
+    "espnId": "213",
+    "espnAbbrev": "PSU",
+    "name": "Penn State Nittany Lions"
+  },
+  "FRES": {
+    "espnId": "278",
+    "espnAbbrev": "FRES",
+    "name": "Fresno State Bulldogs"
+  },
+  "LAS": {
+    "espnId": "2325",
+    "espnAbbrev": "LAS",
+    "name": "La Salle Explorers"
+  },
+  "MSST": {
+    "espnId": "344",
+    "espnAbbrev": "MSST",
+    "name": "Mississippi State Bulldogs"
+  },
+  "FAU": {
+    "espnId": "2226",
+    "espnAbbrev": "FAU",
+    "name": "Florida Atlantic Owls"
+  },
+  "URI": {
+    "espnId": "227",
+    "espnAbbrev": "URI",
+    "name": "Rhode Island Rams"
+  },
+  "WYO": {
+    "espnId": "2751",
+    "espnAbbrev": "WYO",
+    "name": "Wyoming Cowboys"
+  },
+  "GT": {
+    "espnId": "59",
+    "espnAbbrev": "GT",
+    "name": "Georgia Tech Yellow Jackets"
+  },
+  "UNLV": {
+    "espnId": "2439",
+    "espnAbbrev": "UNLV",
+    "name": "UNLV Rebels"
+  },
+  "FOR": {
+    "espnId": "2230",
+    "espnAbbrev": "FOR",
+    "name": "Fordham Rams"
+  },
+  "PEPP": {
+    "espnId": "2492",
+    "espnAbbrev": "PEPP",
+    "name": "Pepperdine Waves"
+  },
+  "EVAN": {
+    "espnId": "339",
+    "espnAbbrev": "EVAN",
+    "name": "Evansville Purple Aces"
+  },
+  "RICE": {
+    "espnId": "242",
+    "espnAbbrev": "RICE",
+    "name": "Rice Owls"
+  },
+  "TEM": {
+    "espnId": "218",
+    "espnAbbrev": "TEM",
+    "name": "Temple Owls"
+  },
+  "MUR": {
+    "espnId": "93",
+    "espnAbbrev": "MUR",
+    "name": "Murray State Racers"
+  },
+  "PITT": {
+    "espnId": "221",
+    "espnAbbrev": "PITT",
+    "name": "Pittsburgh Panthers"
+  },
+  "CLT": {
+    "espnId": "2429",
+    "espnAbbrev": "CLT",
+    "name": "Charlotte 49ers"
+  },
+  "TULN": {
+    "espnId": "2655",
+    "espnAbbrev": "TULN",
+    "name": "Tulane Green Wave"
+  },
+  "COLO": {
+    "espnId": "38",
+    "espnAbbrev": "COLO",
+    "name": "Colorado Buffaloes"
+  },
+  "SJSU": {
+    "espnId": "23",
+    "espnAbbrev": "SJSU",
+    "name": "San José State Spartans"
+  },
+  "UTSA": {
+    "espnId": "2636",
+    "espnAbbrev": "UTSA",
+    "name": "UTSA Roadrunners"
+  },
+  "AF": {
+    "espnId": "2005",
+    "espnAbbrev": "AF",
+    "name": "Air Force Falcons"
+  }
+}

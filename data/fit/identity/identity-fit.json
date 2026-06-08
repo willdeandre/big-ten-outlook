@@ -1,0 +1,26 @@
+{
+  "form": "z_proj = z_now + lambda * (projSignal - lastSignal) / sd_signal",
+  "factor": "eFG% (only four-factor reconstructable as a true team value from player box files)",
+  "lambda": 0.3516,
+  "lambda_continuity": {
+    "b0": 0.5189,
+    "b1": -0.2814,
+    "form": "lambda(c) = b0 + b1 * continuity"
+  },
+  "n": 2837,
+  "oos_rmse": {
+    "freeze_0": 0.9562,
+    "current_0p6": 0.9256,
+    "full_1": 1.0412,
+    "fitted_const": 0.907,
+    "fitted_continuity": 0.9025
+  },
+  "detected_cols": {
+    "efg": 7,
+    "twoP": 16,
+    "threeP": 19,
+    "efg_reproduction_mae": 0.022
+  },
+  "note": "fit on consecutive D1 team-seasons; projSignal uses each returner/transfer's prior-year line, freshmen excluded (mirrors lib/models.ts). Applied across all three personnel-driven factors; tempo is carried.",
+  "source": "data/recruiting/outcomes/torvik_*.csv (2018-2026)"
+}

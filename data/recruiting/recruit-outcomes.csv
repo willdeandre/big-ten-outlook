@@ -1,0 +1,902 @@
+rsci,class_year,fr_season,name,college,pos,height,status,outcome_class,match_type,torvik_team,min_pct,bpm,obpm,dbpm
+1,2025,2026,AJ Dybantsa,BYU,SF,"6'9""",matched,freshman,team,BYU,86.6,6.22968,5.88655,0.34313
+2,2025,2026,Darryn Peterson,Kansas,SG,"6'5""",matched,freshman,team,Kansas,49.4,7.78055,5.5435,2.23705
+3,2025,2026,Cameron Boozer,Duke,PF,"6'9""",matched,freshman,team,Duke,83.6,16.0077,10.2357,5.77199
+4,2025,2026,Nate Ament,Tennessee,PF,"6'9""",matched,freshman,team,Tennessee,69.5,6.11075,2.74626,3.36448
+5,2025,2026,Caleb Wilson,North Carolina,PF,"6'9""",matched,freshman,team,North Carolina,56.7,12.2009,6.20691,5.99398
+6,2025,2026,Chris Cenac,Houston,PF,"6'10""",matched,freshman,team,Houston,61.8,6.28734,2.13826,4.14908
+7,2025,2026,Mikel Brown Jr,Louisville,PG,"6'3""",matched,freshman,team,Louisville,43.8,4.95751,4.06737,0.890134
+8,2025,2026,Koa Peat,Arizona,PF,"6'8""",matched,freshman,team,Arizona,63.9,7.99692,4.11329,3.88364
+9,2025,2026,Brayden Burries,Arizona,SG,"6'4""",matched,freshman,team,Arizona,74.3,10.2047,6.02988,4.17483
+10,2025,2026,Darius Acuff Jr,Arkansas,PG,"6'3""",matched,freshman,team,Arkansas,84.3,6.6812,7.92234,-1.24114
+11,2025,2026,Tounde Yessoufou,Baylor,SF,"6'5""",matched,freshman,team,Baylor,81.7,5.2792,4.1473,1.1319
+12,2025,2026,Meleek Thomas,Arkansas,PG,"6'4""",matched,freshman,team,Arkansas,75.2,5.85943,5.20653,0.652901
+12,2025,2026,Isiah Harwell,Houston,SG,"6'6""",matched,freshman,team,Houston,29.9,4.02904,0.149713,3.87932
+14,2025,2026,Braylon Mullins,Connecticut,SG,"6'5""",matched,freshman,team,Connecticut,57.8,6.05107,3.20603,2.84504
+15,2025,2026,Kingston Flemings,Houston,PG,"6'3""",matched,freshman,team,Houston,78.9,10.3482,5.86741,4.48078
+16,2025,2026,Nikolas Khamenia,Duke,PF,"6'8""",matched,freshman,team,Duke,49.6,5.55131,2.84456,2.70675
+17,2025,2026,Jalen Haralson,Notre Dame,SF,"6'6""",matched,freshman,team,Notre Dame,57.0,1.14207,1.58307,-0.441008
+18,2025,2026,Trey McKenney,Michigan,SG,"6'4""",matched,freshman,team,Michigan,55.0,6.00323,4.50577,1.49745
+19,2025,2026,Cayden Boozer,Duke,PG,"6'4""",matched,freshman,team,Duke,57.0,4.75247,2.66917,2.0833
+20,2025,2026,Jasper Johnson,Kentucky,SG,"6'4""",matched,freshman,team,Kentucky,29.0,-1.51424,0.577748,-2.09199
+20,2025,2026,Matthew Able,NC State,SG,"6'5""",no_show,no_show_d1,,,,,,
+22,2025,2026,Shelton Henderson,Miami,SF,"6'6""",matched,freshman,name_unique,Miami FL,78.1,4.55957,2.82331,1.73626
+23,2025,2026,Shon Abaev,Cincinnati,SF,"6'7""",matched,freshman,team,Cincinnati,28.8,0.290619,-1.24963,1.54025
+23,2025,2026,Dwayne Aristode,Arizona,SF,"6'7""",matched,freshman,team,Arizona,29.8,8.21119,4.93151,3.27967
+25,2025,2026,Malachi Moreno,Kentucky,C,"7'0""",matched,freshman,team,Kentucky,56.4,8.58588,2.6445,5.94138
+26,2025,2026,Darius Adams,Maryland,SG,"6'5""",matched,freshman,team,Maryland,63.9,-1.74509,-0.981145,-0.763946
+27,2025,2026,Eric Reibe,Connecticut,C,"7'0""",matched,freshman,team,Connecticut,34.3,6.71796,2.43862,4.27933
+28,2025,2026,CJ Ingram,Florida,SF,"6'6""",matched,freshman,team,Florida,8.1,5.13855,2.95535,2.1832
+29,2025,2026,Alijah Arenas,USC,SG,"6'6""",matched,freshman,team,USC,30.6,-2.54954,-1.72163,-0.827908
+30,2025,2026,Sadiq White Jr,Syracuse,PF,"6'8""",matched,freshman,team,Syracuse,36.0,1.58464,-0.103485,1.68812
+31,2025,2026,Niko Bundalo,Mississippi,PF,"6'11""",matched,freshman,team,Mississippi,2.5,-7.75239,-9.21654,1.46415
+32,2025,2026,Kiyan Anthony,Syracuse,SG,"6'5""",matched,freshman,team,Syracuse,41.5,-3.48398,-0.868423,-2.61556
+33,2025,2026,Acaden Lewis,Villanova,PG,"6'2""",matched,freshman,team,Villanova,75.4,4.44724,2.17572,2.27152
+34,2025,2026,London Jemison,Alabama,PF,"6'7""",matched,freshman,team,Alabama,36.6,3.99908,2.82133,1.17775
+35,2025,2026,Kayden Mingo,Penn State,PG,"6'1""",matched,freshman,team,Penn St.,70.1,3.63375,2.74751,0.88624
+36,2025,2026,Mouhamed Sylla,Georgia Tech,C,"6'10""",matched,freshman,team,Georgia Tech,27.6,0.712737,-2.0852,2.79793
+37,2025,2026,Xavion Staton,BYU,C,"6'11""",matched,freshman,team,BYU,3.1,4.19401,-1.43873,5.63274
+38,2025,2026,Jamier Jones,Providence,PF,"6'6""",matched,freshman,team,Providence,58.9,2.26824,2.15401,0.114239
+39,2025,2026,Davis Fogle,Gonzaga,SG,"6'7""",matched,freshman,team,Gonzaga,35.7,7.03319,3.40635,3.62684
+40,2025,2026,Jaden Toombs,SMU,C,"6'9""",matched,freshman,team,SMU,39.3,3.91485,2.39809,1.51676
+41,2025,2026,Alex Lloyd,Florida,SG,"6'3""",matched,freshman,team,Florida,5.8,-2.85554,-4.02798,1.17244
+42,2025,2026,Jacob Wilkins,Georgia,SF,"6'7""",matched,freshman,team_lastname,Georgia,24.3,4.37391,3.20879,1.16512
+43,2025,2026,Derek Dixon,North Carolina,PG-SG,"6'3""",matched,freshman,team,North Carolina,55.6,1.81354,1.43702,0.376525
+43,2025,2026,Jerry Easter,USC,PG,"6'5""",matched,freshman,team,USC,38.5,-0.472231,-2.16037,1.68813
+45,2025,2026,Davion Hannah,Alabama,SG,"6'5""",matched,freshman,team,Alabama,9.1,2.92802,-0.0849772,3.013
+46,2025,2026,Hudson Greer,Creighton,SF,"6'6""",matched,freshman,team,Creighton,22.1,0.112171,-1.1135,1.22568
+47,2025,2026,Sebastian Williams-Adams,Auburn,PF,"6'8""",matched,freshman,team,Auburn,67.7,4.92895,2.37314,2.55581
+48,2025,2026,Tylis Jordan,Mississippi,PF,"6'9""",no_show,no_show_d1,,,,,,
+48,2025,2026,Sebastian Wilkins,Duke,PF,"6'8""",no_show,no_show_d1,,,,,,
+50,2025,2026,JJ Mandaquit,Washington,PG,"6'1""",matched,freshman,team,Washington,32.3,0.748128,0.437843,0.310285
+51,2025,2026,Jamarion Batemon,Iowa State,SG,"6'3""",matched,freshman,team,Iowa St.,39.0,1.9613,1.23756,0.72374
+52,2025,2026,Cam Ward,Michigan State,PF,"6'7""",matched,freshman,team_lastname,Michigan St.,36.9,3.46787,-0.318949,3.78681
+53,2025,2026,Nyk Lewis,VCU,PG,"6'1""",matched,freshman,team,VCU,57.3,5.01657,3.64825,1.36833
+53,2025,2026,Joshua Lewis,Louisana,SF,"6'6""",matched,freshman,name_unique,Louisiana,30.8,-1.65239,-0.846424,-0.805965
+55,2025,2026,Jordan Scott,Michigan State,SF,6'7',matched,freshman,team,Michigan St.,51.7,8.20929,3.51098,4.69831
+56,2025,2026,Braydon Hawthorne,Kentucky,SF,"6'8""",no_show,no_show_d1,,,,,,
+57,2025,2026,Chance Mallory,Virginia,PG,"5'9""",matched,freshman,team,Virginia,59.2,8.86607,5.55157,3.3145
+58,2025,2026,Keyshuan Tillery,Cincinnati,PG,"6'0""",matched,freshman,team,Cincinnati,29.1,-0.30292,-2.48324,2.18032
+59,2025,2026,Kaden Magwood,Auburn,PG-SG,"6'3""",matched,freshman,team,Auburn,14.0,-0.524868,1.67274,-2.1976
+60,2025,2026,Dante Allen,Miami,PG,"6'3""",matched,freshman,name_unique,Miami FL,51.1,2.93843,1.41743,1.521
+60,2025,2026,A'mare Bynum,Ohio State,C,"6'8""",matched,freshman,team_lastname,Ohio St.,70.5,5.52863,2.22453,3.30411
+62,2025,2026,Winters Grady,Michigan,SF,"6'5""",matched,freshman,team,Michigan,3.4,0.409776,-0.605964,1.01574
+63,2025,2026,John Clark,Texas,C,"6'9""",no_show,no_show_d1,,,,,,
+64,2025,2026,Isaiah Denis,North Carolina,PG-SG,"6'5""",matched,freshman,team,North Carolina,2.5,3.11044,3.69239,-0.581949
+65,2025,2026,King Grace,Mississippi State,SG,"6'5""",matched,freshman,team,Mississippi St.,22.4,1.11204,0.879842,0.2322
+66,2025,2026,Kayden Edwards,TCU,SG,"6'2""",matched,freshman,team,TCU,6.3,-0.84027,1.45623,-2.2965
+67,2025,2026,Jalen Reece,LSU,PG,"6'0""",matched,freshman,team,LSU,57.9,-0.619953,0.0882348,-0.708188
+68,2025,2026,Zac Foster,Clemson,SG,"6'3""",matched,freshman,team,Clemson,15.9,1.02517,-0.45121,1.47638
+69,2025,2026,Amari Allen,Alabama,SF,"6'7""",matched,freshman,team,Alabama,64.0,8.85086,5.43101,3.41985
+69,2025,2026,Elzie Harrington,Harvard,SG,"6'5""",matched,freshman,name_unique,San Diego St.,35.8,-0.0822987,-0.662306,0.580007
+71,2025,2026,Nigel Walls,SMU,PF,"6'10""",matched,freshman,team,SMU,2.3,4.98578,-5.65112,10.6369
+72,2025,2026,Amari Evans,Tennessee,SG,"6'5""",matched,freshman,team,Tennessee,33.8,6.66567,1.2872,5.37847
+73,2025,2026,Kelvin Odih,St. John's,SF,"6'4""",matched,freshman,team,St. John's,3.7,3.80005,-0.133315,3.93336
+73,2025,2026,Tee Bartlett,Mississippi State,C,"6'10""",no_show,no_show_d1,,,,,,
+73,2025,2026,Karim Lopez,,PF,"6'8""",no_show,pro_path,,,,,,
+76,2025,2026,Mazi Mosley,LSU,SG,"6'5""",matched,freshman,team,LSU,9.2,-2.82284,-1.02334,-1.79949
+77,2025,2026,Eli Ellis,South Carolina,PG,"6'0""",matched,freshman,team,South Carolina,57.8,0.527955,-0.0556691,0.583624
+78,2025,2026,Trent Sisley,Indiana,PF,"6'7""",matched,freshman,team,Indiana,30.6,-0.865139,-0.327848,-0.537291
+78,2025,2026,Zymicah Wilkins,NC State,C,"6'8""",no_show,no_show_d1,,,,,,
+78,2025,2026,Kai Rogers,Oklahoma,C,"6'9""",matched,freshman,team,Oklahoma,12.2,5.93577,2.28818,3.64759
+81,2025,2026,Alec Blair,Oklahoma,SF,"6'6""",matched,freshman,team,Oklahoma,0.2,-4.18429,6.41867,-10.603
+81,2025,2026,Akai Fleming,Georgia Tech,SG,"6'4""",matched,freshman,team,Georgia Tech,61.5,-3.08513,-1.93037,-1.15476
+81,2025,2026,Dame Sarr,Duke,SG,"6'6""",matched,freshman,team,Duke,58.8,5.86094,1.58077,4.28017
+84,2025,2026,Kareem Stagg,Georgia,C,"6'8""",matched,freshman,team,Georgia,31.7,2.47313,1.65342,0.819703
+85,2025,2026,Bryson Tiller,Kansas,PF,"6'10""",matched,freshman,team,Kansas,64.2,3.20306,-1.56616,4.76922
+86,2025,2026,Chris Jeffrey,Villanova,SG-SF,"6'3""",matched,freshman,team_lastname,Villanova,13.5,6.25036,3.59803,2.65233
+87,2025,2026,Ben Ahmed,Oklahoma State,C,"6'9""",matched,freshman,team_lastname,Oklahoma St.,18.7,-0.380612,0.114676,-0.495288
+88,2025,2026,Dorian Jones,Ohio State,SG,"6'4""",no_show,no_show_d1,,,,,,
+89,2025,2026,Efeosa Oliogu,Butler,SF,"6'5""",no_show,no_show_d1,,,,,,
+89,2025,2026,Xzavion Mitchell,Iowa State,SF,"6'6""",matched,freshman,team,Iowa St.,1.3,-5.71254,-3.39492,-2.31761
+91,2025,2026,Maikcol Perez,Baylor,PF,"6'8""",no_show,no_show_d1,,,,,,
+92,2025,2026,Aleks Alston,Maryland,SF,"6'9""",matched,freshman,team,Maryland,16.2,-0.398904,-2.13272,1.73381
+93,2025,2026,Isaiah Sealy,Arkansas,PG-SG,"6'7""",matched,freshman,team,Arkansas,8.9,4.18229,2.227,1.95529
+94,2025,2026,Omer Mayer,Purdue,PG,"6'4""",matched,freshman,team,Purdue,35.6,0.683934,1.18359,-0.499655
+95,2025,2026,Chris Nwuli,Rutgers,PF,"6'7""",matched,freshman,team_lastname,Rutgers,22.0,-1.75114,-3.42501,1.67387
+96,2025,2026,Nigel James,Marquette,PG,"6'0""",matched,freshman,team,Marquette,72.2,5.77469,3.64104,2.13366
+96,2025,2026,Paul Semedo,,C,"7'1""",no_show,pro_path,,,,,,
+98,2025,2026,Aaron Rowe,Missouri,PG,"6'0""",no_show,no_show_d1,,,,,,
+99,2025,2026,Ryder Frost,Notre Dame,SF,"6'6""",matched,freshman,team,Notre Dame,12.8,0.206184,3.44753,-3.24134
+100,2025,2026,Brady Koehler,Notre Dame,PF,"6'8""",matched,freshman,team,Notre Dame,38.1,3.07668,-0.583098,3.65978
+1,2024,2025,Cooper Flagg,Duke,SF,"6'9""",matched,freshman,team,Duke,72.8,14.1669,7.20267,6.96426
+2,2024,2025,"Arious ""Ace"" Bailey",Rutgers,SF,"6'8""",matched,freshman,team,Rutgers,76.6,3.67931,2.41786,1.26145
+3,2024,2025,Dylan Harper,Rutgers,PG,"6'5""",matched,freshman,team,Rutgers,72.4,8.09568,6.82484,1.27084
+4,2024,2025,V.J. Edgecombe,Baylor,SF,"6'4""",matched,freshman,team,Baylor,76.2,9.88066,6.08753,3.79313
+5,2024,2025,Tre Johnson,Texas,SG,"6'6""",matched,freshman,team,Texas,80.6,3.63029,4.25245,-0.622164
+6,2024,2025,Ian Jackson,North Carolina,SF,"6'4""",matched,freshman,team,North Carolina,57.5,2.57194,2.66767,-0.0957288
+7,2024,2025,Jalil Bethea,Miami,SG,"6'4""",matched,freshman,name_unique,Miami FL,46.9,-5.01498,-1.3856,-3.62939
+8,2024,2025,Jayden Quaintance,Arizona State,C,"6'9""",matched,freshman,team,Arizona St.,53.1,8.83929,1.41368,7.42561
+8,2024,2025,Donnie Freeman,Syracuse,PF,"6'9""",matched,freshman,team,Syracuse,26.4,1.35617,0.971825,0.38434
+10,2024,2025,Liam McNeeley,Connecticut,SF,"6'7""",matched,freshman,team,Connecticut,61.1,0.927904,1.6481,-0.720199
+11,2024,2025,Drake Powell,North Carolina,SG,"6'5""",matched,freshman,team,North Carolina,63.6,6.33368,3.01925,3.31443
+11,2024,2025,Asa Newell,Georgia,PF,"6'9""",matched,freshman,team,Georgia,72.5,8.33578,6.54432,1.79146
+13,2024,2025,Derrion Reid,Alabama,SF,"6'7""",matched,freshman,team,Alabama,22.6,2.61306,1.93493,0.678134
+14,2024,2025,Derik Queen,Maryland,C,"6'9""",matched,freshman,team,Maryland,75.6,7.16213,2.17559,4.98654
+14,2024,2025,Kon Knueppel,Duke,SG,"6'5""",matched,freshman,team,Duke,76.2,9.80863,7.46881,2.33982
+16,2024,2025,Isaiah Evans,Duke,SF,"6'7""",matched,freshman,team,Duke,31.8,4.48838,5.01942,-0.531035
+17,2024,2025,Boogie Fland,Arkansas,PG,"6'2""",matched,freshman,team,Arkansas,46.0,4.70451,4.15842,0.546092
+18,2024,2025,Flory Bidunga,Kansas,C,"6'9""",matched,freshman,team,Kansas,40.3,10.0878,2.05651,8.03131
+19,2024,2025,Bryson Tucker,Indiana,SF,"6'6""",matched,freshman,team,Indiana,29.6,-2.67831,-2.70861,0.0302996
+20,2024,2025,Carter Bryant,Arizona,PF,"6'8""",matched,freshman,team,Arizona,48.0,9.174,3.7411,5.4329
+21,2024,2025,Aiden Sherrell,Alabama,C,"6'11""",matched,freshman,team,Alabama,21.1,6.28531,4.64341,1.6419
+22,2024,2025,Karter Knox,Arkansas,SG,"6'5""",matched,freshman,team,Arkansas,59.5,3.30763,1.52446,1.78316
+23,2024,2025,Joson Sanon,Arizona,SG,"6'5""",matched,freshman,name_unique,Arizona St.,57.0,-0.158269,0.371848,-0.530117
+24,2024,2025,Pat Ngongba,Duke,C,"6'10""",matched,freshman,team_lastname,Duke,20.2,13.5891,7.37941,6.20969
+25,2024,2025,Robert Wright III,Baylor,PG,6'1'',matched,freshman,team,Baylor,72.4,0.959113,1.72913,-0.770015
+26,2024,2025,Morez Johnson,Illinois,PF,"6'9""",matched,freshman,team,Illinois,37.5,6.51867,3.53274,2.98594
+27,2024,2025,Billy Richmond,Arkansas,SF,6'6'',matched,freshman,team,Arkansas,43.5,2.50774,-0.0463889,2.55413
+28,2024,2025,Tahaad Pettiford,Auburn,PG,"5'10""",matched,freshman,team,Auburn,57.1,5.51192,4.83161,0.680306
+29,2024,2025,Trent Perry,UCLA,PG,6'4'',matched,freshman,team,UCLA,26.7,4.56251,1.84291,2.71959
+30,2024,2025,Annor Boateng,Missouri,SF,"6'4""",matched,freshman,team,Missouri,8.0,-1.04928,-1.48515,0.435861
+31,2024,2025,Jase Richardson,Michigan State,PG,"6'3""",matched,freshman,team,Michigan St.,61.5,9.03829,5.67548,3.36282
+32,2024,2025,Labaron Philon,Alabama,PG,6'2'',matched,freshman,team,Alabama,61.3,8.09019,5.16299,2.9272
+33,2024,2025,Khani Rooths,Louisville,PF,"6'8""",matched,freshman,team,Louisville,33.4,1.58767,-0.985984,2.57366
+34,2024,2025,Jackson McAndrew,Creighton,PF,6'9'',matched,freshman,team,Creighton,54.3,2.79807,2.81535,-0.017284
+35,2024,2025,Ahmad Nowell,Connecticut,PG,6'1'',matched,freshman,team,Connecticut,8.1,0.701309,0.372909,0.328399
+35,2024,2025,Darren Harris,Duke,SG,6'5'',matched,freshman,team,Duke,8.2,2.47453,2.68822,-0.213691
+37,2024,2025,Kanon Catchings,Purdue,SF,6'6'',matched,freshman,name_unique,BYU,36.8,4.85532,3.69198,1.16334
+38,2024,2025,Cam Scott,South Carolina,SF,"6'5""",matched,freshman,team,South Carolina,20.5,-6.53331,-4.93471,-1.59859
+39,2024,2025,Rakease Passmore,Kansas,SG,6'4'',matched,freshman,team,Kansas,8.4,-3.82135,-6.45692,2.63557
+40,2024,2025,Thomas Sorber,Georgetown,C,6'9'',matched,freshman,team,Georgetown,55.3,7.52948,1.49932,6.03016
+41,2024,2025,Mercy Miller,Houston,SG,"6'4""",matched,freshman,team,Houston,11.7,1.54859,-1.07149,2.62008
+42,2024,2025,Somto Cyril,Georgia,C,6'10'',matched,freshman,team,Georgia,35.0,5.89188,-1.05693,6.94881
+43,2024,2025,Zoom Diallo,Washington,PG,"6'3""",matched,freshman,team,Washington,63.1,-1.03799,0.191227,-1.22922
+44,2024,2025,Naasir Cunningham,Alabama,SF,6'7'',no_show,no_show_d1,,,,,,
+45,2024,2025,Tyler Betsey,Cincinnati,SF,6'6'',matched,freshman,team,Cincinnati,27.2,-0.950989,-0.13186,-0.819129
+46,2024,2025,Isaiah Elohim,USC,SF,6'4'',matched,freshman,team,USC,7.3,-1.23661,-0.181707,-1.05491
+47,2024,2025,Austin Swartz,Miami,SG,6'4'',matched,freshman,name_unique,Miami FL,43.1,-2.75454,0.417497,-3.17204
+48,2024,2025,John Mobley,Ohio State,PG,6'0'',matched,freshman,team,Ohio St.,68.0,2.06853,3.25279,-1.18426
+49,2024,2025,Jason Asemota,Baylor,SF,"6'7""",matched,freshman,team,Baylor,9.8,2.63682,0.343606,2.29321
+50,2024,2025,Kur Teng,Michigan State,SG,6'3'',matched,freshman,team,Michigan St.,4.0,-1.41769,-3.14323,1.72554
+51,2024,2025,Khaman Maluach,Duke,C,"7'2""",matched,freshman,team,Duke,53.1,10.937,6.36886,4.56816
+51,2024,2025,Jamari Phillips,Arizona,PG,"6'2""",matched,freshman,name_unique,Oregon,5.2,-7.42916,-6.51879,-0.910367
+53,2024,2025,Paul McNeil,NC State,SF,6'5'',matched,freshman,name_unique,N.C. State,16.7,5.96403,6.95595,-0.991921
+54,2024,2025,David Castillo,Kansas State,PG,6'1'',matched,freshman,team,Kansas St.,24.1,-3.37567,-3.45381,0.0781423
+55,2024,2025,Jaiden Glover,St. John's,SF,6'5'',matched,freshman,team,St. John's,9.6,-4.19589,-3.73518,-0.460708
+56,2024,2025,Vyctorius Miller,LSU,SG,6'5'',matched,freshman,team,LSU,36.8,1.1123,1.44688,-0.334583
+57,2024,2025,Jaeden Mustaf,Georgia Tech,SG,6'4'',matched,freshman,team,Georgia Tech,46.0,-1.29671,-2.03284,0.736131
+58,2024,2025,John Bol,Mississippi,C,7'1'',matched,freshman,team,Mississippi,4.8,-2.13525,-3.38422,1.24897
+59,2024,2025,Nasir Mohammed,Notre Dame,SF,6'5'',no_show,no_show_d1,,,,,,
+60,2024,2025,Curtis Givens,LSU,PG,6'2'',matched,freshman,team,LSU,44.9,-4.14206,-2.95796,-1.1841
+61,2024,2025,Jahki Howard,Auburn,SF,6'6'',matched,freshman,team,Auburn,12.6,4.50182,3.57026,0.931567
+61,2024,2025,Jalen Shelley,USC,SF,6'7'',matched,freshman,team,USC,11.9,1.61555,-0.665896,2.28145
+63,2024,2025,Isaiah Abraham,Connecticut,SF,6'7'',matched,freshman,team,Connecticut,2.3,-4.97587,0.0255928,-5.00146
+64,2024,2025,Robert Miller,LSU,C,6'10'',matched,freshman,team,LSU,38.7,5.17834,0.971782,4.20656
+65,2024,2025,Damarius Owens,Marquette,PF,6'6'',matched,freshman,team,Marquette,20.9,-0.851165,-2.06775,1.21659
+66,2024,2025,Nic Codie,Texas,PF,6'7'',matched,freshman,team,Texas,7.3,2.96421,2.64978,0.314436
+67,2024,2025,Matthew Hodge,Villanova,PF,"6'8""",matched_offyear,freshman,team_lastname,Villanova,60.0,3.91141,2.23386,1.67755
+68,2024,2025,Justin Pippen,Michigan,SG,"6'3""",matched,freshman,team,Michigan,12.6,1.36854,0.22244,1.1461
+69,2024,2025,Nojus Indrusaitis,Iowa State,SF,6'4'',matched,freshman,team,Iowa St.,6.1,-7.13218,-4.99149,-2.14069
+70,2024,2025,Josiah Moseley,Villanova,PF,"6'6""",matched,freshman,team,Villanova,21.4,0.743017,0.875735,-0.132719
+71,2024,2025,Marcus Allen,Missouri,PF,6'6'',matched,freshman,team,Missouri,17.5,3.07825,1.70435,1.37389
+72,2024,2025,Kayvaun Mulready,Georgetown,SF,6'6'',matched,freshman,team,Georgetown,12.9,-1.44271,-1.66762,0.224911
+73,2024,2025,Tyler McKinley,Cincinnati,PF,6'8'',matched_offyear,freshman,team,Cincinnati,23.1,3.34622,-1.07427,4.42049
+73,2024,2025,Gicarri Harris,Purdue,PG,6'4'',matched,freshman,team,Purdue,37.6,4.73733,3.00877,1.72856
+75,2024,2025,Larry Johnson,Creighton,SG,6'4'',matched_offyear,freshman,name_unique,McNeese St.,63.8,2.19528,3.22755,-1.03227
+76,2024,2025,Bishop Boswell,Tennessee,PG,6'4'',matched,freshman,team,Tennessee,7.0,-2.6363,-5.55013,2.91382
+77,2024,2025,Elijah Moore,Syracuse,SG,"6'4""",matched,freshman,team,Syracuse,30.3,-1.84083,-0.129625,-1.71121
+78,2024,2025,Amier Ali,Arizona State,SF,6'8'',matched,freshman,team,Arizona St.,45.9,1.03746,0.900929,0.136529
+78,2024,2025,Nolan Traore,,CG,"6'4""",no_show,pro_path,,,,,,
+80,2024,2025,Travis Perry,Kentucky,PG,6'1'',matched,freshman,team,Kentucky,20.9,-0.570369,-0.232478,-0.337892
+81,2024,2025,Chase McCarty,Houston,SF,6'6'',matched_offyear,freshman,team,Houston,29.0,7.41727,4.27448,3.14279
+82,2024,2025,Ryan Jones,Virginia Tech,C,6'8'',matched,freshman,team,Virginia Tech,0.8,-4.68681,2.714,-7.40081
+82,2024,2025,Dallas Thomas,Clemson,SF,6'7'',matched_offyear,freshman,team,Clemson,7.1,2.85505,3.10448,-0.249427
+84,2024,2025,Neoklis Avdalas,,CG,"6'7""",matched_offyear,freshman,name_unique,Virginia Tech,74.7,0.869969,0.463673,0.406296
+85,2024,2025,Peyton Marshall,Missouri,C,"7'0""",matched,freshman,team,Missouri,7.1,-0.856602,-5.84441,4.98781
+86,2024,2025,Micah Robinson,TCU,SF,6'6'',matched,freshman,team,TCU,35.1,1.33849,1.2606,0.0778924
+87,2024,2025,Cooper Koch,Iowa,PF,6'8'',matched,freshman,team,Iowa,10.3,3.21385,2.98474,0.229114
+88,2024,2025,Juke Harris,Wake Forest,SG,6'3'',matched,freshman,team,Wake Forest,45.9,-0.794697,-0.932158,0.137461
+89,2024,2025,Andrew Crawford,Colorado,CG,"6'6""",matched_offyear,freshman,team,Colorado,3.5,3.1334,0.293039,2.84036
+89,2024,2025,Chris Tadjo,Iowa,PF,"6'8""",matched,freshman,team,Iowa,4.2,-9.24882,-5.36557,-3.88325
+91,2024,2025,Jacob Cofie,Virginia,PF,6'7'',matched,freshman,team,Virginia,52.1,5.68612,1.47929,4.20683
+92,2024,2025,Royce Parham,Marquette,PF,"6'8""",matched,freshman,team,Marquette,36.8,2.61624,1.38946,1.22678
+93,2024,2025,James Brown,North Carolina,PF,6'8'',matched,freshman,team,North Carolina,3.5,-4.31115,0.111679,-4.42283
+94,2024,2025,Eric Freeny,UCLA,SG,"6'3""",matched_offyear,freshman,team,UCLA,21.3,2.32191,0.500351,1.82156
+94,2024,2025,Darrion Sutton,Georgia Tech,SF,"6'7""",matched,freshman,team,Georgia Tech,15.6,-1.64925,-3.91859,2.26934
+94,2024,2025,Daniel Jacobsen,Purdue,C,"7'2""",matched,freshman,team,Purdue,1.8,2.2071,-0.882132,3.08923
+97,2024,2025,Trent Burns,Missouri,C,"7'3""",matched_offyear,freshman,team,Missouri,13.5,-1.86066,-3.36236,1.5017
+98,2024,2025,Miles Goodman,Penn State,C,"6'10""",matched,freshman,team,Penn St.,6.4,-4.14625,-3.84812,-0.298122
+99,2024,2025,Ty Davis,Creighton,PG,"6'5""",matched,freshman,team,Creighton,13.7,-3.06997,-4.11129,1.04133
+99,2024,2025,Sebastian Rancik,Colorado,PF,"6'9""",matched,freshman,team,Colorado,40.9,-0.100714,-0.213873,0.113158
+1,2023,2024,Isaiah Collier,USC,PG,"6’3""",matched,freshman,team,USC,60.0,2.48676,2.57712,-0.0903565
+2,2023,2024,Ron Holland,,SF,"6’7""",no_show,pro_path,,,,,,
+3,2023,2024,Justin Edwards,Kentucky,SF,"6’6""",matched,freshman,team,Kentucky,51.5,3.19723,3.79626,-0.599027
+4,2023,2024,Aaron Bradshaw,Kentucky,C,"7’0""",matched,freshman,team,Kentucky,26.9,3.33091,2.80825,0.522663
+5,2023,2024,Cody Williams,Colorado,SF,"6’8""",matched,freshman,team,Colorado,45.2,2.56195,1.3007,1.26126
+6,2023,2024,D.J. Wagner Jr.,Kentucky,CG,"6’3""",matched,freshman,team,Kentucky,56.1,-0.987182,1.25341,-2.24059
+7,2023,2024,Matas Buzelis,Pro,PF,"6’10""",no_show,pro_path,,,,,,
+8,2023,2024,Ja'Kobe Walter,Baylor,SG,"6’5""",matched,freshman,team,Baylor,79.6,5.03865,4.90765,0.130998
+9,2023,2024,Stephon Castle,Connecticut,CG,"6’6""",matched,freshman,team,Connecticut,57.3,7.07534,4.25075,2.82458
+10,2023,2024,MacKenzie Mgbako,Indiana,PF,"6’8""",matched,freshman,team,Indiana,67.5,1.32846,2.02868,-0.700218
+11,2023,2024,Omaha Biliew,Iowa State,CF,"6’8""",matched,freshman,team,Iowa St.,10.0,2.03751,-0.0709276,2.10844
+12,2023,2024,Jared McCain,Duke,PG,"6’0""",matched,freshman,team,Duke,79.0,6.98539,5.23744,1.74795
+13,2023,2024,Xavier Booker,Michigan State,PF,"6’11""",matched,freshman,team,Michigan St.,17.8,3.88361,0.785762,3.09785
+14,2023,2024,"Kwame ""KJ"" Evans Jr.",Oregon,PF,"6’9""",matched,freshman,team_lastname,Oregon,55.7,6.91367,2.2984,4.61528
+15,2023,2024,Sean Stewart,Duke,CF,"6’8""",matched,freshman,team,Duke,19.2,8.53356,2.79234,5.74122
+16,2023,2024,Robert Dillingham,Kentucky,PG,"6’2""",matched,freshman,team_lastname,Kentucky,55.7,4.54889,6.05472,-1.50582
+17,2023,2024,Caleb Foster,Duke,PG,"6’2""",matched,freshman,team,Duke,47.7,2.89975,2.08622,0.813528
+17,2023,2024,Aden Holloway,Auburn,PG,"5’11""",matched,freshman,team,Auburn,50.4,0.698687,2.19974,-1.50105
+17,2023,2024,"LeBron ""Bronny"" James Jr.",USC,CG,"6’3""",matched,freshman,team,USC,36.3,0.460397,-0.504314,0.964712
+20,2023,2024,Elmarko Jackson,Kansas,PG,"6’3""",matched,freshman,team,Kansas,46.1,-0.340831,-2.09639,1.75556
+21,2023,2024,T.J. Power,Duke,PF,"6’8""",matched,freshman,team_lastname,Duke,12.2,3.02228,2.08484,0.937435
+22,2023,2024,Trentyn Flowers,Louisville,SF,"6'8""",no_show,no_show_d1,,,,,,
+23,2023,2024,Andrej Stojakovic,Stanford,SF,"6’6""",matched,freshman,team,Stanford,54.9,-2.79174,-1.85606,-0.93568
+24,2023,2024,Jackson Shelstad,Oregon,PG,"6’0""",matched,freshman,team,Oregon,71.8,1.49104,2.02467,-0.533629
+25,2023,2024,Dink Pate,G League,PG,"6'7""",no_show,pro_path,,,,,,
+26,2023,2024,Mookie Cook,Oregon,SF,"6’6""",matched,freshman,team,Oregon,2.2,1.29279,-0.826548,2.11934
+26,2023,2024,Coen Carr,Michigan State,SF,"6'7""",matched,freshman,team,Michigan St.,28.9,5.85752,0.169893,5.68762
+28,2023,2024,Baye Fall,Arkansas,PF,"6’10""",matched,freshman,team,Arkansas,3.4,-4.55929,-9.53783,4.97854
+29,2023,2024,Yves Missi,Baylor,C,"6'11""",matched,freshman,team,Baylor,54.7,5.87166,3.28313,2.58853
+30,2023,2024,DeShawn Harris-Smith,Maryland,CG,"6’3""",matched,freshman,team,Maryland,72.8,0.50704,-1.49596,2.003
+31,2023,2024,Simeon Wilcher,North Carolina,SG,"6’3""",matched,freshman,name_unique,St. John's,19.2,-0.413325,-0.552179,0.138854
+32,2023,2024,Dennis Evans,Louisville,C,"7’1""",matched,freshman,team,Louisville,5.0,0.932742,-0.770197,1.70294
+33,2023,2024,Reed Sheppard,Kentucky,CG,"6’3""",matched,freshman,team,Kentucky,71.5,10.5482,7.1503,3.39787
+34,2023,2024,Jeremy Fears,Michigan State,PG,"6’1""",matched,freshman,team,Michigan St.,13.0,3.82869,0.811495,3.01719
+34,2023,2024,Gavin Griffiths,Rutgers,SF,"6’6""",matched,freshman,team,Rutgers,44.4,-2.20953,-3.21437,1.00484
+34,2023,2024,Garwey Dual,Providence,SF,"6’6""",matched,freshman,team,Providence,43.5,-0.0273724,-2.6531,2.62573
+37,2023,2024,Milan Momcilovic,Iowa State,CF,"6’8""",matched,freshman,team,Iowa St.,75.6,3.3544,1.09543,2.25897
+37,2023,2024,Taison Chatman,Ohio State,CG,"6’3""",matched,freshman,team,Ohio St.,4.9,-6.84938,-4.83089,-2.01849
+39,2023,2024,Brandon Garrison,Oklahoma State,PF,"6’9""",matched,freshman,team,Oklahoma St.,56.0,4.88866,-0.501279,5.38994
+40,2023,2024,Devin Royal,Ohio State,SF,"6’6""",matched,freshman,team,Ohio St.,25.4,0.918241,0.358176,0.560065
+41,2023,2024,Layden Blocker,Arkansas,SG,"6’3""",matched,freshman,team,Arkansas,26.9,1.2231,0.300869,0.922232
+42,2023,2024,A.J. Johnson,Pro,PG,"6’3""",no_show,pro_path,,,,,,
+43,2023,2024,Wesley Yates,Washington,SG,"6’4""",matched_offyear,freshman,name_unique,USC,71.5,3.51175,3.15515,0.356595
+43,2023,2024,Solomon Ball,Connecticut,PG,"6’2""",matched,freshman,team,Connecticut,28.0,0.933474,1.25927,-0.325798
+45,2023,2024,Mikey Williams,Memphis,SG,"6’3""",matched_offyear,freshman,name_unique,UCF,16.7,-1.60618,-0.848424,-0.757753
+46,2023,2024,Miro Little,Baylor,PG,"6'4""",matched,freshman,team,Baylor,16.3,1.99906,1.56077,0.43829
+47,2023,2024,Dusty Stromer,Gonzaga,SF,"6’5""",matched,freshman,team,Gonzaga,59.0,5.11681,2.66527,2.45154
+48,2023,2024,Kanaan Carlyle,Stanford,CG,"6’3""",matched,freshman,team,Stanford,45.3,-2.40744,-1.61859,-0.788852
+49,2023,2024,Scott Middleton,Ohio State,SF,"6’6""",matched,freshman,team_lastname,Ohio St.,31.5,1.25064,0.752629,0.498013
+50,2023,2024,Eric Dailey Jr.,Oklahoma State,SF,"6’6""",matched,freshman,team,Oklahoma St.,55.2,3.42332,2.68277,0.740551
+51,2023,2024,Chris Johnson,Kansas,SG,"6’5""",matched,freshman,name_unique,Texas,5.6,-2.46414,-2.12912,-0.335023
+52,2023,2024,Arrinten Page,USC,PF,"6’9""",matched,freshman,team,USC,21.7,-1.58742,-2.73298,1.14556
+53,2023,2024,Elijah Gertrude,Virginia,SG,"6'3""",matched,freshman,team,Virginia,11.2,-1.59892,-6.49904,4.90012
+54,2023,2024,J.P. Estrella,Tennessee,C,"6’11""",matched,freshman,team,Tennessee,8.6,0.591906,-1.111,1.7029
+55,2023,2024,Cameron Carr,Tennessee,SG,"6'4""",matched,freshman,team,Tennessee,4.2,-0.874906,-2.58452,1.70961
+56,2023,2024,Sebastian Mack,UCLA,CG,"6’3""",matched,freshman,team,UCLA,67.0,1.65481,1.03311,0.621706
+57,2023,2024,Marcus Adams Jr.,Kansas,SF,"6'8""",matched,freshman,name_unique,BYU,0.6,-13.2966,-10.0163,-3.28035
+58,2023,2024,Amani Hansberry,Illinois,PF,"6’8""",matched,freshman,team,Illinois,9.3,4.93749,3.57705,1.36045
+59,2023,2024,Carey Booth,Notre Dame,C,"6'11""",matched,freshman,team,Notre Dame,49.2,-0.100101,-1.64938,1.54928
+60,2023,2024,Kaden Cooper,Oklahoma,SF,"6’6""",matched,freshman,team,Oklahoma,5.3,-8.19691,-4.39517,-3.80174
+61,2023,2024,Silas DeMary Jr.,Georgia,SG,"6’4""",matched,freshman,team,Georgia,69.2,3.61945,0.234272,3.38518
+62,2023,2024,Blue Cain,Georgia,SG,"6’3""",matched,freshman,team,Georgia,51.9,2.6017,1.12801,1.47369
+63,2023,2024,Trey Green,Xavier,PG,"5’11""",matched,freshman,team,Xavier,33.0,-2.10423,-0.895715,-1.20851
+64,2023,2024,Sam Walters,Alabama,PF,"6’9""",matched,freshman,team,Alabama,30.6,2.45437,3.57353,-1.11917
+65,2023,2024,Jaylin Stewart,Connecticut,CF,"6’7""",matched,freshman,team,Connecticut,20.6,3.34177,2.12937,1.21239
+66,2023,2024,Darrin “Dai-Dai” Ames,Kansas State,PG,"6’1""",matched,freshman,team_lastname,Kansas St.,45.6,-2.95201,-2.30107,-0.650947
+66,2023,2024,Jaimie Kaiser,Maryland,SG,"6’6""",matched,freshman,team_lastname,Maryland,48.4,0.178742,-1.2192,1.39794
+68,2023,2024,Zayden High,North Carolina,PF,"6’8""",matched,freshman,team,North Carolina,6.9,-0.208475,-3.52095,3.31247
+68,2023,2024,"Edgerrin ""Jizzle"" James Jr.",Cincinnati,PG,"6’1""",matched,freshman,team,Cincinnati,47.7,0.994293,1.07185,-0.0775537
+70,2023,2024,Joseph Tugler,Houston,PF,"6’8""",matched,freshman,team,Houston,30.0,10.3837,1.69307,8.69061
+71,2023,2024,Taylor Bol Bowen,Florida State,SF,"6’8""",matched,freshman,team,Florida St.,25.7,2.73701,0.020405,2.7166
+72,2023,2024,Devin Williams,UCLA,CF,"6’8""",matched,freshman,team,UCLA,2.5,-5.75876,-1.98961,-3.76914
+72,2023,2024,Jayden Ross,Connecticut,SF,"6'7""",matched,freshman,team,Connecticut,6.3,-0.29308,-0.945296,0.652216
+74,2023,2024,Myles Colvin,Purdue,SF,"6'5""",matched,freshman,team,Purdue,16.8,3.91471,2.80383,1.11088
+75,2023,2024,Blake Buchanan,Virginia,C,"6’10""",matched,freshman,team,Virginia,37.2,0.868662,-4.17772,5.04638
+76,2023,2024,Ilane Fibleuil,UCLA,SF,"6'5""",matched,freshman,team,UCLA,12.0,3.1513,-0.659345,3.81064
+77,2023,2024,Brandon Williams,UCLA,PF,"6'7""",matched,freshman,team,UCLA,42.8,-1.29018,-1.31918,0.0289973
+77,2023,2024,K.J. Lewis,Arizona,SF,"6'4""",matched,freshman,team_lastname,Arizona,45.0,8.0005,3.73071,4.26979
+79,2023,2024,Kaleb Glenn,Louisville,SF,"6’6""",matched,freshman,team,Louisville,37.2,-3.0996,-2.39008,-0.709525
+80,2023,2024,Rayvon Griffith,Cincinnati,SF,"6’6""",matched_offyear,freshman,team,Cincinnati,7.7,-0.256702,0.163458,-0.42016
+81,2023,2024,Aday Mara,,C,"7'2""",matched,freshman,name_unique,UCLA,19.6,0.663104,-3.57223,4.23534
+82,2023,2024,Thierry Serge Darlan,G League,SG,"6'6""",no_show,pro_path,,,,,,
+83,2023,2024,Gehrig Normand,Michigan State,SG,"6’6""",matched_offyear,freshman,team,Michigan St.,1.8,-0.368005,2.23781,-2.60582
+84,2023,2024,Papa Kante,Pittsburgh,C,"6'10""",matched_offyear,freshman,team_lastname,Pittsburgh,11.9,0.929588,-0.872532,1.80212
+85,2023,2024,Freddie Dilione,Tennessee,CG,"6’5""",matched,freshman,team,Tennessee,6.5,-0.442792,-3.59394,3.15115
+86,2023,2024,Ty-Laur Johnson,Louisville,PG,"6’0""",matched,freshman,team,Louisville,54.2,-0.543517,-0.142008,-0.401508
+87,2023,2024,R.J. Jones Jr.,Kansas State,SG,"6’3""",matched,freshman,team,Kansas St.,18.0,-1.84845,-1.33837,-0.510087
+88,2023,2024,Curtis Williams,Louisville,SF,"6’6""",matched,freshman,team,Louisville,44.0,-4.31519,-2.04981,-2.26538
+89,2023,2024,"Javonte ""JJ"" Taylor",Memphis,CF,"6’8""",matched,freshman,team,Memphis,0.5,-8.98065,-5.94544,-3.03521
+90,2023,2024,Nolan Winter,Wisconsin,SF,"6'3""",matched,freshman,team,Wisconsin,23.3,2.27999,1.60971,0.67028
+91,2023,2024,Dylan James,Georgia,PF,"6'9""",matched,freshman,team,Georgia,21.4,2.81929,-0.294597,3.11389
+92,2023,2024,Trent Pierce,Missouri,SF,"6’7""",matched,freshman,team,Missouri,10.5,-7.12337,-6.00795,-1.11542
+93,2023,2024,Kris Parker,Alabama,SF,"6’6""",matched_offyear,freshman,name_unique,Villanova,18.8,-0.378401,-1.32441,0.946009
+94,2023,2024,Dailyn Swain,Xavier,SF,"6’6""",matched,freshman,team,Xavier,40.5,5.32451,0.812146,4.51236
+95,2023,2024,Brandon Gardner,St. John's,PF,"6’8""",matched,freshman,name_unique,USC,0.3,-0.485085,1.99114,-2.47622
+96,2023,2024,Jordan Butler,Missouri,C,"6'11""",matched,freshman,team,Missouri,25.7,-0.012322,-3.02697,3.01465
+97,2023,2024,Jaland Lowe,Pittsburgh,PG,"6’1""",matched,freshman,team,Pittsburgh,66.3,0.984578,1.27058,-0.286006
+98,2023,2024,Collin Murray-Boyles,South Carolina,PF,"6'7""",matched,freshman,team,South Carolina,46.6,10.1103,5.02123,5.0891
+99,2023,2024,Rashaud Marshall,Mississippi,C,"6'9""",matched,freshman,team,Mississippi,7.3,-0.795371,-0.379312,-0.416059
+99,2023,2024,Nils Cooper,Pepperdine,SG,"6'5""",matched,freshman,team,Pepperdine,49.8,2.08769,1.28377,0.803916
+1,2022,2023,Dariq Whitehead,Duke,SF,"6'8""",matched,freshman,team,Duke,40.1,2.5934,1.00292,1.59048
+2,2022,2023,Dereck Lively,Duke,C,"6'11""",matched,freshman,team,Duke,48.5,13.7218,3.65511,10.0667
+3,2022,2023,Nick Smith,Arkansas,SG-PG,"6'5""",matched,freshman,team,Arkansas,30.4,-1.56382,0.121433,-1.68525
+4,2022,2023,Kyle Filipowski,Duke,PF,"6'10""",matched,freshman,team,Duke,72.7,5.32082,1.82826,3.49257
+5,2022,2023,Dillon Mitchell,Texas,SF,"6'8""",matched,freshman,team,Texas,43.1,4.71966,1.42755,3.29211
+6,2022,2023,Kel'el Ware,Oregon,C,"7'0""",matched,freshman,team,Oregon,38.3,5.19474,0.77634,4.4184
+7,2022,2023,Keyonte George,Baylor,SG,"6'3""",matched,freshman,team,Baylor,69.3,4.68797,4.10625,0.581722
+8,2022,2023,Cason Wallace,Kentucky,SG,"6'4""",matched,freshman,team,Kentucky,74.9,7.65946,4.54051,3.11894
+8,2022,2023,Jarace Walker,Houston,SF,"6'7""",matched,freshman,team,Houston,67.4,8.49956,2.90728,5.59228
+10,2022,2023,Amari Bailey,UCLA,SG,"6'4""",matched,freshman,team,UCLA,54.5,3.48647,0.117684,3.36878
+11,2022,2023,Brandon Miller,Alabama,SF,"6'7""",matched,freshman,team,Alabama,80.0,9.82941,5.80565,4.02376
+12,2022,2023,Cam Whitmore,Villanova,SF,"6'6""",matched,freshman,team,Villanova,51.9,3.27211,1.31021,1.9619
+13,2022,2023,Chris Livingston,Kentucky,SF,"6'7""",matched,freshman,team,Kentucky,55.5,2.10268,0.802036,1.30065
+14,2022,2023,Anthony Black,Arkansas,SG,"6'6""",matched,freshman,team,Arkansas,85.6,6.48724,2.71821,3.76904
+14,2022,2023,Julian Phillips,Tennessee,SF,"6'8""",matched,freshman,team,Tennessee,53.2,4.76954,0.963531,3.80601
+16,2022,2023,Gradey Dick,Kansas,SF,6'7,matched,freshman,team,Kansas,81.2,6.95374,4.60447,2.34927
+17,2022,2023,Jordan Walsh,Arkansas,SF,"6'7""",matched,freshman,team,Arkansas,60.8,4.19108,1.52517,2.6659
+18,2022,2023,Adem Bona,UCLA,C,6'10,matched,freshman,team,UCLA,51.2,9.22211,1.89323,7.32888
+19,2022,2023,Arterio Morris,Texas,PG,"6'4""",matched,freshman,team,Texas,29.1,4.4738,1.78784,2.68596
+20,2022,2023,Jalen Hood-Schifino,Indiana,SG,"6'5""",matched,freshman,team,Indiana,75.3,-0.348196,-0.192407,-0.155789
+21,2022,2023,JJ Starling,Notre Dame,PG,6'3,matched,freshman,team,Notre Dame,64.5,-3.70829,-1.91768,-1.79061
+22,2022,2023,Mark Mitchell,Duke,SF,"6'7""",matched,freshman,team,Duke,65.6,4.07527,1.47809,2.59717
+23,2022,2023,Yohan Traore,Auburn,PF,"6'11""",matched,freshman,team,Auburn,18.0,-2.71824,-1.19276,-1.52547
+24,2022,2023,Jaden Bradley,Alabama,PG,"6'3""",matched,freshman,team,Alabama,48.4,1.3509,-0.78225,2.13315
+25,2022,2023,Vincent Iwuchukwu,USC,C,"7'0""",matched,freshman,team,USC,14.6,-1.07388,-3.01851,1.94463
+26,2022,2023,Malik Reneau,Indiana,PF,"6'9""",matched,freshman,team,Indiana,37.2,0.562105,-0.399385,0.96149
+27,2022,2023,MJ Rice,Kansas,SF,"6'5""",matched,freshman,team,Kansas,11.9,-1.48228,-2.13034,0.648056
+28,2022,2023,Ernest Udeh,Kansas,C,6'10,matched,freshman,team,Kansas,17.2,10.7139,2.36227,8.35161
+29,2022,2023,Tyrell Ward,LSU,SF,"6'5""",matched,freshman,team,LSU,24.8,0.303692,0.24248,0.0612128
+30,2022,2023,Collin Chandler,BYU,PG,"6'4""",no_show,no_show_d1,,,,,,
+31,2022,2023,Tarris Reed,Michigan,C,6'8,matched,freshman,team,Michigan,30.8,-0.0185952,-3.52803,3.50943
+32,2022,2023,Skyy Clark,Illinois,PG,"6'2""",matched,freshman,team,Illinois,23.7,-0.0457683,-0.852363,0.806595
+33,2022,2023,Chance Westry,Auburn,PG,"6'6""",matched,freshman,team,Auburn,7.5,-1.99876,-3.43961,1.44085
+34,2022,2023,Jett Howard,Michigan,SG,"6'5""",matched,freshman,team,Michigan,66.1,4.56533,4.30518,0.26015
+35,2022,2023,Tre White,USC,SF,"6'5""",matched,freshman,team,USC,66.6,0.552676,0.625317,-0.0726413
+36,2022,2023,Seth Trimble,North Carolina,PG,"6'3""",matched,freshman,team,North Carolina,23.9,-1.57875,-3.49602,1.91727
+37,2022,2023,Donovan Clingan,Connecticut,C,"7'1""",matched,freshman,team,Connecticut,32.6,12.6992,3.50117,9.19801
+38,2022,2023,Terrance Arceneaux,Houston,SF,"6'6""",matched,freshman,team,Houston,31.9,2.85544,0.51324,2.3422
+39,2022,2023,Dior Johnson,Oregon,PG,"6'3""",no_show,no_show_d1,,,,,,
+40,2022,2023,Rylan Griffen,Alabama,SG,"6'5""",matched,freshman,team,Alabama,38.5,5.36677,2.57319,2.79358
+41,2022,2023,Kijani Wright,USC,PF,6'9,matched,freshman,team,USC,21.3,1.18929,-0.361448,1.55074
+42,2022,2023,Dylan Andrews,UCLA,PG,"6'3""",matched,freshman,team,UCLA,26.2,1.58472,0.438049,1.14668
+43,2022,2023,Mark Armstrong,Villanova,PG,6'2,matched,freshman,team,Villanova,49.7,-0.0691279,-1.50849,1.43936
+44,2022,2023,Judah Mintz,Syracuse,SG,"6'4""",matched,freshman,team,Syracuse,82.8,-0.457448,1.93434,-2.39179
+45,2022,2023,Jaxon Kohler,Michigan State,C,"6'9""",matched,freshman,team,Michigan St.,26.7,1.2862,-1.51775,2.80396
+46,2022,2023,Taylor Hendricks,UCF,PF,"6'8""",matched,freshman,team,UCF,84.4,7.44161,3.43536,4.00625
+47,2022,2023,Bruce Thornton,Ohio State,PG,6'2,matched,freshman,team,Ohio St.,75.7,3.54323,3.54761,-0.00437705
+48,2022,2023,Isaac Traudt,Virginia,PF,"6'9""",matched_offyear,freshman,name_unique,Creighton,19.2,4.15262,4.87471,-0.722086
+49,2022,2023,Jalen Washington,North Carolina,PF,6'8,matched,freshman,team,North Carolina,8.3,-6.61819,-5.10019,-1.518
+50,2022,2023,Zuby Ejiofor,Kansas,C,6'8,matched,freshman,team,Kansas,9.0,5.82482,-2.24232,8.06714
+51,2022,2023,Kam Craft,Xavier,SG,"6'6""",matched,freshman,team,Xavier,6.8,-0.700307,-0.700969,0.000662353
+52,2022,2023,Brice Sensabaugh,Ohio State,SF,"6'6""",matched,freshman,team,Ohio St.,57.4,3.7691,4.65927,-0.890163
+53,2022,2023,Aidan Shaw,Missouri,SF,"6'8""",matched,freshman,team,Missouri,23.9,0.532287,0.849644,-0.317357
+54,2022,2023,Roddy Gayle,Ohio State,SG,"6'5""",matched,freshman,team,Ohio St.,40.4,2.88534,1.30512,1.58022
+55,2022,2023,Elijah Fisher,,SG,"6'7""",matched,freshman,name_unique,Texas Tech,26.4,0.133506,-0.623518,0.757024
+56,2022,2023,Rodney Rice,,PG,6'4,matched,freshman,name_unique,Virginia Tech,11.6,-0.960039,-0.283092,-0.676947
+57,2022,2023,Ty Rodgers,,SF,"6'5""",matched,freshman,name_unique,Illinois,43.1,2.71842,0.0406936,2.67773
+58,2022,2023,Kamari Lands,,SF,"6'8""",matched,freshman,name_unique,Louisville,52.6,-2.98343,-1.21643,-1.767
+59,2022,2023,Jaden Schutt,,SG,"6'5""",matched,freshman,name_unique,Duke,6.7,2.45789,2.37315,0.0847431
+60,2022,2023,Riley Kugel,,SG,"6'5""",matched,freshman,name_unique,Florida,55.5,0.874474,0.487343,0.387131
+61,2022,2023,Leonard Miller,,SF,"6'9""",no_show,pro_path,,,,,,
+62,2022,2023,Ven-Allen Lubin,,PF,"6'7""",matched,freshman,name_unique,Notre Dame,38.0,0.496979,-0.214452,0.711431
+63,2022,2023,Isaac McKneely,,SG,"6'4""",matched,freshman,name_unique,Virginia,53.5,1.50914,1.04037,0.468774
+64,2022,2023,Leon Bond,,SF,"6'5""",matched_offyear,freshman,name_unique,Virginia,21.6,2.17879,-0.925674,3.10446
+65,2022,2023,Felix Okpara,,C,"6'10""",matched,freshman,name_unique,Ohio St.,38.5,6.82261,1.92549,4.89711
+66,2022,2023,Jalen Reed,,C,"6'9""",matched,freshman,name_unique,LSU,38.4,-4.76557,-5.10578,0.34021
+67,2022,2023,AJ Casey,,PF,"6'8""",matched,freshman,name_unique,Miami FL,12.3,-0.378737,-0.499082,0.120345
+68,2022,2023,Adrame Diongue,,C,"7'0""",matched,freshman,name_unique,Washington St.,10.5,3.29925,-3.33507,6.63433
+69,2022,2023,Zion Cruz,,SG,"6'3""",matched,freshman,name_unique,DePaul,21.6,-6.7488,-3.51657,-3.23223
+70,2022,2023,Milos Uzan,,PG,"6'3""",matched,freshman,name_unique,Oklahoma,71.0,2.10592,0.453054,1.65286
+71,2022,2023,Noah Clowney,,C,6'1,matched,freshman,name_unique,Alabama,60.6,7.68093,3.06578,4.61516
+72,2022,2023,Otega Oweh,,SG,"6'3""",matched,freshman,name_unique,Oklahoma,28.8,0.472637,-2.60742,3.08006
+73,2022,2023,Dug McDaniel,,PG,"5'10""",matched,freshman,name_unique,Michigan,75.3,2.405,1.09799,1.30701
+74,2022,2023,Brendan Hausen,,SG,6'5,matched,freshman,name_unique,Villanova,20.8,2.9021,4.14194,-1.23984
+74,2022,2023,Richard Isaacs,,PG,"6'2""",no_show,pro_path,,,,,,
+76,2022,2023,Derrian Ford,,SG,"6'3""",matched,freshman,name_unique,Arkansas,6.5,-1.50125,-1.03759,-0.46366
+77,2022,2023,Jayden Epps,,SG,"6'1""",matched,freshman,name_unique,Illinois,57.2,-0.594644,0.084076,-0.67872
+78,2022,2023,Rowan Brumbaugh,,PG,"6'4""",matched_offyear,freshman,name_unique,Georgetown,53.5,-1.67406,0.226165,-1.90023
+79,2022,2023,Austin Nunez,,PG,"6'2""",matched,freshman,name_unique,Arizona St.,31.3,-0.497841,-1.2172,0.719362
+80,2022,2023,Trejuan Holloman,,PG,"6'2""",matched,freshman,name_unique,Michigan St.,21.4,-0.144594,-1.13125,0.986659
+81,2022,2023,Daniel Skillings,,SG,"6'6""",matched,freshman,name_unique,Cincinnati,35.4,-1.00696,-2.05738,1.05042
+81,2022,2023,Cameron Corhen,,C,"6'9""",matched,freshman,name_unique,Florida St.,59.7,-0.94609,0.628687,-1.57478
+83,2022,2023,Chandler Jackson,,PG,"6'4""",matched,freshman,name_unique,Florida St.,27.2,-0.150658,0.121959,-0.272617
+83,2022,2023,Chris Bunch,,SF,"6'6""",no_show,pro_path,,,,,,
+85,2022,2023,DJ Jefferson,,SG,"6'5""",no_show,pro_path,,,,,,
+86,2022,2023,Sencire Harris,,SG,"6'3""",matched,freshman,name_unique,Illinois,35.7,2.60672,-0.419061,3.02578
+87,2022,2023,Devin Ree,,SF,"6'7""",matched,freshman,name_unique,Louisville,5.3,-9.09936,-7.40199,-1.69737
+88,2022,2023,Joseph Hunter,,SG,"6'5""",no_show,pro_path,,,,,,
+89,2022,2023,De'Ante Green,,PF,"6'9""",matched,freshman,name_unique,Florida St.,11.8,-4.68091,-3.32172,-1.35919
+90,2022,2023,Michael Sharavjamts,,PF,"6'8""",no_show,pro_path,,,,,,
+90,2022,2023,Desmond Claude,,PG,"6'5""",matched,freshman,name_unique,Xavier,49.1,0.348651,-1.00725,1.3559
+92,2022,2023,Amaree Abram,,SG,"6'4""",matched,freshman,name_unique,Mississippi,52.2,-2.11065,-0.963049,-1.1476
+93,2022,2023,Henri Veesaar,,C,"6'10""",matched,freshman,name_unique,Arizona,14.6,7.7328,3.35679,4.37601
+93,2022,2023,Tyler Nickel,,PF,"6'8""",matched,freshman,name_unique,North Carolina,11.2,3.11514,3.4827,-0.367558
+95,2022,2023,Malique Ewin,,C,"6'9""",matched,freshman,name_unique,Mississippi,6.2,1.35565,-4.25669,5.61234
+95,2022,2023,Lee Dort,,C,6'1,matched,freshman,name_unique,Vanderbilt,7.3,3.02623,-1.56484,4.59107
+97,2022,2023,Tyrese Proctor,,PG,"6'4""",matched,freshman,name_unique,Duke,73.0,2.73531,1.85338,0.881922
+98,2022,2023,Kaleb Banks,,PF,"6'8""",matched,freshman,name_unique,Indiana,9.7,-0.150528,-0.0022989,-0.148229
+99,2022,2023,Dylan Anderson,,C,"7'0""",matched,freshman,name_unique,Arizona,4.0,-0.980953,0.316035,-1.29699
+100,2022,2023,Dylan Hunter,,PG,"6'3""",no_show,pro_path,,,,,,
+1,2021,2022,Chet Holmgren,Gonzaga,C,"7'0""",matched,freshman,team,Gonzaga,67.3,15.0043,5.3707,9.63365
+2,2021,2022,Jaden Hardy,Pro,SG,"6'4""",no_show,pro_path,,,,,,
+2,2021,2022,Paolo Banchero,Duke,PF,"6'9""",matched,freshman,team,Duke,82.2,7.03346,4.8293,2.20416
+4,2021,2022,Jabari Smith,Auburn,PF,"6'9""",matched,freshman,team,Auburn,70.9,7.00491,4.03035,2.97456
+5,2021,2022,Patrick Baldwin,Wisconsin-Milwaukee,PF,"6'9""",matched,freshman,name_unique,Milwaukee,25.3,-4.49632,-2.91936,-1.57696
+6,2021,2022,Caleb Houstan,Michigan,SF,"6'8""",matched,freshman,team,Michigan,80.0,3.51096,2.47741,1.03355
+6,2021,2022,Kennedy Chandler,Tennessee,PG,"6'0""",matched,freshman,team,Tennessee,74.3,7.36443,4.04028,3.32415
+8,2021,2022,Peyton Watson,UCLA,SF,"6'7""",matched,freshman,team,UCLA,28.4,2.41336,-2.53477,4.94813
+9,2021,2022,JD Davison,Alabama,PG,"6'3""",matched,freshman,team,Alabama,64.3,3.9465,2.41235,1.53414
+10,2021,2022,Kendall Brown,Baylor,SF,"6'7""",matched,freshman,team,Baylor,67.0,7.786,4.21803,3.56796
+11,2021,2022,Moussa Diabate,Michigan,PF,"6'9""",matched,freshman,team,Michigan,58.5,3.56742,1.77153,1.79589
+12,2021,2022,Daimion Collins,Kentucky,PF,"6'9""",matched,freshman,team,Kentucky,14.3,6.49803,0.65925,5.83878
+13,2021,2022,Michael Foster,Pro,PF,"6'9""",no_show,pro_path,,,,,,
+14,2021,2022,TyTy Washinton,Kentucky,PG,"6'4""",matched,freshman,team_fuzzy,Kentucky,65.9,6.60826,5.11314,1.49512
+15,2021,2022,Hunter Sallis,Gonzaga,PG,"6'5""",matched,freshman,team,Gonzaga,34.1,5.04106,2.33148,2.70958
+16,2021,2022,Harrison Ingram,Stanford,SF,"6'7""",matched,freshman,team,Stanford,77.4,3.41742,1.55243,1.86499
+17,2021,2022,Max Christie,Michigan State,SG,"6'5""",matched,freshman,team,Michigan St.,74.9,2.29862,1.34955,0.94907
+18,2021,2022,AJ Griffin,Duke,SF,"6'6""",matched,freshman,team,Duke,60.6,6.33861,5.87823,0.460378
+19,2021,2022,Trevor Keels,Duke,SG,"6'5""",matched,freshman,team,Duke,69.5,4.82945,4.84674,-0.0172844
+20,2021,2022,Nathan Bittle,Oregon,C,"6'11""",matched,freshman,team_lastname,Oregon,10.9,5.3614,-0.434085,5.79549
+21,2021,2022,Aminu Mohammed,Georgetown,SG,"6'4""",matched,freshman,team,Georgetown,80.6,1.80506,1.09781,0.707244
+22,2021,2022,Matthew Cleveland,Florida State,SF,"6'7""",matched,freshman,team,Florida St.,60.7,-0.915219,-0.490831,-0.424388
+23,2021,2022,Brandon Huntley-Hatfield,Tennessee,PF,"6'9""",matched,freshman,team,Tennessee,31.1,-0.364578,-2.7653,2.40072
+24,2021,2022,Efton Reid,LSU,C,"7'1""",matched,freshman,team,LSU,48.7,1.56306,-1.66437,3.22743
+25,2021,2022,Bryce McGowens,Nebraska,SF,"6'6""",matched,freshman,team,Nebraska,79.1,-0.673336,0.976453,-1.64979
+26,2021,2022,Nolan Hickman,Gonzaga,PG,"6'2""",matched,freshman,team,Gonzaga,43.0,4.146,2.07994,2.06606
+27,2021,2022,Tamar Bates,Indiana,SG,"6'5""",matched,freshman,team,Indiana,32.9,-1.99312,-1.92356,-0.069554
+28,2021,2022,Benny Williams,Syracuse,SF,"6'8""",matched,freshman,team,Syracuse,24.8,-2.80348,-3.31715,0.513677
+29,2021,2022,Manny Obaseki,Texas A&M,SG,"6'4""",matched,freshman,team,Texas A&M,30.1,-0.146482,-1.8538,1.70732
+30,2021,2022,Charles Bediako,Alabama,C,"6'10""",matched,freshman,team,Alabama,44.2,9.67161,4.13182,5.53978
+31,2021,2022,Jaylon Tyson,Texas,SF,"6'6""",matched,freshman,team,Texas,4.0,3.94406,-1.61705,5.56111
+32,2021,2022,Malaki Branham,Ohio State,SF,"6'5""",matched,freshman,team,Ohio St.,73.6,4.21078,4.22882,-0.0180358
+33,2021,2022,Bryce Hopkins,Kentucky,SF-PF,"6'6""",matched,freshman,team,Kentucky,13.1,0.30677,0.274212,0.032558
+34,2021,2022,Tyrese Hunter,Iowa State,PG,"6'0""",matched,freshman,team,Iowa St.,79.2,3.41256,-0.127087,3.53965
+35,2021,2022,Langston Love,Baylor,SG,"6'4""",matched_offyear,freshman,team,Baylor,36.6,3.86359,4.03542,-0.171831
+36,2021,2022,Jalen Warley,Florida State,PG,"6'5""",matched,freshman,team,Florida St.,47.8,-0.519808,-1.99932,1.47951
+37,2021,2022,Trey Kaufman,Purdue,PF,"6'8""",no_show,no_show_d1,,,,,,
+38,2021,2022,DaRon Holmes,Dayton,PF,"6'8""",matched,freshman,team,Dayton,76.5,8.4012,2.67665,5.72455
+39,2021,2022,Jonas Aidoo,Tennessee,C,"6'11""",matched,freshman,team,Tennessee,10.5,1.82155,-2.60079,4.42234
+40,2021,2022,Kobe Bufkin,Michigan,SG,"6'4""",matched,freshman,team,Michigan,22.0,0.0137201,-0.341547,0.355267
+41,2021,2022,Frankie Collins,Michigan,PG,"6'1""",matched,freshman,team,Michigan,25.0,-1.55733,-2.81815,1.26082
+42,2021,2022,Arthur Kaluma,UNLV,PF,"6'7""",matched,freshman,name_unique,Creighton,58.6,0.527401,-1.56025,2.08765
+43,2021,2022,Zach Clemence,Kansas,C,"6'10""",matched,freshman,team,Kansas,7.2,12.4537,6.58502,5.86868
+44,2021,2022,Josh Minott,Memphis,SF,"6'8""",matched,freshman,team,Memphis,36.7,8.53619,4.29907,4.23712
+45,2021,2022,Kowacie Reeves,Florida,SG,"6'6""",matched,freshman,team,Florida,32.8,0.3908,1.81712,-1.42632
+46,2021,2022,Daeshun Ruffin,Mississippi,PG,"5'10""",matched,freshman,team,Mississippi,28.0,1.42295,1.02195,0.401003
+47,2021,2022,Samson Johnson,Connecticut,C,"6'10""",matched,freshman,team,Connecticut,5.1,-0.833915,1.30109,-2.135
+48,2021,2022,Jaden Akins,Michigan State,PG,"6'3""",matched,freshman,team,Michigan St.,37.0,3.70371,1.26657,2.43714
+48,2021,2022,Jordan Hawkins,Connecticut,SG,"6'4""",matched,freshman,team,Connecticut,29.5,-0.667299,0.0619788,-0.729278
+50,2021,2022,Kaden Perry,Gonzaga,C,"6'9""",matched,freshman,team,Gonzaga,4.1,0.701166,0.327537,0.373629
+51,2021,2022,Will McClendon,UCLA,SG,"6'4""",matched_offyear,freshman,team,UCLA,17.2,-0.182967,-2.15689,1.97392
+52,2021,2022,Julian Reese,Maryland,PF,"6'9""",matched,freshman,team,Maryland,43.2,1.10447,-0.0245248,1.129
+52,2021,2022,Rahsool Diggins,Connecticut,PG,"6'2""",matched,freshman,team,Connecticut,3.4,-12.1638,-9.25743,-2.90637
+54,2021,2022,Zion Harmon,Western Kentucky,PG,"5'9""",matched_offyear,freshman,name_unique,Bethune Cookman,72.6,-6.58554,-1.6313,-4.95424
+55,2021,2022,Jordan Longino,Villanova,SG,"6'5""",matched,freshman,team,Villanova,14.7,1.5865,-1.21174,2.79825
+56,2021,2022,Dallan Coleman,Georgia Tech,SG,"6'6""",matched,freshman,team,Georgia Tech,56.0,0.0963636,-0.0910494,0.187413
+56,2021,2022,Pierre Brooks,Michigan State,SF,"6'6""",matched,freshman,team,Michigan St.,6.4,-5.05039,-2.72309,-2.3273
+58,2021,2022,Enoch Boakye,Arizona State,C,"6'10""",matched,freshman,team,Arizona St.,30.4,0.233797,-4.96025,5.19405
+59,2021,2022,Isael Silva,Stanford,PG,"6'3""",matched,freshman,team_lastname,Stanford,34.7,-3.1978,-3.8519,0.654096
+60,2021,2022,Dontrez Styles,North Carolina,SF,"6'7""",matched,freshman,team,North Carolina,11.1,-3.22709,-2.63894,-0.588152
+61,2021,2022,Lawson Lovering,Colorado,C,"7'0""",matched,freshman,team,Colorado,14.4,-4.79628,-6.62823,1.83196
+62,2021,2022,Caleb Furst,Purdue,C,"6'9""",matched,freshman,team,Purdue,33.2,4.09047,3.78196,0.308511
+63,2021,2022,D'Marco Dunn,North Carolina,SG,"6'3""",matched,freshman,team,North Carolina,6.0,-6.32065,-4.33811,-1.98253
+64,2021,2022,Jahmai Mashack,Tennessee,SF,"6'5""",matched,freshman,team,Tennessee,8.7,5.18619,-0.880168,6.06636
+65,2021,2022,Jackson Grant,Washington,C,"6'9""",matched,freshman,team,Washington,12.6,-2.45096,-4.13746,1.6865
+66,2021,2022,KJ Adams,Kansas,PF,"6'7""",matched,freshman,team,Kansas,11.0,6.52248,3.65207,2.87041
+66,2021,2022,John Butler,Florida State,C,"7'0""",matched,freshman,team,Florida St.,47.0,2.8452,-0.412116,3.25732
+68,2021,2022,Ryan Nembhard,Creighton,PG,"6'1""",matched,freshman,team,Creighton,66.4,0.540999,-0.535758,1.07676
+69,2021,2022,Ernest Ross,NC State,PF,"6'9""",matched,freshman,name_unique,N.C. State,7.6,-5.59359,-3.76462,-1.82896
+70,2021,2022,Trey Alexander,,SG,"6'4""",matched,freshman,name_unique,Creighton,65.7,1.67128,-0.756469,2.42775
+71,2021,2022,Mason Miller,Creighton,PF,"6'9""",matched_offyear,freshman,team,Creighton,21.9,0.929773,1.21073,-0.280954
+72,2021,2022,Mouhamed Gueye,Washington State,C,"6'11""",matched,freshman,team,Washington St.,51.7,3.45133,-0.312635,3.76397
+73,2021,2022,Logan Duncomb,Indiana,C,"6'9""",matched,freshman,team,Indiana,1.4,3.16117,-2.13748,5.29865
+74,2021,2022,Roosevelt Wheeler,Louisville,C,"6'10""",matched,freshman,team,Louisville,10.7,2.86207,0.0352843,2.82679
+75,2021,2022,Scoota Henderson,Pro,PG,"6'3""",no_show,pro_path,,,,,,
+76,2021,2022,Michael James,Louisville,SF,"6'6""",matched_offyear,freshman,team_lastname,Louisville,77.2,-1.10265,0.0461518,-1.14881
+77,2021,2022,Malik Thomas,USC,SG,"6'3""",matched,freshman,team,USC,1.3,-15.1938,-14.2039,-0.989887
+78,2021,2022,Shane Nowell,Arizona,SG,"6'5""",matched,freshman,team,Arizona,4.4,-2.11713,-6.1525,4.03537
+79,2021,2022,Brandin Podziemski,Illinois,SG,"6'6""",matched,freshman,team,Illinois,5.2,1.24989,0.363864,0.886023
+80,2021,2022,Brandon Weston,Seaton Hall,SF,"6'5""",matched_offyear,freshman,name_unique,Rhode Island,43.3,-3.75402,-3.79131,0.0372816
+81,2021,2022,Ramses Melendez,Illinois,SF,"6'5""",matched,freshman,team_lastname,Illinois,14.1,7.50843,4.67298,2.83546
+82,2021,2022,Jerrell Colbert,LSU,C,"6'9""",matched,freshman,team,LSU,2.0,9.93493,-2.3531,12.288
+83,2021,2022,Jakai Robinson,Miami,SF,"6'4""",matched_offyear,freshman,name_unique,Miami FL,1.2,3.67228,2.85749,0.814799
+84,2021,2022,Jonathan Lawson,Memphis,SF,"6'6""",matched_offyear,freshman,team_lastname,Memphis,32.2,1.32669,0.454283,0.872408
+84,2021,2022,Wesley Cardet,Samford,SF,"6'6""",matched,freshman,team,Samford,50.9,-3.43824,-3.38752,-0.0507192
+86,2021,2022,Ahmad Bynum,DePaul,SG,"6'3""",matched_offyear,freshman,team_lastname,DePaul,10.3,-9.18731,-4.97341,-4.2139
+87,2021,2022,Quincy Allen,Colorado,SF,"6'7""",matched_offyear,freshman,team,Colorado,3.2,0.786517,-3.50389,4.2904
+88,2021,2022,Chance Moore,Arkansas,SG,"6'5""",matched,freshman,team,Arkansas,0.5,-4.20595,3.51497,-7.72092
+89,2021,2022,Brandon Murray,LSU,SG,"6'5""",matched,freshman,team,LSU,74.7,2.47136,1.17863,1.29273
+90,2021,2022,Jeremy Sochan,Baylor,PF,"6'8""",matched,freshman,team,Baylor,55.0,8.94783,3.98691,4.96091
+91,2021,2022,Stevie Mitchell,Marquette,PG,"6'2""",matched,freshman,team,Marquette,25.7,1.68157,-0.19055,1.87212
+92,2021,2022,Bensley Joseph,Miami,PG,"6'1""",matched,freshman,name_unique,Miami FL,32.3,-0.794218,-1.27498,0.480764
+93,2021,2022,KJ Simpson,Colorado,PG,"6'2""",matched,freshman,team,Colorado,51.2,-0.711696,-1.29547,0.583774
+94,2021,2022,Devin Carter,South Carolina,SG,"6'3""",matched,freshman,team,South Carolina,45.2,1.38204,-0.106222,1.48827
+94,2021,2022,Terquavion Smith,NC State,SG,"6'3""",matched,freshman,name_unique,N.C. State,77.5,2.87128,4.18524,-1.31396
+96,2021,2022,Jasaun Holt,Alabama,SF,"6'6""",matched,freshman,team_lastname,Alabama,11.6,-2.41995,-1.96348,-0.45647
+97,2021,2022,CJ Noland,Oklahoma,SG,"6'3""",matched,freshman,team_lastname,Oklahoma,29.2,4.07853,1.43636,2.64216
+98,2021,2022,Luke Goode,Illinois,SF,"6'5""",matched,freshman,team,Illinois,18.7,2.6933,1.39563,1.29767
+98,2021,2022,Wilhelm Breidenbach,Nebraska,C,"6'9""",matched,freshman,team,Nebraska,12.0,1.39429,-1.2687,2.66299
+98,2021,2022,Bobbie Pettiford,Kansas,PG,"6'1""",matched,freshman,team_lastname,Kansas,6.9,0.359503,-1.33292,1.69242
+1,2020,2021,Cade Cunningham,Oklahoma State,SG,"6’6""",matched,freshman,team,Oklahoma St.,78.0,6.29176,3.2109,3.08087
+2,2020,2021,Jalen Green,NBA G League,SG,"6’5""",no_show,pro_path,,,,,,
+3,2020,2021,Evan Mobley,USC,CF,"6’11""",matched,freshman,team,USC,83.6,12.9968,5.53138,7.46541
+4,2020,2021,B.J. Boston,Kentucky,SF,"6’7""",matched,freshman,team_lastname,Kentucky,75.9,2.93894,1.98044,0.958504
+5,2020,2021,Scottie Barnes,Florida State,SF,"6’8""",matched,freshman,team,Florida St.,58.9,8.27121,4.94487,3.32634
+6,2020,2021,Zaire Williams,Stanford,SF,"6’7""",matched,freshman,team_lastname,Stanford,50.7,0.160526,-1.89355,2.05407
+7,2020,2021,Jalen Suggs,Gonzaga,CG,"6’4""",matched,freshman,team,Gonzaga,67.5,9.32121,4.84991,4.4713
+8,2020,2021,Terrence Clarke,Kentucky,SF,"6'6""",matched,freshman,team,Kentucky,22.6,-2.39033,-1.61227,-0.778058
+8,2020,2021,Greg Brown,Texas,SF,"6’8""",matched,freshman,team,Texas,48.9,0.438483,-1.89567,2.33415
+10,2020,2021,Josh Christopher,Arizona State,SG,"6’5""",matched,freshman,team,Arizona St.,44.2,2.53401,1.33991,1.19411
+11,2020,2021,Jalen Johnson,Duke,CF,"6’9""",matched,freshman,team,Duke,28.7,7.16174,2.03203,5.1297
+12,2020,2021,Day’Ron Sharpe,North Carolina,PF,"6’9""",matched,freshman,team,North Carolina,47.9,7.60599,2.82468,4.78131
+13,2020,2021,Jaden Springer,Tennessee,SG,"6’4""",matched,freshman,team,Tennessee,60.0,4.93376,2.23492,2.69884
+13,2020,2021,Caleb Love,North Carolina,CG,"6’3""",matched,freshman,team,North Carolina,69.1,-0.60289,-1.41411,0.811218
+15,2020,2021,Makur Maker,,PF,"6’10""",matched,freshman,name_unique,Howard,18.1,-11.9721,-9.57435,-2.39776
+16,2020,2021,Daishen Nix,NBA G League,CG,"6’4""",no_show,pro_path,,,,,,
+17,2020,2021,Isaiah Todd,NBA G League,PF,"6’9""",no_show,pro_path,,,,,,
+18,2020,2021,Walker Kessler,North Carolina,PF,"6’9""",matched,freshman,team,North Carolina,21.9,11.2186,4.10775,7.11081
+19,2020,2021,Sharife Cooper,Auburn,PG,"6’1""",matched,freshman,team,Auburn,36.4,4.29689,5.65557,-1.35868
+20,2020,2021,Jeremy Roach,Duke,PG,"6’3""",matched,freshman,team,Duke,67.8,1.09981,2.04187,-0.94206
+21,2020,2021,Bryce Thompson,Kansas,SG,"6’4""",matched,freshman,team,Kansas,27.4,-3.07247,-3.29455,0.222083
+22,2020,2021,Cameron Thomas,LSU,PG,"6’2""",matched,freshman,team,LSU,84.6,2.75699,5.42951,-2.67251
+23,2020,2021,Keon Johnson,Tennessee,SG,"6’5""",matched,freshman,team,Tennessee,62.5,1.93997,-0.376142,2.31611
+24,2020,2021,D.J. Steward,Duke,CG,"6’1""",matched,freshman,team_lastname,Duke,76.1,4.07097,3.56279,0.508175
+25,2020,2021,Mark Williams,Duke,C,"6’11""",matched,freshman,team,Duke,36.2,9.97796,4.62728,5.35068
+26,2020,2021,Isaiah Jackson,Kentucky,CF,"6’8""",matched,freshman,team,Kentucky,51.1,9.6041,1.22978,8.37432
+27,2020,2021,Nimari Burnett,Texas Tech,SG,"6’4""",matched,freshman,team,Texas Tech,18.1,4.00905,-0.667881,4.67693
+28,2020,2021,Devin Askew,Kentucky,PG-SG,"6'3""",matched,freshman,team,Kentucky,72.3,1.19515,0.110591,1.08456
+29,2020,2021,Adam Miller,Illinois,CG,"6’4""",matched,freshman,team,Illinois,63.0,3.84163,2.23206,1.60957
+30,2020,2021,Earl Timberlake,Miami,SF,"6’6""",matched,freshman,name_unique,Miami FL,17.6,1.15209,-1.56835,2.72044
+31,2020,2021,Marcus Bagley,Arizona State,SF,"6’6""",matched,freshman,team,Arizona St.,34.7,3.01843,2.63687,0.381563
+32,2020,2021,Josh Hall,Pro,PF,"6’9""",matched,freshman,name_unique,Cal St. Fullerton,71.4,-0.604278,-1.50768,0.903406
+33,2020,2021,Jaemyn Brakefield,Duke,PF,"6’8""",matched,freshman,team,Duke,28.5,1.59418,0.65905,0.935126
+34,2020,2021,Mady Sissoko,Michigan State,C,"6’11""",matched,freshman,team,Michigan St.,12.1,-3.60992,-3.90456,0.294631
+35,2020,2021,Dawson Garcia,Marquette,PF,"6’10""",matched,freshman,team,Marquette,74.0,2.56727,2.62819,-0.0609186
+36,2020,2021,Jabri Abdur-Rahim,Virginia,SF,"6’7""",matched,freshman,team,Virginia,3.7,-3.43827,-3.47835,0.0400792
+37,2020,2021,Micah Peavy,Texas Tech,SF,"6’4""",matched,freshman,team,Texas Tech,50.3,2.38725,0.91781,1.46944
+37,2020,2021,Hunter Dickinson,Michigan,C,"7’0""",matched,freshman,team,Michigan,64.6,5.6867,1.86042,3.82628
+39,2020,2021,Lance Ware,Kentucky,PF,"6’9""",matched,freshman,team,Kentucky,24.3,0.321302,-2.83104,3.15234
+40,2020,2021,Moses Moody,Arkansas,SF,"6’6""",matched,freshman,team,Arkansas,84.2,5.47923,4.03732,1.44191
+41,2020,2021,Matthew Murrell,Mississippi,SG,"6’4""",matched,freshman,team,Mississippi,42.8,-1.79661,-3.06596,1.26935
+42,2020,2021,Samson Ruzhentsen,Florida,SF,"6’7""",matched,freshman,team_fuzzy,Florida,14.6,-3.5102,-0.880533,-2.62967
+43,2020,2021,R.J. Davis,North Carolina,PG,"6’1""",matched,freshman,team_lastname,North Carolina,55.7,-0.10366,0.0435346,-0.147195
+44,2020,2021,J.T. Thor,Auburn,SF,"6’8""",matched,freshman,team_lastname,Auburn,57.6,3.72912,1.36383,2.36529
+45,2020,2021,Andre Curbelo,Illinois,PG,"6’0""",matched,freshman,team,Illinois,53.2,5.59221,1.92948,3.66273
+46,2020,2021,Cliff Omoruyi,Rutgers,C,"6’11""",matched,freshman,team_lastname,Rutgers,30.5,2.11671,-1.07101,3.18772
+46,2020,2021,MarJon Beauchamp,,SG,"6’5""",no_show,pro_path,,,,,,
+48,2020,2021,Dalen Terry,Arizona,SF,"6’7""",matched,freshman,team,Arizona,51.3,4.68922,1.53868,3.15054
+49,2020,2021,Henry Coleman,Duke,PF,"6’8""",matched,freshman,team,Duke,9.8,2.69099,-0.00715087,2.69815
+50,2020,2021,Andre Jackson,Connecticut,SF,"6’5""",matched,freshman,team,Connecticut,27.8,2.50652,-0.153614,2.66013
+51,2020,2021,P.J. Hall,Clemson,PF,"6’9""",matched,freshman,team_lastname,Clemson,21.6,-0.144226,-0.994388,0.850162
+52,2020,2021,Cam’Ron Fletcher,Kentucky,SF,"6’6""",matched,freshman,team,Kentucky,5.8,5.31852,1.42751,3.89101
+53,2020,2021,Kenyon Martin Jr.,,SF-PF,"6'7""",no_show,pro_path,,,,,,
+54,2020,2021,Dwon Odom,Xavier,PG,"6’1""",matched,freshman,team,Xavier,49.6,1.58106,0.401688,1.17937
+55,2020,2021,Kai Sotto,NBA G League,C,"7'1""",no_show,pro_path,,,,,,
+56,2020,2021,Deivon Smith,Mississippi State,PG,"6’2""",matched,freshman,team,Mississippi St.,55.5,0.933205,-0.973161,1.90637
+57,2020,2021,Reece Beekman,Virginia,PG,"6’3""",matched,freshman,team,Virginia,73.0,3.70244,0.423093,3.27935
+58,2020,2021,Julian Strawther,Gonzaga,SF,"6’8""",matched,freshman,team,Gonzaga,14.5,0.918131,2.64523,-1.7271
+59,2020,2021,Donovan Johnson,North Carolina,SF,"6’7""",no_show,no_show_d1,,,,,,
+60,2020,2021,Ian Martinez,Utah,SG,"6’4""",matched,freshman,team,Utah,39.2,5.05234,1.87852,3.17383
+61,2020,2021,Xavier Foster,Iowa State,C,"6’11""",matched,freshman,team,Iowa St.,5.7,2.98172,2.52877,0.452949
+62,2020,2021,K.K. Robinson,Arkansas,PG,"6’0""",matched,freshman,team_lastname,Arkansas,7.2,1.07506,0.491272,0.583787
+63,2020,2021,Karim Mane,,CG,"6'4""",no_show,pro_path,,,,,,
+64,2020,2021,Hassan Diarra,Texas A&M,CG,"6’3""",matched,freshman,team,Texas A&M,49.3,-1.92181,-2.80764,0.88583
+64,2020,2021,Dominick Harris,Gonzaga,PG,"6’2""",matched,freshman,team,Gonzaga,13.9,1.97978,3.3361,-1.35632
+66,2020,2021,Corey Walker Jr.,Tennessee,SF,"6’6""",matched_offyear,freshman,name_unique,South Florida,32.7,7.77524,-0.583752,8.35899
+67,2020,2021,Cam Hayes,NC State,PG,"6'1""",matched,freshman,name_unique,N.C. State,54.1,1.78714,1.37632,0.410821
+68,2020,2021,Mwani Wilkinson,LSU,SF,"6’6""",matched,freshman,team,LSU,39.4,9.04162,5.87188,3.16974
+69,2020,2021,Adama Sanogo,Connecticut,PF,"6'9""",matched,freshman,team,Connecticut,42.4,3.6945,0.209236,3.48527
+70,2020,2021,A.J. Hoggard,Michigan State,SG,"6’4""",matched,freshman,team,Michigan St.,30.6,-2.24193,-3.73682,1.4949
+70,2020,2021,Dain Dainja,Baylor,PF,"6’8""",matched_offyear,freshman,team,Baylor,0.7,-10.2455,-8.16722,-2.07828
+72,2020,2021,Isaiah Cottrell,West Virginia,PF,"6’10""",matched,freshman,team,West Virginia,4.8,-1.24156,-3.61521,2.37365
+73,2020,2021,Jalen Terry,Oregon,PG,"5’11""",matched,freshman,team,Oregon,20.8,1.83981,1.37856,0.46125
+74,2020,2021,Joe Bamisile,Virginia Tech,SG,"6’5""",matched,freshman,team_lastname,Virginia Tech,13.0,-3.76915,-2.23245,-1.53669
+75,2020,2021,Tramon Mark,Houston,SG,"6’3""",matched,freshman,team,Houston,49.9,2.62029,1.41635,1.20394
+76,2020,2021,Rondel Walker,Oklahoma State,CG,"6’2""",matched,freshman,team,Oklahoma St.,60.4,4.36553,2.09974,2.26579
+77,2020,2021,Caleb Murphy,South Florida,SG,"6'3""",matched,freshman,team,South Florida,56.2,-3.41888,-3.09218,-0.326703
+77,2020,2021,Zeb Jackson,Michigan,PG,"6’3""",matched,freshman,team,Michigan,7.6,-7.03922,-6.32185,-0.717373
+79,2020,2021,Jaylin Williams,Arkansas,PF,"6’9""",matched,freshman,team,Arkansas,32.2,4.44521,-0.220607,4.66582
+80,2020,2021,Josh Primo,Alabama,SG-PG,"6'6""",matched,freshman,team_lastname,Alabama,50.9,3.49124,1.80966,1.68158
+81,2020,2021,Khristian Lander,Indiana,PG,"6'2""",matched,freshman,team,Indiana,23.5,-3.93507,-4.2575,0.322425
+82,2020,2021,Jaxon Robinson,Texas A&M,SF,"6'5""",matched,freshman,team_lastname,Texas A&M,19.2,-0.609191,-0.187514,-0.421677
+83,2020,2021,L.J. Cryer,Baylor,CG,"6’4""",matched,freshman,team_lastname,Baylor,16.6,4.30796,4.29548,0.0124713
+84,2020,2021,Jaylen Clark,UCLA,SF,"6’5""",matched,freshman,team,UCLA,21.0,2.82514,2.20461,0.620525
+85,2020,2021,Ethan Morton,Purdue,CG,"6’4""",matched,freshman,team,Purdue,17.7,-3.28823,-3.45859,0.170353
+86,2020,2021,K.D. Johnson,Georgia,PG,"6'2""",matched,freshman,team,Georgia,35.8,2.20022,1.8377,0.362514
+87,2020,2021,Jaden Ivey,Purdue,SG,"6'3""",matched,freshman,team,Purdue,49.3,4.63542,2.82479,1.81063
+87,2020,2021,Justin Lewis,Marquette,PF,"6’8""",matched,freshman,team,Marquette,40.5,0.490257,-0.57046,1.06072
+89,2020,2021,Kadary Richmond,Syracuse,SG,"6'4""",matched,freshman,team,Syracuse,52.4,4.87506,1.61601,3.25906
+90,2020,2021,Matt Cross,Miami,PF,"6’8""",matched,freshman,name_unique,Miami FL,34.1,2.51429,1.50277,1.01152
+91,2020,2021,Bennedict Mathurin,Arizona,SF,"6'6""",matched,freshman,team,Arizona,61.9,6.32757,5.43475,0.89282
+92,2020,2021,Chibuzo Agbo,Texas Tech,PF,"6'7""",matched,freshman,team,Texas Tech,11.9,2.95582,3.97667,-1.02086
+93,2020,2021,Tari Eason,Cincinnati,PF,"6'8""",matched,freshman,team,Cincinnati,49.0,5.11469,-0.678461,5.79315
+94,2020,2021,Matthew Alexander-Moncrieffe,Oklahoma State,SF,"6'7""",matched,freshman,team,Oklahoma St.,50.0,1.41502,0.64214,0.772881
+95,2020,2021,Terrance Williams,Michigan,CF,"6’5""",matched,freshman,team,Michigan,14.2,0.364167,-2.09712,2.46129
+96,2020,2021,Kerr Kriisa,Arizona,PG,"6'1""",matched,freshman,team,Arizona,17.4,-0.95941,1.66028,-2.61969
+97,2020,2021,Rati Andronikashvili,Creighton,PG,"6'4""",matched_offyear,freshman,team,Creighton,32.5,-3.04128,-4.91846,1.87718
+98,2020,2021,Myles Tate,Butler,PG,"6'0""",matched,freshman,team,Butler,62.2,0.36352,-0.847669,1.21119
+99,2020,2021,Osasere Ighodaro,Marquette,PF,"6'9""",matched,freshman,team_lastname,Marquette,3.5,2.98708,0.012841,2.97424
+100,2020,2021,John Hugley,Pittsburgh,C,"6'8""",matched,freshman,team,Pittsburgh,11.8,-6.06292,-3.94569,-2.11723
+1,2019,2020,James Wiseman,Memphis,C,"6’10""",matched,freshman,team,Memphis,5.5,13.8093,8.52555,5.28378
+2,2019,2020,Isaiah Stewart,Washington,PF,"6’9""",matched,freshman,team,Washington,80.2,5.72264,2.51485,3.20779
+3,2019,2020,Cole Anthony,North Carolina,CG,"6’3""",matched,freshman,team,North Carolina,57.2,3.22163,2.61659,0.605034
+4,2019,2020,Anthony Edwards,Georgia,SG,"6'4""",matched,freshman,team,Georgia,81.3,3.96519,3.54187,0.423316
+5,2019,2020,Vernon Carey,Duke,PF,"6’11""",matched,freshman,team,Duke,61.1,6.67163,3.88622,2.78541
+6,2019,2020,Nico Mannion,Arizona,CG,"6’4""",matched,freshman,team,Arizona,80.2,3.605,3.30238,0.302619
+7,2019,2020,Jaden McDaniels,Washington,PF,"6’10""",matched,freshman,team,Washington,74.6,2.19221,-0.561175,2.75338
+7,2019,2020,R.J. Hampton,,PG,"6'5""",no_show,pro_path,,,,,,
+9,2019,2020,Scottie Lewis,Florida,CG,"6’4""",matched,freshman,team,Florida,69.7,6.48155,2.19499,4.28656
+10,2019,2020,Tyrese Maxey,Kentucky,PG,"6’3""",matched,freshman,team,Kentucky,85.4,4.10997,2.79153,1.31843
+11,2019,2020,Khalil Whitney,Kentucky,SF,"6’7""",matched,freshman,team_lastname,Kentucky,18.2,-2.01269,-1.81508,-0.197609
+12,2019,2020,Matthew Hurt,Duke,PF,"6’9""",matched,freshman,team,Duke,50.5,6.81551,5.47753,1.33797
+13,2019,2020,Josh Green,Arizona,SG,"6’4""",matched,freshman,team,Arizona,71.7,6.72755,2.95548,3.77207
+14,2019,2020,Precious Achiuwa,Memphis,SF,"6’7""",matched,freshman,team,Memphis,75.3,3.93534,-0.850608,4.78595
+15,2019,2020,Jeremiah Robinson-Earl,Villanova,PF,"6’8""",matched,freshman,team,Villanova,81.3,5.58451,1.60406,3.98046
+16,2019,2020,Bryan Antoine,Villanova,SG,"6’5""",matched,freshman,team,Villanova,7.0,-1.53919,-1.25942,-0.279768
+17,2019,2020,Trendon Watford,,SF,"6’8""",matched,freshman,name_unique,LSU,78.2,2.77051,2.30336,0.467154
+18,2019,2020,Isaiah Mobley,USC,PF,"6’9""",matched,freshman,team,USC,50.1,2.71525,-0.926187,3.64143
+19,2019,2020,Onyeka Okongwu,USC,C,"6’9""",matched,freshman,team,USC,68.4,11.4267,4.11973,7.30694
+20,2019,2020,Samuell Williamson,Louisville,SF,"6’6""",matched,freshman,team,Louisville,38.3,2.12673,0.125498,2.00123
+20,2019,2020,Josiah James,Tennessee,CG,"6’5""",matched,freshman,team_lastname,Tennessee,62.6,2.44569,-0.513908,2.9596
+22,2019,2020,Tre Mann,Florida,PG,"6’2""",matched,freshman,team,Florida,40.9,-1.20373,-1.25086,0.0471312
+23,2019,2020,Armando Bacot,North Carolina,PF,"6’9""",matched,freshman,team,North Carolina,58.3,3.35026,0.342079,3.00818
+24,2019,2020,Keion Brooks,Kentucky,CF,"6’8""",matched,freshman,team,Kentucky,37.4,0.455602,-0.589579,1.04518
+25,2019,2020,Wendell Moore,Duke,SF,"6’4""",matched,freshman,team,Duke,47.6,1.54942,-0.406234,1.95566
+26,2019,2020,Trace Jackson-Davis,Indiana,C,"6’10""",matched,freshman,team_lastname,Indiana,73.2,9.40412,4.01013,5.39399
+27,2019,2020,C.J. Walker,Oregon,SF,"6’8""",matched,freshman,team,Oregon,32.7,-1.51366,-2.24554,0.731881
+28,2019,2020,Oscar Tshebwe,West Virginia,C,"6’9""",matched,freshman,team_fuzzy,West Virginia,57.6,6.80912,3.12073,3.68839
+29,2019,2020,Patrick Williams,Florida State,SF,"6’6""",matched,freshman,team,Florida St.,52.1,4.71126,0.906484,3.80477
+30,2019,2020,Jahmius Ramsey,Texas Tech,SG,"6’4""",matched,freshman,team_lastname,Texas Tech,66.8,5.25895,3.00107,2.25788
+31,2019,2020,D.J. Carton,Ohio State,PG,"6’2""",matched,freshman,team,Ohio St.,38.5,4.4301,2.70066,1.72944
+32,2019,2020,Will Baker,Texas,C,"6’10""",matched,freshman,team,Texas,15.6,-6.37481,-6.38624,0.0114254
+33,2019,2020,Cassius Stanley,Duke,SG,"6’5""",matched,freshman,team,Duke,63.1,4.13098,2.93242,1.19857
+34,2019,2020,Johnny Juzang,Kentucky,SG-SF,"6'6""",matched,freshman,team,Kentucky,27.7,0.210902,0.393748,-0.182846
+35,2019,2020,"Mark ""Rocket"" Watts",Michigan State,CG,"6’3""",matched,freshman,team,Michigan St.,48.5,0.146314,0.424173,-0.277859
+36,2019,2020,"Rejean ""Boogie"" Ellis",Memphis,SG,"6'2""",matched,freshman,team,Memphis,60.6,1.44058,-0.74037,2.18095
+36,2019,2020,Isaac Okoro,Auburn,SF,"6’5""",matched,freshman,team,Auburn,69.3,5.74774,3.48113,2.26661
+38,2019,2020,Zeke Nnaji,Arizona,C,"6’10""",matched,freshman,team,Arizona,75.8,5.43738,2.73538,2.702
+38,2019,2020,Jalen Lecque,NC State,PG,"6’4""",no_show,no_show_d1,,,,,,
+40,2019,2020,LaMelo Ball,,PG,"6'5""",no_show,pro_path,,,,,,
+41,2019,2020,E.J. Liddell,Ohio State,CF,"6’7""",matched,freshman,team,Ohio St.,41.5,4.56982,0.565422,4.00439
+42,2019,2020,Drew Timme,Gonzaga,PF,"6’9""",matched,freshman,team,Gonzaga,50.9,7.13241,4.2608,2.87161
+43,2019,2020,Kofi Cockburn,Illinois,C,"6’10""",matched,freshman,team,Illinois,68.9,4.78391,1.99923,2.78467
+44,2019,2020,De’Vion Harmon,Oklahoma,PG,"6’2""",matched,freshman,team,Oklahoma,71.0,1.60686,0.568319,1.03854
+45,2019,2020,D.J. Jeffries,Memphis,SF,"6’7""",matched,freshman,team,Memphis,41.2,4.55234,0.736312,3.81603
+46,2019,2020,Omar Payne,Florida,PF,"6’8""",matched,freshman,team,Florida,36.3,6.32389,1.90376,4.42013
+47,2019,2020,Alonzo Gaffney,Ohio State,PF,"6’8""",matched,freshman,team,Ohio St.,9.4,-1.76396,-4.0638,2.29984
+48,2019,2020,Anton Watson,Gonzaga,CF,"6’9""",matched,freshman,team,Gonzaga,16.8,9.31094,3.9952,5.31574
+49,2019,2020,Aidan Igiehon,Louisville,C,"6’9""",matched,freshman,team,Louisville,4.9,-5.6827,-5.58907,-0.0936267
+50,2019,2020,Kai Jones,Texas,C,"6'10""",matched,freshman,team,Texas,36.5,5.04732,-0.872182,5.9195
+51,2019,2020,Jalen Wilson,Michigan,SF,"6’5""",matched,freshman,name_unique,Kansas,0.2,-41.8054,-36.7474,-5.05797
+52,2019,2020,Justin Moore,Villanova,CG,"6’3""",matched,freshman,team,Villanova,74.1,2.28951,1.23402,1.05549
+53,2019,2020,Romeo Weems,DePaul,SF,"6’5""",matched,freshman,team,DePaul,75.0,3.44298,0.470534,2.97244
+54,2019,2020,Max Agbonkpolo,USC,SG,"6’6""",matched,freshman,team,USC,14.0,-0.978967,-0.816166,-0.162801
+55,2019,2020,Malik Hall,Michigan State,SF,"6’5""",matched,freshman,team,Michigan St.,39.9,6.58677,3.48776,3.09901
+56,2019,2020,Harlond Beverly,Miami-FL,SG,"6’5""",matched,freshman,team,Miami FL,48.5,-1.98718,-1.62495,-0.362236
+56,2019,2020,Terry Armstrong,Arizona,SG,"6’5""",no_show,no_show_d1,,,,,,
+58,2019,2020,Casey Morsell,Virginia,CG,"6’2""",matched,freshman,team,Virginia,53.9,-1.58732,-3.61409,2.02677
+59,2019,2020,Pavel Zakharov,Gonzaga,C,"6'10""",matched,freshman,team,Gonzaga,6.3,2.6245,1.16261,1.46189
+60,2019,2020,Lester Quinones,Memphis,SG,"6’5""",matched,freshman,team,Memphis,61.1,2.89154,1.66334,1.22821
+61,2019,2020,Greg Gantt,Providence,SF,"6’7""",matched,freshman,team,Providence,27.2,3.57815,-0.370433,3.94858
+62,2019,2020,Akok Akok,Connecticut,PF,"6’8""",matched,freshman,team,Connecticut,54.7,4.29057,-0.992714,5.28328
+63,2019,2020,Christian Brown,Georgia,SF,"6’6""",matched,freshman,team,Georgia,22.7,-1.00176,-1.21564,0.213882
+64,2019,2020,Balsa Koprivica,Florida State,C,"7’0""",matched,freshman,team,Florida St.,22.2,5.40802,4.15308,1.25493
+65,2019,2020,Kadin Shedrick,Virginia,C,"6'10""",matched_offyear,freshman,team,Virginia,8.6,2.12414,0.726406,1.39773
+66,2019,2020,"Donovan ""Trey"" Williams",Texas,SG,"6'5""",matched,freshman,team_lastname,Texas,23.1,-2.40798,-3.78572,1.37774
+67,2019,2020,Eric Dixon,Villanova,PF,"6’7""",matched_offyear,freshman,team,Villanova,17.1,1.24424,-0.154986,1.39923
+68,2019,2020,Makhi Mitchell,Maryland,C,"6’8""",matched,freshman,team,Maryland,9.0,-3.65534,-6.50312,2.84778
+69,2019,2020,Patrick McCaffery,Iowa,SF,"6’9""",matched,freshman,team,Iowa,2.2,-1.83712,-0.154245,-1.68288
+70,2019,2020,Anthony Harris,North Carolina,CG,"6’3""",matched,freshman,team,North Carolina,4.6,6.54578,7.16455,-0.618774
+70,2019,2020,Isaac Johnson,Oregon,C,"6’10""",matched,freshman,name_unique,Appalachian St.,77.4,3.00409,1.38888,1.6152
+72,2019,2020,James Bouknight,Connecticut,SG,"6'4""",matched,freshman,team,Connecticut,56.6,2.8369,3.28397,-0.447077
+72,2019,2020,P.J. Fuller,TCU,CG,"6’3""",matched,freshman,team_lastname,TCU,48.4,-2.84158,-3.26195,0.420371
+74,2019,2020,Tristan Enaruna,Kansas,SF,"6'8""",matched,freshman,team,Kansas,25.2,2.45422,-1.69392,4.14814
+75,2019,2020,Jaykwon Walton,Georgia,SF,"6’6""",matched,freshman,team,Georgia,3.0,-2.10101,1.42519,-3.5262
+76,2019,2020,Isaiah Wong,Miami-FL,SG,"6’2""",matched,freshman,team,Miami FL,51.5,-0.154583,0.03494,-0.189523
+77,2019,2020,Latrayvion Jackson,Missouri,PF,"6’8""",no_show,no_show_d1,,,,,,
+78,2019,2020,RaeQuan Battle,Washington,SG,"6'4""",matched,freshman,team,Washington,17.4,1.68685,3.13146,-1.4446
+79,2019,2020,David Johnson,Louisville,SG,"6’4""",matched,freshman,team,Louisville,34.5,6.6167,3.05617,3.56053
+80,2019,2020,Jalen Cone,Virginia Tech,PG,"5'9""",matched,freshman,team,Virginia Tech,45.0,-1.46268,1.08321,-2.54589
+81,2019,2020,Terrence Shannon,Texas Tech,SF,"6’7""",matched,freshman,team,Texas Tech,54.0,3.41446,1.37032,2.04415
+82,2019,2020,Juwan Gary,Alabama,SG,"6’5""",matched_offyear,freshman,team,Alabama,21.4,4.63725,1.77389,2.86336
+83,2019,2020,Dekeyvan “KyKy” Tandy,Xavier,SG,"6’3""",no_show,no_show_d1,,,,,,
+83,2019,2020,Marcus Watson,Oklahoma State,SF,"6’6""",no_show,no_show_d1,,,,,,
+85,2019,2020,Sahvir Wheeler,Georgia,PG,"5’9""",matched,freshman,team,Georgia,64.8,-1.10177,0.446626,-1.54839
+86,2019,2020,Tre Mitchell,Massachusetts,C,"6’10""",matched,freshman,team,Massachusetts,76.2,1.91555,0.361199,1.55435
+87,2019,2020,Martynas Araluskas,Gonzaga,SF,"6'6""",no_show,no_show_d1,,,,,,
+88,2019,2020,Tyrell Terry,Stanford,PG,"6’3""",matched,freshman,team,Stanford,78.2,5.17461,2.98222,2.19239
+89,2019,2020,Nah'shon Hyland,,SG,"6'3""",matched,freshman,name_unique,VCU,51.3,4.33198,3.50219,0.82979
+90,2019,2020,Robbie Beran,Northwestern,PF,"6'9""",matched,freshman,team,Northwestern,47.0,-0.113527,-0.992267,0.878741
+91,2019,2020,Brycen Goodine,Syracuse,SG,"6’5""",matched,freshman,team,Syracuse,15.6,-2.45866,-2.85193,0.39327
+92,2019,2020,Dontaie Allen,Kentucky,SF,"6'6""",matched_offyear,freshman,team,Kentucky,31.8,1.46924,1.56205,-0.0928046
+93,2019,2020,Chol Marial,Maryland,C,"7’2""",matched,freshman,team,Maryland,5.3,1.77525,-3.71362,5.48886
+94,2019,2020,Chandler Lawson,Oregon,PF,"6’8""",matched,freshman,team,Oregon,47.2,4.83125,2.11152,2.71972
+95,2019,2020,Oumar Ballo,Gonzaga,C,"6'10""",matched_offyear,freshman,team,Gonzaga,11.7,1.91529,0.00127518,1.91401
+96,2019,2020,Cole Bajema,Michigan,SF,"6'7""",matched,freshman,team,Michigan,2.9,6.47145,5.08081,1.39063
+96,2019,2020,Jaimie Jacquez,UCLA,SF,"6’6""",matched,freshman,team_fuzzy,UCLA,66.0,5.45555,3.01858,2.43697
+98,2019,2020,Jaylen Forbes,Alabama,SG,"6’4""",matched,freshman,team,Alabama,25.0,-2.67338,-1.45203,-1.22135
+98,2019,2020,Jaden Shackelford,Alabama,PG,"6'2""",matched,freshman,team,Alabama,72.3,3.08615,4.58305,-1.4969
+100,2019,2020,Rylan Jones,Utah,PG,"6’2""",matched,freshman,team,Utah,69.9,2.20082,1.90543,0.29539
+1,2018,2019,R.J. Barrett,Duke,SF,"6’7""",matched,freshman,team,Duke,87.9,5.92941,4.58458,1.34483
+2,2018,2019,Cameron Reddish,Duke,SG,"6’6""",matched,freshman,team_lastname,Duke,70.1,3.1857,1.24378,1.94192
+3,2018,2019,Nassir Little,North Carolina,SF,"6’6""",matched,freshman,team,North Carolina,45.3,3.87422,1.85424,2.01999
+4,2018,2019,Zion Williamson,Duke,PF,"6’7""",matched,freshman,team,Duke,64.9,16.4614,10.1571,6.30437
+5,2018,2019,Romeo Langford,Indiana,SG,"6’4""",matched,freshman,team,Indiana,76.8,3.85764,2.60279,1.25485
+6,2018,2019,Bol Bol,Oregon,PF,"7’1""",matched,freshman,team,Oregon,17.6,10.5006,3.06878,7.43187
+7,2018,2019,Anfernee Simons,NBA,PG,"6’2""",no_show,pro_path,,,,,,
+8,2018,2019,Quentin Grimes,Kansas,SG,"6’4""",matched,freshman,team,Kansas,67.9,1.74886,0.896885,0.85197
+9,2018,2019,Charles Bassey,Western Kentucky,C,"6'10""",matched,freshman,team,Western Kentucky,77.3,4.66251,0.439173,4.22334
+10,2018,2019,Simisola Shittu,Vanderbilt,PF,"6’8""",matched,freshman,team_lastname,Vanderbilt,66.5,-1.58467,-3.30588,1.72121
+10,2018,2019,E.J. Montgomery,Kentucky,PF,"6’10""",matched,freshman,team_lastname,Kentucky,37.4,7.12677,1.08556,6.04121
+12,2018,2019,Keldon Johnson,Kentucky,SF,"6’5""",matched,freshman,team,Kentucky,76.2,5.96443,3.8806,2.08382
+13,2018,2019,Tre Jones,Duke,PG,"6’2""",matched,freshman,team,Duke,80.7,5.61795,3.52744,2.09051
+14,2018,2019,Ashton Hagans,Kentucky,PG,"6'3""",matched,freshman,team,Kentucky,70.7,5.22815,2.28971,2.93844
+15,2018,2019,Darius Garland,Vanderbilt,PG,"6’1""",matched,freshman,team,Vanderbilt,10.8,2.89813,2.82962,0.068508
+16,2018,2019,Jalen Smith,Maryland,PF,"6’9""",matched,freshman,team,Maryland,64.8,6.02586,3.31509,2.71077
+17,2018,2019,Darius Bazley,G-League,SF,"6’9""",no_show,pro_path,,,,,,
+18,2018,2019,Nazreon Reid,LSU,C,"6’9""",matched,freshman,team_lastname,LSU,64.5,1.92552,1.26381,0.66171
+19,2018,2019,Jaylen Hoard,Wake Forest,SF,"6’8""",matched,freshman,team,Wake Forest,74.9,1.56565,0.373129,1.19252
+20,2018,2019,Jordan Brown,Nevada,PF,"6’10""",matched,freshman,team,Nevada,24.4,0.0290497,-3.54956,3.57861
+20,2018,2019,Devon Dotson,Kansas,PG,"6’1""",matched,freshman,team,Kansas,80.2,5.86995,3.62834,2.2416
+20,2018,2019,Louis King,Oregon,SF,"6’6""",matched,freshman,team,Oregon,61.8,2.03317,1.07686,0.956307
+23,2018,2019,Immanuel Quickly,Kentucky,SG,"6’4""",matched,freshman,team_fuzzy,Kentucky,45.9,3.33473,1.92028,1.41444
+24,2018,2019,Moses Brown,UCLA,C,"7’1""",matched,freshman,team,UCLA,55.9,2.73398,-0.0157362,2.74972
+25,2018,2019,Andrew Nembhard,Florida,PG,"6’4""",matched,freshman,team,Florida,81.4,3.32261,1.72621,1.5964
+26,2018,2019,Emmitt Williams,LSU,PF,"6’7""",matched,freshman,team,LSU,46.8,4.59712,3.51648,1.08064
+27,2018,2019,Coby White,North Carolina,CG,"6’3""",matched,freshman,team,North Carolina,69.2,6.65494,4.90004,1.7549
+28,2018,2019,Kevin Porter,USC,CG,"6’4""",matched,freshman,team,USC,34.6,1.85505,0.566522,1.28853
+29,2018,2019,Jahvon Quinerly,Villanova,SG,"6’0""",matched,freshman,team,Villanova,15.7,-5.70088,-3.13327,-2.56762
+30,2018,2019,Reginald Perry,Mississippi State,PF,"6’9""",matched,freshman,team_lastname,Mississippi St.,59.3,2.63207,1.99557,0.636499
+30,2018,2019,David McCormack,Kansas,C,"6’10""",matched,freshman,team,Kansas,24.9,4.40626,1.60819,2.79806
+32,2018,2019,Ayo Dosunmu,Illinois,CG,"6’3""",matched,freshman,team,Illinois,74.8,3.77692,2.88255,0.894369
+33,2018,2019,Javonte Smart,LSU,CG,"6’4""",matched,freshman,team_lastname,LSU,70.8,2.36976,1.55627,0.813496
+34,2018,2019,Brandon Williams,Arizona,CG,"6’2""",matched,freshman,team,Arizona,56.7,2.70488,1.92008,0.784799
+35,2018,2019,Tyler Herro,Kentucky,SG,"6’5""",matched,freshman,team,Kentucky,81.0,7.81607,4.78191,3.03415
+36,2018,2019,Taeshon Cherry,Arizona State,PF,"6’8""",matched,freshman,team,Arizona St.,38.0,1.88341,1.19249,0.690916
+37,2018,2019,Joey Baker,Duke,PF,"6'7""",matched,freshman,team,Duke,1.2,-7.02787,-6.036,-0.991876
+38,2018,2019,Shareef O’Neal,UCLA,PF,"6’10""",matched_offyear,freshman,team,UCLA,10.3,-1.87191,-2.13328,0.261365
+39,2018,2019,Cole Swider,Villanova,SF,"6’7""",matched,freshman,team,Villanova,13.8,-0.599995,1.44997,-2.04996
+40,2018,2019,Will Richardson,Oregon,SG,"6'4""",matched,freshman,team,Oregon,60.1,2.55971,0.0865362,2.47317
+41,2018,2019,Aaron Wiggins,Maryland,SF,"6’6""",matched,freshman,team,Maryland,58.8,4.43708,3.16645,1.27064
+41,2018,2019,Courtney Ramey,Texas,PG,"6’3""",matched,freshman,team,Texas,63.2,4.16601,2.2958,1.87021
+43,2018,2019,Elijah Weaver,USC,SG,"6'5""",matched,freshman,team,USC,42.8,-1.60941,-1.11014,-0.499269
+44,2018,2019,Gerald Liddell,Texas,SF,"6’6""",matched,freshman,team,Texas,5.6,0.163177,-1.04551,1.20869
+45,2018,2019,Jules Bernard,UCLA,SG,"6’5""",matched,freshman,team,UCLA,42.5,0.0171688,0.694147,-0.676978
+45,2018,2019,Khavon Moore,Texas Tech,SF,"6’7""",matched,freshman,team,Texas Tech,0.1,1.00071,-0.743008,1.74372
+47,2018,2019,David Duke,Providence,PG,"6’3""",matched,freshman,team,Providence,60.8,-1.4767,-2.60901,1.13231
+48,2018,2019,A.J. Reeves,Providence,SG,"6’5""",matched,freshman,team,Providence,41.1,2.21838,1.69619,0.522195
+49,2018,2019,Mike Devoe,Georgia Tech,CG,"6’3""",matched,freshman,team_lastname,Georgia Tech,80.2,1.38143,-0.402876,1.7843
+50,2018,2019,Talen Horton-Tucker,Iowa State,SF,"6'5""",matched,freshman,team,Iowa St.,67.9,3.99724,1.77977,2.21747
+50,2018,2019,Daniel Oturu,Minnesota,PF,"6’9""",matched,freshman,team,Minnesota,57.6,3.55543,0.682929,2.8725
+52,2018,2019,Jalen Carey,Syracuse,PG,"6’2""",matched,freshman,team,Syracuse,22.3,-3.45906,-5.06941,1.61036
+52,2018,2019,Brandon Slater,Villanova,SG,"6’5""",matched,freshman,team,Villanova,3.4,-2.33184,-6.36481,4.03297
+54,2018,2019,Joe Wieskamp,Iowa,SF,"6’6""",matched,freshman,team,Iowa,68.6,6.57411,5.2773,1.29682
+55,2018,2019,Kamaka Hepa,Texas,PF,"6’8""",matched,freshman,team,Texas,18.5,1.3879,-0.330985,1.71888
+56,2018,2019,Robert Woodard II,Mississippi State,SF,"6’5""",matched,freshman,team,Mississippi St.,43.6,4.03787,2.32904,1.70883
+57,2018,2019,Jerome Hunter,Indiana,SF,"6’7""",matched_offyear,freshman,team,Indiana,33.5,0.511411,-0.878012,1.38942
+57,2018,2019,Joey Hauser,Marquette,PF,"6’8""",matched,freshman,team,Marquette,71.8,2.68791,1.68048,1.00743
+59,2018,2019,Darius Days,LSU,SF,"6’7""",matched,freshman,team,LSU,35.5,8.02505,6.07446,1.95059
+60,2018,2019,Cormac Ryan,Stanford,SG,"6’5""",matched,freshman,team,Stanford,54.9,1.23553,0.264878,0.970647
+61,2018,2019,Nate Laszewski,Notre Dame,SF,"6’7""",matched,freshman,team,Notre Dame,47.6,0.226122,1.54438,-1.31825
+62,2018,2019,Marcus Bingham Jr.,Michigan State,PF,"6’9""",matched,freshman,team,Michigan St.,5.3,7.34591,-0.298716,7.64463
+63,2018,2019,Aaron Nesmith,Vanderbilt,SG,"6'5""",matched,freshman,team,Vanderbilt,72.2,2.17843,0.993093,1.18534
+64,2018,2019,Rechon Black,North Carolina,SG,"6’5""",no_show,no_show_d1,,,,,,
+65,2018,2019,Carte'Are Gordon,St. Louis,C,"6’9""",matched,freshman,team,Saint Louis,22.1,2.74124,-2.72302,5.46426
+66,2018,2019,Miles Norris,Oregon,CF,"6’8""",matched,freshman,team,Oregon,18.5,3.12986,0.315173,2.81469
+67,2018,2019,Brandon Johns,Michigan,PF,"6’9""",matched,freshman,team,Michigan,7.8,1.49716,-1.69196,3.18912
+68,2018,2019,Luther Muhammad,Ohio State,SG,"6’3""",matched,freshman,team,Ohio St.,64.4,1.68382,-0.0813419,1.76516
+69,2018,2019,Keyontae Johnson,Florida,SF,"6'5""",matched,freshman,team,Florida,58.8,6.47866,2.09324,4.38542
+69,2018,2019,Jairus Hamilton,Boston College,CF,"6’7""",matched,freshman,team,Boston College,49.5,-3.22834,-2.6335,-0.594849
+71,2018,2019,Devonaire Doutrive,Arizona,SG,"6’4""",matched,freshman,team,Arizona,22.1,4.03271,1.49988,2.53283
+72,2018,2019,Landers Nolley,Virginia Tech,SF,"6’6""",matched_offyear,freshman,team,Virginia Tech,73.8,-0.30317,-0.498167,0.194997
+73,2018,2019,Matt Bradley,California,SG,"6’4""",matched,freshman,team,California,70.8,0.258659,1.2592,-1.00054
+74,2018,2019,Ignas Brazdeikis,Michigan,CF,"6’8""",matched,freshman,team,Michigan,74.1,6.11654,3.37694,2.73959
+75,2018,2019,Jaedon LeDee,Ohio State,SF,"6’7""",matched,freshman,team,Ohio St.,12.2,-0.752176,-1.64762,0.89544
+76,2018,2019,Lugentz Dort,Arizona State,SG,"6’4""",matched,freshman,team_lastname,Arizona St.,77.8,2.59491,1.73007,0.864837
+77,2018,2019,Noah Locke,Florida,CG,"6’2""",matched,freshman,team,Florida,62.7,3.56955,3.68423,-0.114676
+77,2018,2019,Foster Loyer,Michigan State,PG,"5’11""",matched,freshman,team,Michigan St.,13.3,-1.91697,-0.349014,-1.56795
+79,2018,2019,A.J. Green,Northern Iowa,PG,"6’2""",matched,freshman,team_lastname,Northern Iowa,75.7,-1.95361,-0.384824,-1.56878
+80,2018,2019,Tyler Harris,Memphis,PG,"5’10""",matched,freshman,team,Memphis,63.4,-0.12607,1.32448,-1.45055
+81,2018,2019,Filip Petrusev,Gonzaga,C,"6’10""",matched,freshman,team,Gonzaga,24.7,4.27975,3.18621,1.09354
+82,2018,2019,J’Raan Brooks,USC,PF,"6’8""",matched,freshman,team,USC,17.1,-4.73562,-3.18352,-1.55209
+83,2018,2019,David Singleton III,UCLA,SG,"6’4""",matched,freshman,team,UCLA,41.9,2.56522,2.87325,-0.308024
+84,2018,2019,Eric Ayala,Maryland,CG,"6’3""",matched,freshman,team,Maryland,72.4,2.84038,1.75197,1.08841
+85,2018,2019,Derek Culver,West Virginia,C,"6'10""",matched,freshman,team,West Virginia,48.2,1.93316,0.187949,1.74522
+86,2018,2019,Pete Nance,Northwestern,PF,"6’8""",matched,freshman,team,Northwestern,22.9,-1.17644,-3.59386,2.41743
+86,2018,2019,Matthew Mayer,Baylor,SF,"6’7""",matched,freshman,team,Baylor,28.5,0.52823,0.583753,-0.0555236
+88,2018,2019,Jermaine Harris,Rhode Island,PF,"6’8""",matched,freshman,team,Rhode Island,42.5,-3.2926,-3.76841,0.475816
+89,2018,2019,James Akinjo,Connecticut,PG,"5’11""",matched,freshman,name_unique,Georgetown,77.0,-0.421011,0.910707,-1.33172
+90,2018,2019,Miller Kopp,Northwestern,SF,"6’6""",matched,freshman,team,Northwestern,40.5,-1.02828,-3.08921,2.06093
+91,2018,2019,A.J. Lawson,South Carolina,CG,"6'6""",matched,freshman,team,South Carolina,68.0,3.05409,2.15902,0.89507
+92,2018,2019,Robby Carmody,Notre Dame,SG,"6’4""",matched,freshman,team,Notre Dame,6.8,-7.48838,-6.0859,-1.40248
+92,2018,2019,Prentiss Hubb,Notre Dame,SG,"6’2""",matched,freshman,team,Notre Dame,83.9,0.0559494,-0.176068,0.232018
+92,2018,2019,Isaiah Mucius,Wake Forest,CF,"6’8""",matched,freshman,team,Wake Forest,54.2,-2.5788,-1.70742,-0.871379
+95,2018,2019,Bryce Hamilton,UNLV,SG,"6’4""",matched,freshman,team,UNLV,32.3,-2.78802,-1.38643,-1.40159
+95,2018,2019,Elias Valtonen,Arizona State,SG,"6'6""",matched,freshman,team,Arizona St.,5.6,3.59416,-1.46758,5.06174
+95,2018,2019,Jared Butler,Alabama,CG,"6’3""",matched,freshman,name_unique,Baylor,66.7,2.7614,3.27768,-0.516285
+98,2018,2019,Immanuel Bates,NC State,C,"6'9""",no_show,no_show_d1,,,,,,
+99,2018,2019,Noah Kirkwood,Harvard,SG,"6'7""",matched,freshman,team,Harvard,62.1,0.773106,-0.0732413,0.846347
+100,2018,2019,Colin Castleton,Michigan,PF,"6'10""",matched,freshman,team,Michigan,4.5,-3.41378,-5.85255,2.43877
+100,2018,2019,Gabe Brown,Michigan State,CF,"6’8""",matched,freshman,team,Michigan St.,16.2,3.18246,2.91474,0.267711
+1,2017,2018,Marvin Bagley III,Duke,PF,"6'10""",matched,freshman,team,Duke,74.8,8.6592,6.30824,2.35097
+2,2017,2018,Michael Porter Jr.,Missouri,SF,"6'8""",matched,freshman,team,Missouri,4.1,-4.93235,-3.94908,-0.983277
+3,2017,2018,DeAndre Ayton,Arizona,C,"7'0""",matched,freshman,team,Arizona,82.5,8.87378,5.44671,3.42708
+4,2017,2018,Mohamed Bamba,Texas,C,"6'11""",matched,freshman,team,Texas,64.3,9.65985,1.53164,8.12821
+5,2017,2018,Trevon Duval,Duke,PG,"6'2""",matched,freshman,team,Duke,73.8,1.99798,1.49815,0.499834
+6,2017,2018,Collin Sexton,Alabama,SG,"6'1""",matched,freshman,team,Alabama,68.6,4.63977,5.10517,-0.465404
+7,2017,2018,Wendell Carter,Duke,PF,"6'10""",matched,freshman,team,Duke,66.6,11.6436,5.02571,6.6179
+8,2017,2018,Mitchell Robinson,,C,"7'0""",no_show,pro_path,,,,,,
+9,2017,2018,Jaren Jackson,Michigan State,PF,"6'10""",matched,freshman,team,Michigan St.,54.4,12.7717,3.42232,9.34935
+10,2017,2018,Kevin Knox,Kentucky,SF,"6'8""",matched,freshman,team,Kentucky,80.7,3.72134,2.70937,1.01197
+11,2017,2018,Brandon McCoy,UNLV,C,"6'11""",matched,freshman,team,UNLV,70.6,-0.351513,-0.783826,0.432313
+12,2017,2018,"Troy Brown, Jr",Oregon,SF,"6'6""",matched,freshman,team,Oregon,74.7,3.07579,0.961802,2.11398
+13,2017,2018,Jarred Vanderbilt,Kentucky,PF,"6'8""",matched,freshman,team,Kentucky,16.0,6.305,2.62855,3.67645
+14,2017,2018,P.J. Washington,Kentucky,PF,"6'7""",matched,freshman,team_lastname,Kentucky,68.1,5.43268,2.24967,3.18301
+14,2017,2018,Gary Trent Jr.,Duke,SG,"6'4""",matched,freshman,team,Duke,83.8,6.5038,4.92325,1.58054
+16,2017,2018,Brian Bowen,Louisville,SF,"6'7""",no_show,no_show_d1,,,,,,
+17,2017,2018,Lonnie Walker,Miami (FL),SG,"6'4""",matched,freshman,team,Miami FL,68.8,4.42338,3.27508,1.1483
+18,2017,2018,Nick Richards,Kentucky,C,"6'11""",matched,freshman,team,Kentucky,36.6,5.12273,2.15558,2.96714
+19,2017,2018,Billy Preston,Kansas,PF,"6'9""",no_show,no_show_d1,,,,,,
+20,2017,2018,Kris Wilkes,UCLA,SF,"6'7""",matched,freshman,team,UCLA,72.8,2.93749,2.80353,0.133958
+20,2017,2018,Trae Young,Oklahoma,PG,"6'2""",matched,freshman,team,Oklahoma,87.5,9.94576,9.52346,0.422297
+22,2017,2018,Jaylen Hands,UCLA,PG,"6'1""",matched,freshman,team,UCLA,57.9,1.97057,1.2982,0.672373
+23,2017,2018,Quade Green,Kentucky,PG,"6'0""",matched,freshman,team,Kentucky,58.5,1.73206,2.96303,-1.23097
+24,2017,2018,M.J. Walker,Florida State,SG,"6'4""",matched,freshman,team,Florida St.,46.4,0.579642,0.428037,0.151604
+25,2017,2018,Malik Williams,Louisville,PF,"6'10""",matched,freshman,team,Louisville,23.1,2.16716,1.31406,0.853105
+26,2017,2018,Nick Weatherspoon,Mississippi State,PG,"6'1""",matched,freshman,team,Mississippi St.,68.8,3.05147,2.35539,0.69608
+27,2017,2018,Jalek Felton,North Carolina,SG,"6'3""",matched,freshman,team,North Carolina,14.3,-1.14117,-0.781674,-0.359492
+28,2017,2018,John Petty,Alabama,SG,"6'5""",matched,freshman,team,Alabama,71.3,1.30871,1.41357,-0.104863
+29,2017,2018,Paul Scruggs,Xavier,PG,"6'3""",matched,freshman,team,Xavier,40.4,1.99566,0.150392,1.84527
+30,2017,2018,Shai Gilgeous-Alexander,Kentucky,PG,"6'4""",matched,freshman,team,Kentucky,84.0,7.76783,4.94352,2.82431
+31,2017,2018,Lindell Wigginton,Iowa State,SG,"6'1""",matched,freshman,team,Iowa St.,81.8,1.59878,1.86682,-0.268043
+31,2017,2018,Ethan Thompson,Oregon State,SG,"6'4""",matched,freshman,team,Oregon St.,79.2,1.0437,1.0226,0.0211028
+33,2017,2018,Nickell Alexander-Walker,Virginia Tech,SG,"6'5""",matched,freshman,team_lastname,Virginia Tech,62.9,4.37119,2.10543,2.26576
+34,2017,2018,Chaundee Brown,Wake Forest,SG,"6'5""",matched,freshman,team,Wake Forest,50.6,-0.437104,0.302731,-0.739836
+35,2017,2018,Brandon Randolph,Arizona,SG,"6'6""",matched,freshman,team,Arizona,25.4,-1.16822,-0.550064,-0.618154
+36,2017,2018,Daniel Gafford,Arkansas,C,"6'10""",matched,freshman,team,Arkansas,55.8,7.67821,2.59718,5.08103
+36,2017,2018,Charles O'Bannon Jr.,USC,SF,"6'6""",matched,freshman,team,USC,4.9,-4.69263,-4.40598,-0.286655
+38,2017,2018,Tremont Waters,LSU,PG,"5'11""",matched,freshman,team,LSU,82.2,5.26058,5.01229,0.248295
+39,2017,2018,Makai Ashton-Langford,Providence,PG,"6'2""",matched,freshman,team,Providence,28.5,-2.49754,-4.25985,1.76231
+40,2017,2018,Jeremiah Tilmon,Missouri,C,"6'10""",matched,freshman,team,Missouri,48.1,-0.786036,-2.84499,2.05896
+41,2017,2018,Kezie Okpala,Stanford,SF,"6'7""",matched,freshman,team,Stanford,46.5,-0.0391885,-1.88603,1.84684
+42,2017,2018,Emmanuel Akot,Arizona,SF,"6'8""",matched,freshman,team,Arizona,22.6,-0.393828,-0.419796,0.0259686
+43,2017,2018,D.J. Harvey,Notre Dame,SF,"6'7""",matched,freshman,team,Notre Dame,23.0,-0.162309,-0.526655,0.364346
+44,2017,2018,Cody Riley,UCLA,PF,"6'7""",matched_offyear,freshman,team,UCLA,39.3,-2.27815,-2.79385,0.515692
+45,2017,2018,Jermaine Samuels,Villanova,SF,"6'6""",matched,freshman,team,Villanova,9.5,-2.22224,-3.18446,0.96222
+46,2017,2018,Hamidou Diallo *,Kentucky,SG,"6'5""",matched,freshman,team,Kentucky,61.8,2.72476,1.42751,1.29726
+47,2017,2018,Matt Coleman,Texas,PG,"6'2""",matched,freshman,team,Texas,82.1,2.82981,1.48078,1.34903
+48,2017,2018,Chuma Okeke,Auburn,PF,"6'7""",matched,freshman,team,Auburn,54.0,6.76308,3.50824,3.25485
+49,2017,2018,Rayshaun Hammonds,Georgia,SF,"6'8""",matched,freshman,team,Georgia,59.5,3.02187,0.625725,2.39614
+50,2017,2018,Daejon Davis,Stanford,SG,"6'3""",matched,freshman,team,Stanford,71.8,1.80065,-0.128923,1.92957
+51,2017,2018,Jericho Sims,Texas,C,"6'8""",matched,freshman,team,Texas,44.5,1.43782,-1.07897,2.51679
+52,2017,2018,Jordan Goodwin,Saint Louis,SG,"6'3""",matched,freshman,team,Saint Louis,65.0,5.24587,1.78713,3.45874
+53,2017,2018,Jontay Porter,Missouri,PF,"6'10""",matched,freshman,team,Missouri,60.8,9.57339,2.89534,6.67805
+54,2017,2018,Marcus Garrett,Kansas,PG,"6'5""",matched,freshman,team,Kansas,47.9,4.87802,1.91555,2.96247
+55,2017,2018,Kimani Lawrence,Arizona State,SF,"6'6""",matched,freshman,team,Arizona St.,14.4,0.800652,-0.989478,1.79013
+56,2017,2018,Savion Flagg,Texas A&M,SF,"6'6""",matched,freshman,team,Texas A&M,33.5,1.96145,1.28052,0.680922
+57,2017,2018,Naji Marshall,Xavier,SF,"6'5""",matched,freshman,team,Xavier,54.0,5.65857,3.09734,2.56123
+58,2017,2018,Davion Mitchell,Auburn,PG,"6'1""",matched,freshman,team,Auburn,42.8,-0.629139,-0.26781,-0.361328
+59,2017,2018,Jordan Tucker,Duke,SF,"6'7""",matched,freshman,team,Duke,0.9,-8.7628,-5.42112,-3.34168
+60,2017,2018,Ira Lee,Arizona,PF,"6'7""",matched,freshman,team,Arizona,19.4,1.35257,-0.938921,2.29149
+61,2017,2018,Isaiah Washington,Minnesota,PG,"6'0""",matched,freshman,team,Minnesota,49.5,-2.30034,-0.5886,-1.71174
+62,2017,2018,Josh Anderson,Western Kentucky,SF,"6'4""",matched,freshman,team,Western Kentucky,26.3,3.16128,1.71727,1.44401
+63,2017,2018,Ikey Obiagu,Florida State,C,"6'11""",matched,freshman,team_lastname,Florida St.,25.6,7.25544,-3.81704,11.0725
+64,2017,2018,Jalen Hill,UCLA,C,"6'7""",matched_offyear,freshman,team,UCLA,50.0,3.23191,1.09065,2.14126
+65,2017,2018,Chris Lykes,Miami (FL),PG,"5'6""",matched,freshman,team,Miami FL,53.5,0.830972,2.02676,-1.19579
+66,2017,2018,Jaylen Nowell,Washington,SG,"6'4""",matched,freshman,team,Washington,80.4,0.782284,1.10373,-0.321448
+67,2017,2018,Nojel Eastern,Purdue,SG,"6'5""",matched,freshman,team,Purdue,31.4,2.61977,0.12841,2.49136
+68,2017,2018,Nathan Reuvers,Wisconsin,PF,"6'10""",matched,freshman,team_lastname,Wisconsin,35.2,-1.57321,-3.27188,1.69867
+69,2017,2018,Alex O'Connell,Duke,SG,"6'6""",matched,freshman,team,Duke,25.4,4.98364,3.52864,1.455
+70,2017,2018,Bruno Fernando,Maryland,C,"610""",matched,freshman,team,Maryland,53.9,3.42479,0.0486001,3.37619
+71,2017,2018,Darius Perry,Louisville,PG,"6'2""",matched,freshman,team,Louisville,35.2,0.135907,0.0421902,0.0937163
+72,2017,2018,Jemarl Baker,Kentucky,SG,"6'2""",matched_offyear,freshman,team,Kentucky,17.0,0.75378,0.494612,0.259168
+73,2017,2018,Jordan Nwora,Louisville,PF,"6'7""",matched,freshman,team,Louisville,23.0,2.97964,2.45249,0.527152
+74,2017,2018,Dhamir Cosby-Roundtree,Villanova,C,"6'8""",matched,freshman,team,Villanova,28.0,5.44066,3.13995,2.30071
+75,2017,2018,D'shawn Schwartz,Colorado,SF,"6'5""",matched,freshman,team,Colorado,32.2,-1.45447,-0.91267,-0.541799
+76,2017,2018,Mitchell Ballock,Creighton,SG,"6'4""",matched,freshman,team_lastname,Creighton,53.3,3.5211,1.70571,1.81539
+77,2017,2018,Sidney Wilson,St. John's,SF,"6'6""",matched_offyear,freshman,name_unique,Connecticut,36.8,-3.13061,-3.57814,0.447528
+78,2017,2018,Jase Febres,Texas,SG,"6'5""",matched,freshman,team,Texas,34.6,2.20355,0.917769,1.28578
+79,2017,2018,Derek Culver,West Virginia,PF,"6'10""",matched_offyear,freshman,team,West Virginia,48.2,1.93316,0.187949,1.74522
+79,2017,2018,Myles Cale,Seton Hall,SG,"6'3""",matched,freshman,team,Seton Hall,42.6,1.89308,0.814442,1.07864
+81,2017,2018,Wabissa Bede,Virginia Tech,PG,"6'1""",matched,freshman,team,Virginia Tech,17.5,2.55399,1.53258,1.02141
+82,2017,2018,Kellan Grady,Davidson,PG,"6'3""",matched,freshman,team,Davidson,87.1,3.61452,4.7797,-1.16519
+83,2017,2018,Kaleb Wesson,Ohio State,C,"6'8""",matched,freshman,team,Ohio St.,49.6,7.75109,5.35609,2.39499
+83,2017,2018,Xavier Tillman,Michigan State,PF,"6'8""",matched,freshman,team,Michigan St.,21.7,8.51172,2.91437,5.59735
+85,2017,2018,Branden Carlson,Utah,C,"6'10""",no_show,no_show_d1,,,,,,
+86,2017,2018,Khalil Garland,Arkansas,SF,"6'6""",no_show,no_show_d1,,,,,,
+87,2017,2018,Justin Smith,Indiana,SF,"6'6""",matched,freshman,team,Indiana,36.9,-1.67295,-0.836645,-0.836304
+88,2017,2018,JaMarko Pickett,Mississippi,PF,"6'7""",no_show,no_show_d1,,,,,,
+89,2017,2018,Darryl Morsell,Maryland,SG,"6'3""",matched,freshman,team,Maryland,71.5,1.07378,-0.283896,1.35768
+90,2017,2018,Mark Smith,Illinois,SG,"6'5""",matched,freshman,team,Illinois,45.3,-2.08241,-1.33289,-0.749514
+91,2017,2018,Jacob Epperson,Creighton,C,"6'11""",matched,freshman,team,Creighton,11.6,3.00744,-0.410257,3.4177
+92,2017,2018,DeAundre Ballard,Florida,SG,"6'6""",matched,freshman,team_lastname,Florida,22.2,-3.13108,-2.39078,-0.740302
+93,2017,2018,Alex Reese,Alabama,PF,"6'9""",matched,freshman,team,Alabama,25.7,1.22453,0.0572518,1.16728
+93,2017,2018,Luke Garza,Iowa,C,"6'11""",matched,freshman,team_lastname,Iowa,53.8,5.44885,5.22869,0.220154
+93,2017,2018,Terrance Lewis,Iowa State,SF,"6'6""",matched,freshman,team_lastname,Iowa St.,23.8,-1.75966,-1.07609,-0.683574
+96,2017,2018,Ty-Shon Alexander,Creighton,SG,"6'3""",matched,freshman,team,Creighton,43.7,0.937444,0.463965,0.473479
+97,2017,2018,Isaiah Stokes,Florida,C,"6'8""",matched_offyear,freshman,team,Florida,12.7,-2.91719,-3.98765,1.07046
+98,2017,2018,Oscar da Silva,Stanford,PF,"6'10""",matched,freshman,team,Stanford,59.9,4.63618,1.14084,3.49534
+99,2017,2018,Hameir Wright,Washington,SF,"6'7""",matched,freshman,team,Washington,35.7,1.70544,-3.08512,4.79057
+99,2017,2018,Jordan Poole,Michigan,SG,"6'4""",matched,freshman,team,Michigan,28.9,4.46647,2.32156,2.14491

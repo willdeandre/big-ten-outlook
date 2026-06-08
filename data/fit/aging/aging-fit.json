@@ -1,0 +1,20 @@
+{
+  "form": "alpha[class_this] + beta * bpm_this",
+  "beta": 0.7706,
+  "alpha": {
+    "Fr": 0.8332,
+    "So": 0.477,
+    "Jr": 0.4132
+  },
+  "n": 10601,
+  "bpm_clip": [
+    -15.0,
+    20.0
+  ],
+  "oos_rmse": {
+    "flat": 2.8785,
+    "aging": 2.6378
+  },
+  "note": "fit on same-school consecutive D1 seasons, both >=10% min; Sr/unknown class fall back to Jr->Sr alpha",
+  "source": "data/recruiting/outcomes/torvik_*.csv (2018-2026)"
+}

@@ -1,0 +1,22 @@
+{
+  "model": "loglinear",
+  "form": "a + b * ln(rank)",
+  "a": 8.2362,
+  "b": -1.6959,
+  "n": 840,
+  "r2_pointwise": 0.14,
+  "r2_conditional_mean": 0.5996,
+  "bpm_clip": [
+    -15.0,
+    20.0
+  ],
+  "unranked_rank": 400,
+  "exponential_alt": {
+    "form": "floor + (ceil - floor) * exp(-(rank - 1) / decay)",
+    "floor": 0.7206,
+    "ceil": 6.8971,
+    "decay": 21.5544,
+    "r2_conditional_mean": 0.6087
+  },
+  "source": "data/recruiting/recruit-outcomes.csv (RSCI top-100, classes 2017-2025, no-shows excluded)"
+}

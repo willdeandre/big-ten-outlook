@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
+  --background: #e84a27; /* Illinois orange — backmost background everywhere */
   --foreground: #171717;
 }
 
@@ -14,9 +14,13 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
+    --background: #e84a27; /* Illinois orange — backmost background everywhere */
     --foreground: #ededed;
   }
+}
+
+html {
+  background: var(--background);
 }
 
 body {

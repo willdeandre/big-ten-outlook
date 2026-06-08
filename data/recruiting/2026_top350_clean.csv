@@ -1,0 +1,367 @@
+Rank,Player,Position,Height,Weight,School,City,State,Rating,Pos_Rank,State_Rank
+1,Tyran Stokes,SF,6-7,230,Rainier Beach,Seattle,WA,1.0000,1,1
+2,Caleb Holt,SG,6-5,200,Prolific Prep,Fort Lauderdale,FL,0.9994,1,1
+3,Jordan Smith Jr.,CG,6-2,200,Paul VI Catholic,Fairfax,VA,0.9993,1,1
+4,Cameron Williams,PF,6-11,200,St. Mary's,Phoenix,AZ,0.9987,1,1
+5,Bruce Branch III,SF,6-7,190,Prolific Prep,Fort Lauderdale,FL,0.9984,2,2
+6,Jason Crowe Jr.,CG,6-3,170,Inglewood,Inglewood,CA,0.9976,2,1
+7,Christian Collins,PF,6-8,200,St. John Bosco,Bellflower,CA,0.9975,2,2
+8,Anthony Thompson,SF,6-8,205,Western Reserve Academy,Hudson,OH,0.9972,3,1
+9,Baba Oladotun,SF,6-10,195,James Hubert Blake,Silver Spring,MD,0.9967,4,1
+10,Brandon Mc,SG,6-5,190,Coy Jr.Sierra Canyon,Chatsworth,CA,0.9967,2,3
+11,Dylan Mingo,CG,6-5,190,Long Island Lutheran,Glen Head,NY,0.9966,3,1
+12,Deron Rippey Jr.,PG,6-2,175,Blair Academy,Blairstown,NJ,0.9959,1,1
+13,Abdou Toure,SF,6-5,200,Notre Dame,West Haven,CT,0.9957,5,1
+14,Obinna Ekezie Jr.,C,7-0,220,Southeastern Prep,Orlando,FL,0.9955,1,3
+15,Caleb Gaskins,PF,6-8,219,Miami Columbus,Miami,FL,0.9954,3,4
+16,JJ Andrews,SF,6-6,220,Little Rock Christian Academy,Little Rock,AR,0.9948,6,1
+17,Quentin Coleman,SG,6-4,180,The Principia School,St. Louis,MO,0.9944,3,1
+18,Miles Sadler,PG,5-10,165,Bella Vista Prep,Scottsdale,AZ,0.9938,2,2
+19,Adonis Ratliff,PF,6-11,215,Archbishop Stepinac,White Plains,NY,0.9928,4,2
+20,Toni Bryant,PF,6-9,215,Southeastern Prep,Orlando,FL,0.9928,5,5
+21,Taylen Kinney,PG,6-1,185,Overtime Elite,Atlanta,GA,0.9927,3,1
+22,Bryson Howard,SG,6-4,188,Frisco Heritage,Frisco,TX,0.9926,4,1
+23,Austin Goosby,CG,6-5,186,Dynamic Prep,Dallas,TX,0.9920,4,2
+24,Jaxon Richardson,SF,6-5,205,Southeastern Prep,Orlando,FL,0.9914,7,6
+25,Maximo Adams,SF,6-7,205,Sierra Canyon,Chatsworth,CA,0.9913,8,4
+26,Colben Landrew,SF,6-6,235,Wheeler,Marietta,GA,0.9912,9,2
+27,Arafan Diane,C,7-1,290,Iowa United Prep,Norwalk,IA,0.9911,2,1
+28,Qayden Samuels,SF,6-5,210,Bishop McNamara,District Heights,MD,0.9904,10,2
+29,Da'Kari Spear,SG,6-5,190,Dynamic Prep,Dallas,TX,0.9902,5,3
+30,Darius Ratliff,C,6-11,210,Archbishop Stepinac,White Plains,NY,0.9900,3,3
+31,Jasiah Jervis,SG,6-4,190,Archbishop Stepinac,White Plains,NY,0.9893,6,4
+32,Quinn Costello,PF,6-10,195,The Newman School,Boston,MA,0.9885,6,1
+33,Tajh Ariza,SF,6-9,200,Link Academy,Branson,MO,0.9885,11,2
+34,Latrell Allmond,PF,6-8,225,Petersburg,Richmond,VA,0.9881,7,2
+35,Elijah Williams,SF,6-6,200,TMI Episcopal,San Antonio,TX,0.9872,12,4
+36,Anthony Felesi,SF,6-5,205,Utah Prep,Hurricane,UT,0.9868,13,1
+37,Chase Foster,PF,6-8,210,IMG Academy,Bradenton,FL,0.9865,8,7
+38,Ethan Taylor,C,7-0,244,Link Academy,Branson,MO,0.9863,4,3
+39,Junior County,SG,6-4,180,Wasatch Academy,Mount Pleasant,UT,0.9852,7,2
+40,Marcis Ponder,C,6-11,328,Gillion Basketball Academy,Springfield,VA,0.9849,5,3
+41,Cameron Holmes,SF,6-6,205,Millennium,Goodyear,AZ,0.9847,14,3
+42,Lincoln Cosby,SF,6-8,195,Montverde Academy,Montverde,FL,0.9846,15,8
+43,Kaden House,CG,6-3,173,Compass Prep,Chandler,AZ,0.9844,5,4
+44,Bo Ogden,SF,6-5,195,Austin Westlake,Austin,TX,0.9844,16,5
+45,Luke Ertel,PG,6-1,170,Mt. Vernon,Fortville,IN,0.9843,4,1
+46,Ikenna Alozie,CG,6-2,185,Dream City Christian,Glendale,AZ,0.9843,6,5
+47,Lucas Morillo,SG,6-7,180,The Newman School,Boston,MA,0.9838,8,2
+48,Tarris Bouie,SF,6-6,170,SPIRE Academy,Geneva,OH,0.9827,17,2
+49,Boyuan Zhang,SF,6-8,205,Veritas Academy,Garden Grove,CA,0.9824,18,5
+50,Carlos Medlock Jr.,PG,5-11,165,Link Academy,Branson,MO,0.9823,5,4
+51,Christopher Washington Jr.,SF,6-9,195,Providence Christian Academy,Murfreesboro,TN,0.9821,19,1
+52,Quincy Wadley,SG,6-4,185,Compass Prep,Chandler,AZ,0.9816,9,6
+53,Luca Foster,SF,6-5,185,Link Academy,Branson,MO,0.9815,20,5
+54,Miikka Muurinen,PF,6-10,205,KK Partizan,Serbia,SERB,0.9800,9,1
+55,Sayon Keita,C,6-11,215,Spain,Spain,SPAI,0.9800,6,1
+56,Joaquim Boumtje Boumtje,C,7-0,230,FC Barcelona (Basketball),Spain,SPAI,0.9800,7,2
+57,Joe Philon,PF,6-8,180,Montverde Academy,Montverde,FL,0.9790,10,9
+58,Sammy Jackson,SF,6-7,205,Roman Catholic,Philadelphia,PA,0.9786,21,1
+59,Alex Constanza,SF,6-8,205,SPIRE Academy,Geneva,OH,0.9783,22,3
+60,Adam Oumiddoch,SG,6-5,180,Overtime Elite,Atlanta,GA,0.9780,10,3
+61,Vaughn Karvala,SF,6-6,180,Bella Vista Prep,Scottsdale,AZ,0.9780,23,7
+62,Jacob Webber,SF,6-6,175,La Lumiere School,Kearney,NE,0.9775,24,1
+63,Davion Adkins,C,6-9,205,Prolific Prep,Dallas,TX,0.9775,8,6
+64,Amadou Seini,C,7-1,230,Bella Vista Prep,Scottsdale,AZ,0.9775,9,8
+65,Tristan Reed,C,6-9,230,Link Academy,Branson,MO,0.9774,10,6
+66,Darius Bivins,PG,5-11,160,Bishop O'Connell,Alexandria,VA,0.9769,6,4
+67,Sinan Huan,C,7-0,225,Georgetown Preparatory,Rockville,MD,0.9762,11,3
+68,Josh Irving,C,6-10,200,Pasadena,Pasadena,CA,0.9758,12,6
+69,Aziz Olajuwon,SF,6-7,210,IMG Academy,Bradenton,FL,0.9757,25,10
+70,Ralph Scott,SF,6-8,190,IMG Academy,Bradenton,FL,0.9754,26,11
+71,Aiden Derkack,SG,6-6,180,SPIRE Academy,Geneva,OH,0.9753,11,4
+72,Ethan Mgbako,SF,6-6,215,Oak Hill Academy,Mouth Of Wilson,VA,0.9750,27,5
+73,Kayden Allen,SF,6-5,205,Long Island Lutheran,Zephyrhills,FL,0.9748,28,12
+74,Trevor Manhertz,SF,6-8,185,Christ School,Cary,NC,0.9746,29,1
+75,Jonathan Sanderson,PG,6-2,170,La Lumiere School,La Porte,IN,0.9745,7,2
+76,Marcus Johnson,PG,6-2,180,Garfield Heights,Cleveland,OH,0.9742,8,5
+77,Theo Edema,C,6-11,235,Cushing Academy,Ashburnham,MA,0.9734,13,3
+78,Katrelle Harmon,CG,6-3,188,Wasatch Academy,Mount Pleasant,UT,0.9734,7,3
+79,Anthony Brown,PG,6-1,160,Archbishop Carroll,Washington,DC,0.9733,9,1
+80,Dean Rueckert,SF,6-8,179,Timpview,Provo,UT,0.9728,30,4
+81,Gavin Placide,PF,6-9,220,Faith Family Academy of Oak Cliff,Dallas,TX,0.9722,11,7
+82,Gage Mayfield,PF,6-7,200,Hale County,Moundville,AL,0.9715,12,1
+83,Josiah Johnson,PG,6-3,185,Mayfair,Lakewood,CA,0.9713,10,7
+84,Martay Barnes,CG,6-2,170,The Academy of Central Florida,Orlando,FL,0.9713,8,13
+85,Colin Rice,SF,6-7,180,Waukee Northwest,Waukee,IA,0.9709,31,2
+86,Jayden Hodge,SF,6-6,190,Montverde Academy,Montverde,FL,0.9706,32,14
+87,Julius Avent,PF,6-7,220,Bergen Catholic,Oradell,NJ,0.9696,13,2
+88,Alex Egbuonu,SF,6-6,220,Lawrence Academy,Groton,MA,0.9692,33,4
+89,Dhani Miller,SG,6-2,185,Montverde Academy,Montverde,FL,0.9687,12,15
+90,Joseph Hartman,SG,6-6,193,The Rock School,Gainesville,FL,0.9687,13,16
+91,Willie Burnett III,CG,6-4,175,Gillion Basketball Academy,Springfield,VA,0.9680,9,6
+92,Jalen Montonati,SF,6-7,175,Owasso,Owasso,OK,0.9679,34,1
+93,Cole Cloer,SF,6-7,190,IMG Academy,Bradenton,FL,0.9674,35,17
+94,Kalek House,SG,6-3,180,Compass Prep,Chandler,AZ,0.9668,14,9
+95,Kevin Thomas,SF,6-6,195,Sagemont Prep,Fort Lauderdale,FL,0.9668,36,18
+96,Dorian Rinaldo-Komlan,C,6-10,215,SPIRE Academy,Geneva,OH,0.9664,14,6
+97,Gallagher Placide,PF,6-8,205,Faith Family Academy of Oak Cliff,Dallas,TX,0.9662,14,8
+98,Fred Smith Jr.,PF,6-6,210,Briarcrest Christian,Memphis,TN,0.9653,15,2
+99,Cody Peck,C,6-10,205,Davidson Day,Davidson,NC,0.9644,15,2
+100,Trent Perry,SF,6-5,190,Link Academy,Branson,MO,0.9638,37,7
+101,Felipe Quinones,CG,6-4,180,Miami Columbus,Miami,FL,0.9626,10,19
+102,Jackson Sheffield,C,6-9,240,Hoover,Hoover,AL,0.9612,16,2
+103,Jaidyn Coon,SF,6-6,180,Storm Lake,Storm Lake,IA,0.9580,38,3
+104,Zavier Zens,PF,6-7,215,Wisconsin Lutheran,Milwaukee,WI,0.9527,16,1
+105,Rider Portela,SF,6-6,175,Sunnyslope,Phoenix,AZ,0.9526,39,10
+106,Nolen Anderson,SF,6-6,180,Wayzata,Eden Prairie,MN,0.9523,40,1
+107,Collin Ross,PF,6-9,200,SPIRE Academy,Geneva,OH,0.9519,17,7
+108,Drew Anderson,PF,6-9,215,Santa Margarita Catholic,Rancho Santa Margarita,CA,0.9511,18,8
+109,Dink Pate,SG,6-8,210,G League,New York,NY,0.9500,15,5
+110,Bryson Warren,CG,6-3,191,G League,New York,NY,0.9500,11,6
+111,Prince-Alexander Moody,CG,6-4,180,Bishop McNamara,District Heights,MD,0.9486,12,4
+112,Sam Funches,C,6-10,215,Germantown,Madison,MS,0.9483,17,1
+113,Brandon Bass Jr.,SG,6-4,185,Windermere Prep,Windermere,FL,0.9467,16,20
+114,Jaen Chatman,PG,6-1,190,Blair Academy,Blairstown,NJ,0.9460,11,3
+115,Ethan Harris,PF,6-9,200,Camas,Camas,WA,0.9456,19,2
+116,Isaiah Rogers,CG,6-2,165,Corona Centennial,Corona,CA,0.9455,13,9
+117,Maxime Meyer,C,7-1,215,IMG Academy,Bradenton,FL,0.9452,18,21
+118,Harris Reynolds,SG,6-4,170,St. Pius X Catholic HS,Atlanta,GA,0.9446,17,4
+119,Christian Gibson,SF,6-5,190,North Shore,Houston,TX,0.9446,41,9
+120,Jacob Lanier,SG,6-5,180,Parkview Magnet,Little Rock,AR,0.9442,18,2
+121,Moustapha Diop,C,6-10,215,Overtime Elite,Atlanta,GA,0.9432,19,5
+122,Joe Sterling,CG,6-4,180,Harvard Westlake,Studio City,CA,0.9431,14,10
+123,Luke Barnett,SG,6-4,180,Mater Dei,Santa Ana,CA,0.9425,19,11
+124,Herly Brutus,SF,6-5,180,The Villages Charter,The Villages,FL,0.9422,42,22
+125,Jalyn Collingwood,SF,6-5,190,Sidwell Friends School,Washington,DC,0.9420,43,2
+126,Christian Wiggins,SG,6-4,180,Wayzata,Minneapolis,MN,0.9419,20,2
+127,Jackson Kiss,C,6-8,230,Utah Prep,Hurricane,UT,0.9419,20,5
+128,JRob Croy,CG,6-5,190,Polytechnic,Riverside,CA,0.9413,15,12
+129,Collin Paul,SF,6-7,225,Calvary Christian Academy,West Palm Beach,FL,0.9407,44,23
+130,Yabi Aklog,C,6-10,230,Eastside Catholic,Sammamish,WA,0.9404,21,3
+131,Trey Beamer,PG,6-1,160,IMG Academy,Bradenton,FL,0.9400,12,24
+132,Eli Sancomb,CG,6-5,190,Central Catholic,Wheeling,WV,0.9398,16,1
+133,Jaroslavs Pihtovs,C,6-9,215,Archbishop Riordan,San Francisco,CA,0.9398,22,13
+134,Shane Pendergrass,PF,6-8,210,Hargrave Military Academy,Chatham,VA,0.9397,20,7
+135,Adama Tambedou,PF,6-7,230,Putnam Science Academy,Putnam,CT,0.9392,21,2
+136,Preston Wade,PF,6-9,205,The Academy of Central Florida,Orlando,FL,0.9391,22,25
+137,Aidan Chronister,SF,6-7,180,The New School,Fayetteville,AR,0.9389,45,3
+138,Mason Williams,PG,6-2,185,Tennessee Collegiate Academy,Millington,TN,0.9388,13,3
+139,Trevon Carter-Givens,C,6-11,190,SoCal Academy,Castaic,CA,0.9386,23,14
+140,Asher Elson,PF,6-10,180,Overtime Elite,Atlanta,GA,0.9383,23,6
+141,Elias Obenyah,CG,6-4,195,Salesian,Richmond,CA,0.9383,17,15
+142,Aliou Dioum,C,6-10,200,Bella Vista Prep,Scottsdale,AZ,0.9376,24,11
+143,Favour Ibe,C,7-1,235,Mt. Zion Prep,Lanham,MD,0.9372,25,5
+144,Cam Lomax,CG,6-0,165,Frisco Heritage,Frisco,TX,0.9362,18,10
+145,Dreylan Creasy,SF,6-7,185,Blue Ridge School,Dyke,VA,0.9357,46,8
+146,Will Stevens,C,6-10,200,Davidson Day,Davidson,NC,0.9337,26,3
+147,Justin Caldwell,PF,6-9,235,Berean Baptist Academy,Fayetteville,NC,0.9334,24,4
+148,Symon Ghai,C,7-3,210,The Academy of Central Florida,Orlando,FL,0.9323,27,26
+149,Noah Smith,PF,6-8,200,Plainfield,Plainfield,IN,0.9321,25,3
+150,Jasen Lopez,PG,5-11,180,Chaminade-Madonna,Miami,FL,0.9313,14,27
+151,Kendre Harrison,C,6-7,243,Reidsville,Reidsville,NC,0.9304,28,5
+152,Gan-Erdene Solongo,C,7-0,230,La Lumiere School,La Porte,IN,0.9294,29,4
+153,Chadrack Mpoyi,C,6-10,240,Crean Lutheran,Irvine,CA,0.9285,30,16
+154,Dionte Neal,PG,5-9,150,Reidsville,Reidsville,NC,0.9280,15,6
+155,Nicolas Mitrovic,C,6-10,200,"Cambridge Arts, Technology and Science",Braintree,MA,0.9273,31,5
+156,Maper Maker,C,7-0,215,AUNZ Prep,Australia,AUST,0.9265,32,1
+157,Landyn Colyer,SG,6-6,180,IMG Academy,Bradenton,FL,0.9264,21,28
+158,Mading Kuany,SF,6-8,190,Iowa United Prep,Norwalk,IA,0.9241,47,4
+159,Marcus Gillespie,SG,6-4,180,Overtime Elite,Atlanta,GA,0.9233,22,7
+160,Jaylen Alexander,PG,6-2,175,Oxford,Oxford,AL,0.9229,16,3
+161,Torrey Brooks Jr.,PG,6-1,165,Skyline Prep,Phoenix,AZ,0.9225,17,12
+162,Javonte Floyd,C,6-9,220,Cedar Grove,Ellenwood,GA,0.9209,33,8
+163,Jack Kayil,CG,6-5,185,ALBA Berlin,Germany,GERM,0.9200,19,1
+164,Mark Morano Mahmutovic,SF,6-7,,Slovenia,Slovenia,SLOV,0.9200,48,1
+165,Mason Fuentes,PG,6-2,160,Riviera Preparatory School,Miami,FL,0.9188,18,29
+166,Julius Price,SG,6-2,190,St. Joseph,Santa Maria,CA,0.9165,23,17
+167,Manny Green,PF,6-6,205,Cedar Grove,Ellenwood,GA,0.9164,26,9
+168,Jahda Swann,SG,6-4,180,The St. James,Springfield,VA,0.9160,24,9
+169,Jermal Jones,SG,6-3,180,IMG Academy,Bradenton,FL,0.9157,25,30
+170,Marcus Vaughns,SF,6-8,215,NBA Global Academy,Australia,AUST,0.9150,49,2
+171,SJ Madison,SF,6-5,185,Redondo Union,Redondo Beach,CA,0.9139,50,18
+172,Trey Pearson,PG,6-2,170,Pope John Paul II,Hendersonville,TN,0.9137,19,4
+173,Darien Moore,CG,6-2,170,Brewster Academy,Wolfeboro,NH,0.9132,20,1
+174,Jason Singleton,CG,6-4,175,Columbus Academy,Columbus,OH,0.9130,21,8
+175,Kamai Samuels,PG,6-2,180,Putnam Science Academy,Putnam,CT,0.9129,20,3
+176,Ryan Moesch,PG,6-0,170,Cushing Academy,Ashburnham,MA,0.9125,21,6
+177,Tyshawn Duncan,C,6-8,215,Alexandria,Alexandria,LA,0.9125,34,1
+178,Daniel Patton,PF,6-7,205,Cy Falls,Houston,TX,0.9120,27,11
+179,Steven Reynolds,SG,6-5,170,Arlington Martin,Dallas,TX,0.9117,26,12
+180,Keriawn Berry,SF,6-5,200,Avon,Avon,IN,0.9116,51,5
+181,Jermel Thomas,PG,6-2,170,Our Saviour Lutheran School,Bronx,NY,0.9112,22,7
+182,Yohance Connor,CG,6-2,170,Combine Academy,Charlotte,NC,0.9111,22,7
+183,Kaiden Bailey,CG,6-2,180,Santa Margarita Catholic,Irvine,CA,0.9110,23,19
+184,Parker Robinson,SG,6-4,200,Overtime Elite,Atlanta,GA,0.9109,27,10
+185,Malachi Brown,SF,6-5,185,Knoxville Catholic,Knoxville,TN,0.9107,52,5
+186,Zamir Paschal,PG,6-1,180,Central Catholic,Portland,OR,0.9106,23,1
+187,Jalan Wingfield,PF,6-8,225,Tri-Cities,Atlanta,GA,0.9101,28,11
+188,Alex Smith,PF,6-9,195,Prolific Prep,Fort Lauderdale,FL,0.9100,29,31
+189,Jaron Saulsberry,SF,6-6,170,Wheeler,Marietta,GA,0.9098,53,12
+190,Chidi Nwigwe,SF,6-7,195,Wasatch Academy,Mount Pleasant,UT,0.9096,54,6
+191,Cello Jackson,SF,6-4,205,Miami Columbus,Miami,FL,0.9094,55,32
+192,Yusef Gray Jr.,PG,6-3,170,West Allis Central,Milwaukee,WI,0.9092,24,2
+193,La'Trevion Fenderson,SF,6-5,205,St. John's Northwestern Academies,Racine,WI,0.9087,56,3
+194,Jordan Sigmon,PG,5-11,160,Iowa United Prep,Norwalk,IA,0.9076,25,5
+195,Jamyn Sondrup,C,6-9,225,Springville,Springville,UT,0.9074,35,7
+196,Xavier Blake,SG,6-4,170,The Phelps School,Malvern,PA,0.9074,28,2
+197,Lincoln Williams,SF,6-5,180,Kankakee,Kankakee,IL,0.9071,57,1
+198,Keonte Greybeari,CG,6-2,180,School Entrepreneurial Academy,Lewisville,TX,0.9070,24,13
+199,Kingston Whitty,PG,6-2,165,Christ School,Arden,NC,0.9068,26,8
+200,Andrew Hilman,SG,6-4,180,Archbishop Riordan,San Francisco,CA,0.9066,29,20
+201,Ethan Johnston,SG,6-6,185,The Hill School,Pottstown,PA,0.9063,30,3
+202,Kobe Edwards,PG,6-1,160,Greenfield School,Wilson,NC,0.9056,27,9
+203,Mason Magee,PG,6-0,165,Basha,Chandler,AZ,0.9050,28,13
+204,Jamison White,PF,6-7,215,East St. Louis,East St. Louis,IL,0.9048,30,2
+205,Ashton Meeks,CG,5-10,165,DeMatha Catholic,Hyattsville,MD,0.9047,25,6
+206,Ethan Brown,CG,6-4,180,Rolla Sr.,Rolla,MO,0.9045,26,8
+207,Seven Spurlock,SF,6-5,210,Dynamic Prep,Dallas,TX,0.9042,58,14
+208,Dionycius Bakare,SF,6-5,190,Bella Vista Prep,Scottsdale,AZ,0.9041,59,14
+209,Brannon Martinsen,SF,6-6,205,Sierra Canyon,Chatsworth,CA,0.9037,60,21
+210,Cedric Tomes,PG,6-0,160,East Ridge,Saint Paul,MN,0.9035,29,3
+211,Imahri Wooten,SF,6-5,180,Redemption Christian Academy,Troy,NY,0.9031,61,8
+212,Isaiah Wilks,PG,5-9,160,Millwood,Oklahoma City,OK,0.9020,30,2
+213,Caleb Williams,SG,6-5,195,Specially Fit Academy,Tampa,FL,0.9020,31,33
+214,Devin Hutcherson,SG,6-4,180,Holy Innocents Episcopal School,Atlanta,GA,0.9018,32,13
+215,Desmond Bellot,SG,6-3,170,"Cambridge Arts, Technology and Science",Braintree,MA,0.9018,33,7
+216,Sam Fleming,PF,6-7,205,Wilbraham & Monson Academy,Wilbraham,MA,0.9016,31,8
+217,Cole Edelen,PG,6-2,175,Louisville Male,Louisville,KY,0.9016,31,1
+218,Donovan Williams,CG,6-3,180,Oak Ridge,Orlando,FL,0.9015,27,34
+219,Derrick Morton-Rivera,SG,6-3,160,Father Judge,Philadelphia,PA,0.9015,34,4
+220,Jaxson Thompson,CG,6-1,165,Greenhill School,Addison,TX,0.9012,28,15
+221,Pops Dunson,PG,6-0,185,Alexander,Douglasville,GA,0.9010,32,14
+222,Jemai Lake,CG,6-2,170,Tualatin,Tualatin,OR,0.9008,29,2
+223,Rivers Knight,PF,6-8,205,La Lumiere School,La Porte,IN,0.9007,32,6
+224,Isaac Ellis,PG,6-1,165,Moravian Prep,Hickory,NC,0.9003,33,10
+225,Jaden Ghoreishi,C,6-9,215,Mt. Spokane,Mead,WA,0.9002,36,4
+226,Ryan Kreager,C,6-10,210,Faribault Senior,Faribault,MN,0.9001,37,4
+227,Brady Hennig,SG,6-6,180,Mount Si,Snoqualmie,WA,0.9000,35,5
+228,Manu Manciel,SG,6-3,180,Wasatch Academy,Mount Pleasant,UT,0.8999,36,8
+229,Zach White,SF,6-5,165,Notre Dame,Sherman Oaks,CA,0.8994,62,22
+230,Hassan Koureissi,SG,6-3,170,Archbishop Stepinac,White Plains,NY,0.8994,37,9
+231,Austin Brown,PF,6-8,210,Lufkin,Lufkin,TX,0.8992,33,16
+232,Donovan Criss,SF,6-5,175,Brennan,San Antonio,TX,0.8991,63,17
+233,Hakeem Weems,C,6-9,170,IMG Academy,Bradenton,FL,0.8990,38,35
+234,Dothan Ijadimbola,SF,6-6,180,Totino-Grace,Minneapolis,MN,0.8986,64,5
+235,Gabe Weis,SF,6-6,170,La Lumiere School,La Porte,IN,0.8983,65,7
+236,Lattimore Ford,SF,6-6,185,Combine Academy,Charlotte,NC,0.8981,66,11
+237,Jordan Skyers,CG,6-2,175,Putnam Science Academy,Putnam,CT,0.8980,30,4
+238,Ladarius Givan,C,6-8,215,Petersburg,Petersburg,VA,0.8978,39,10
+239,Jaxson Terry,SF,6-5,180,"Cambridge Arts, Technology and Science",Braintree,MA,0.8976,67,9
+240,MJ Madison,PF,6-9,215,Prolific Prep,Fort Lauderdale,FL,0.8973,34,36
+241,Landon Davis,PF,6-8,210,Waukee Northwest,Waukee,IA,0.8973,35,6
+242,Franck Belibi,SG,6-2,180,Colorado Academy,Denver,CO,0.8972,38,1
+243,Jayden Johnson,SG,6-6,180,Trinity,Louisville,KY,0.8970,39,2
+244,Jasiah Cannady,PG,6-1,170,Mt. Zion Prep,Lanham,MD,0.8964,34,7
+245,Mani Sajid,SG,6-4,160,Plymouth-Whitemarsh,Plymouth Meeting,PA,0.8963,40,5
+246,Korie Corbett,SF,6-4,170,Oak Hill Academy,Mouth Of Wilson,VA,0.8956,68,11
+247,Ashton Pierce,SG,6-3,170,North Mecklenburg,Huntersville,NC,0.8950,41,12
+248,Aaron Mc,SG,6-4,175,GeeGillion Basketball Academy,Melbourne,FL,0.8948,42,37
+249,Bradley Floyd,SG,6-5,185,Winston Salem Christian,Kings Mountain,NC,0.8946,43,13
+250,Styles Clemmons,PG,6-2,175,Overtime Elite,Atlanta,GA,0.8946,35,15
+251,Kota Suttle,CG,6-3,192,SoCal Academy,Castaic,CA,0.8944,31,23
+252,Brayden Kyman,PF,6-7,215,Santa Margarita Catholic,Rancho Santa Margarita,CA,0.8935,36,24
+253,Julian Washington,SG,6-4,170,Margaretta,Castalia,OH,0.8934,44,9
+254,Tyus Thomas,PG,5-10,180,Liberty,Henderson,NV,0.8933,36,1
+255,Josiah Sanders,PF,6-7,200,Tennessee Collegiate Academy,Millington,TN,0.8933,37,6
+256,Kuol Deng,C,6-10,210,Oak Hill Academy,Mouth Of Wilson,VA,0.8933,40,12
+257,Nasir Price,SG,6-3,155,Seven Lakes,Katy,TX,0.8930,45,18
+258,Keeper Jackson,PF,6-8,215,Tennessee Collegiate Academy,Millington,TN,0.8920,38,7
+259,Marquis Clark,PG,6-1,175,Whitney Young,Chicago,IL,0.8919,37,3
+260,Jasen Lopez,PG,5-11,155,True North Classical Academy,Miami,FL,0.8917,38,38
+261,Dikembe Shaw,PF,6-7,210,Crown Point,Crown Point,IN,0.8900,39,8
+262,Gabriel Sularski,SF,6-5,180,Layton Christian Academy,Layton,UT,0.8900,69,9
+263,Amare James,SG,6-6,190,Wheeler,Marietta,GA,0.8900,46,16
+264,Sam Simmons Jr.,PG,5-9,160,Olathe North,Olathe,KS,0.8890,39,1
+265,Cameron Ryans,SF,6-5,175,Northview,Grand Rapids,MI,0.8886,70,1
+266,Rajan Roberts,PG,6-1,170,Compass Prep,Chandler,AZ,0.8870,40,15
+267,Adam Tyson,SF,6-6,180,SoCal Academy,Castaic,CA,0.8867,71,25
+268,BJ Ranson,PG,6-3,,Mount Saint Joseph,Baltimore,MD,0.8856,41,8
+269,TJ Crumble,PF,6-7,210,Long Island Lutheran,Glen Head,NY,0.8844,40,10
+270,Rokiem Green,SG,6-2,170,Canyon International Academy,Tucson,AZ,0.8817,47,16
+271,Jayden Moore,PG,5-10,170,Hopkins,Hopkins,MN,0.8811,42,6
+272,Al'Tariq Reevey,C,6-8,200,College Achieve - Asbury,Neptune,NJ,0.8789,41,4
+273,Boden Williams,CG,6-2,170,Owasso,Owasso,OK,0.8750,32,3
+274,Elhadji Diallo,PF,6-7,200,Combine Academy,Charlotte,NC,0.8744,41,14
+275,Kole Grandison,SF,6-6,205,Overtime Elite,Atlanta,GA,0.8744,72,17
+276,Jahadi White Jr.,C,6-8,220,East St. Louis,East St. Louis,IL,0.8733,42,4
+277,Eric Hillsman,SF,6-6,180,College Achieve - Asbury,Neptune,NJ,0.8733,73,5
+278,Eric Fiedler,PF,6-6,200,Regis Jesuit,Aurora,CO,0.8700,42,2
+279,Kai Mc,PF,6-8,210,GrewFishers,Fishers,IN,0.8700,43,9
+280,Amari Barrett,SG,6-4,180,Millwood,Oklahoma City,OK,0.8700,48,4
+281,Christopher Kirkpatrick,SG,6-3,175,New Trier,Winnetka,IL,0.8683,49,5
+282,EJ Hazelett,SF,6-6,180,Kankakee,Kankakee,IL,0.8667,74,6
+283,Evan Roberts,PG,6-1,170,Zephyrhills Christian Academy,Zephyrhills,FL,0.8667,43,39
+284,Phoenix Woodson,PF,6-7,205,Dynamic Prep,Dallas,TX,0.8650,44,19
+285,Michael Nee,SG,6-1,170,Glenbard East,Lombard,IL,0.8650,50,7
+286,Peyton Miller,CG,6-3,180,Overtime Elite,Atlanta,GA,0.8650,33,18
+287,Isaiah Ward,PF,6-6,185,Brennan,San Antonio,TX,0.8644,45,20
+288,Max Van,PF,6-7,220,LaninghamWoodcreek,Roseville,CA,0.8611,46,26
+289,Martechio Hayes,SG,6-4,170,Memphis Business Academy,Memphis,TN,0.8611,51,8
+290,Jayson Peterson,PF,6-8,205,St. Andrew's Episcopal,Potomac,MD,0.8600,47,9
+291,Kamden Mc,CG,6-0,165,GilvearyDynamic Prep,Dallas,TX,0.8600,34,21
+292,Navon Shabazz,CG,6-3,170,Iowa United Prep,Norwalk,IA,0.8600,35,7
+293,Reece Davidson,PF,6-7,220,North Laurel,London,KY,0.8600,48,3
+294,Hudson Lucas,PF,6-8,200,Parish Episcopal School,Dallas,TX,0.8600,49,22
+295,Aeneas Alexander,PF,6-7,195,Leadership Prep,McKinney,TX,0.8600,50,23
+296,Jordan Charles,PG,6-0,165,Bella Vista Prep,Scottsdale,AZ,0.8600,44,17
+297,Chris Powell,SG,6-3,170,The Academy of Central Florida,Orlando,FL,0.8578,52,40
+298,Adam Boyd,CG,6-3,160,Atascocita,Humble,TX,0.8550,36,24
+299,Traymaine Belanger,SF,6-7,190,Zephyrhills Christian Academy,Zephyrhills,FL,0.8550,75,41
+300,Alex Barther,SG,6-4,165,North Crowley,Fort Worth,TX,0.8544,53,25
+301,Andre Tyler,SF,6-5,180,Higley,Gilbert,AZ,0.8500,76,18
+302,Tyler Jones,SG,6-3,185,Christ School,Arden,NC,0.8500,54,15
+303,Jachai Cantave,PG,6-1,160,Atascocita,Humble,TX,0.8500,45,26
+304,Bryce Dixon,SF,6-5,175,The Colony,The Colony,TX,0.8500,77,27
+305,Lance Barnes,CG,6-3,170,Legacy Early College,Greenville,SC,0.8500,37,1
+306,Dezhon Hall,PG,6-3,185,Crispus Attucks,Indianapolis,IN,0.8500,46,10
+307,Rashaun Porter,PF,6-7,210,DePaul College Prep,Chicago,IL,0.8500,51,8
+308,Jonathan Moss,PG,6-0,160,Daviess County,Owensboro,KY,0.8500,47,4
+309,Jyi Dawkins,SG,6-3,175,Ben L Smith,Greensboro,NC,0.8500,55,16
+310,Miles Flemons,C,6-7,255,Tulsa Union,Tulsa,OK,0.8500,43,5
+311,Isaiah Carroll,SF,6-6,190,Blair Academy,Blairstown,NJ,0.8500,78,6
+312,Denton Forsythe,PG,6-1,185,Dale,Mcloud,OK,0.8500,48,6
+313,Chace Holley,PG,6-0,160,Redondo Union,Redondo Beach,CA,0.8500,49,27
+314,Caeden Hutcherson,SG,6-5,180,Dream City Christian,Glendale,AZ,0.8500,56,19
+315,Jaden Bailes,CG,6-2,185,JSerra Catholic,San Juan Capistrano,CA,0.8500,38,28
+316,Eli Herbert,SG,6-1,150,Grain Valley,Grain Valley,MO,0.8450,57,9
+317,Sawyer Dotson,PF,6-7,200,Birdville,North Richland Hills,TX,0.8450,52,28
+318,Elijah Garrett,PG,6-0,155,Beaumont West Brook,Beaumont,TX,0.8400,50,29
+319,KJ Torbert,SF,6-4,190,Okemos,Okemos,MI,0.8400,79,2
+320,Jaylohn Allen,CG,6-1,170,Wayne Memorial,Wayne,MI,0.8400,39,3
+321,Jaelon Germany,PG,6-2,165,Crowley,Crowley,TX,0.8400,51,30
+322,Jacob Williford,SF,6-4,185,PHHoenix Prep,Phoenix,AZ,0.8400,80,20
+323,Brayson Green,SF,6-5,180,Putnam Science Academy,Haverhill,MA,0.8400,81,10
+324,Carter Basquez,SF,6-5,175,ABC Prep,Albuquerque,NM,0.8400,82,1
+325,Jordan Williams,SF,6-6,200,Fremd,Palatine,IL,0.8400,83,9
+326,Josh Pratt,PG,6-1,170,Aliquippa,Aliquippa,PA,0.8400,52,6
+327,Ty Laur,C,6-8,225,Pinckneyville Community,Pinckneyville,IL,0.8400,44,10
+328,Darnell Lloyd,C,6-9,195,Perkiomen School,Pennsburg,PA,0.8400,45,7
+329,Breylon Webb,SF,6-6,185,Western Reserve Academy,Hudson,OH,0.8400,84,10
+330,Archie Mc,PG,6-2,175,FaddenNorth Tampa Christian Academy,Zephyrhills,FL,0.8350,53,42
+331,Braylen Langley,PF,6-9,195,Skyline Prep,Phoenix,AZ,0.8300,53,21
+332,Sifeng Huan,C,6-10,210,St. Andrew's Episcopal,Potomac,MD,0.8300,46,10
+333,Justin Curry,SG,6-3,170,Noblesville,Noblesville,IN,0.8300,58,11
+334,Cameron Elwer,PG,6-0,170,St John,Delphos,OH,0.8300,54,11
+335,Will Goode,PF,6-9,230,Louisburg,Louisburg,KS,0.8300,54,2
+336,Caden Symons,SG,6-5,190,Coeur d'Alene,Coeur d'Alene,ID,0.8300,59,1
+337,Rassell Young,PG,6-2,160,Mallard Creek,Charlotte,NC,0.8200,55,17
+338,John Mattingly,PG,6-0,175,Central,Phoenix,AZ,0.8200,56,22
+339,Dywane Chess,SG,6-3,180,St George's School,Newport,RI,0.8200,60,1
+340,Josh Goodwin,SG,6-5,175,Cy Ranch,Cypress,TX,0.8200,61,31
+341,Talon Todd,PG,6-0,160,Brennan,San Antonio,TX,0.8200,57,32
+342,Ethan Lin,PG,6-5,165,Montgomery,Skillman,NJ,0.8200,58,7
+343,Daniel Johnson,CG,6-3,170,Auburn,Auburn,WA,0.8200,40,6
+344,Louis O'Keefe,SG,6-3,180,The Newman School,Boston,MA,0.8200,62,11
+345,Chris Pohl,PF,6-7,215,Marshfield,Marshfield,WI,0.8200,55,4
+346,Jonny Jordan,PG,6-3,175,Chaminade,St. Louis,MO,0.8200,59,10
+347,James Sanderson,PG,6-1,165,New Hampton School,New Hampton,NH,0.8200,60,2
+348,Trae Nunn,SF,6-4,205,Dynamic Prep,Dallas,TX,0.8200,85,33
+349,Anthony Spencer,C,6-8,185,DeSoto,DeSoto,TX,0.8200,47,34
+350,Kade Speckman,PF,6-8,210,South Central Prep,Bixby,OK,0.8200,56,7
+351,Milak Myatt,CG,6-3,170,Life Center Academy,Burlington,NJ,0.8200,41,8
+352,Jeremiah Hammond,PG,6-3,170,Miami Columbus,Miami,FL,0.8200,61,43
+353,Cameron Love,SF,6-4,180,Olathe North,Olathe,KS,0.8200,86,3
+354,Luke Susko,SF,6-6,175,Flower Mound,Flower Mound,TX,0.8100,87,35
+355,Q Williams,PG,5-9,170,Forsyth Country Day School,Lewisville,NC,0.8100,62,18
+356,Brennan Miller,PF,6-7,210,Lawrence North,Indianapolis,IN,0.8100,57,12
+357,Phenix Card,PG,5-11,160,Hayfield,Alexandria,VA,0.8100,63,13
+358,Gage Howard,C,6-6,225,Our Lady Of Mount Carmel,Essex,MD,0.8100,48,11
+359,Xavier Roberson,PF,6-7,190,Dynamic Prep,Dallas,TX,0.8100,58,36
+360,Jeremiah Jackson,SF,6-4,190,St. Xavier,Louisville,KY,0.8100,88,5
+361,Elliot Moskowitz,CG,6-3,170,Colorado Prep,Denver,CO,0.8100,42,3
+362,DJ Jackson,PG,6-2,180,Piper,Kansas City,KS,0.8100,64,4
+363,Josh Kori,SG,6-4,180,Oak Park,Kansas City,MO,0.8100,63,11
+364,Ja'Cori Jones,CG,5-11,155,Denton Braswell,Denton,TX,0.8000,43,37
+365,Joustin Reyes,SF,6-6,185,DNA Prep Academy,Chatsworth,CA,0.8000,89,29
+366,Marcus Zelee,PG,6-2,185,Austin Prep Academy,Austin,TX,0.8000,65,38
